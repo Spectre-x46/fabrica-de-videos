@@ -2,6 +2,8 @@
 
 Motor para producir videos de divulgación de punta a punta: investigación → premisas → guion → locución → producción audiovisual por código. Agnóstico al tema: tú decides qué contar; esto escribe, revisa y produce.
 
+**Navegador requerido para imágenes y lectura en frío.** `fabrica/herramientas/gemini_imagenes.cjs` (imágenes) y `chatgpt_consultar.cjs` (segunda opinión sobre el guion) no usan API: se conectan por Playwright (`connectOverCDP`) a un Chromium ya abierto, con sesión iniciada en Gemini y ChatGPT, en el puerto que te pasen. Ábrelo antes con `chromium --remote-debugging-port=<puerto> --user-data-dir=<perfil>` e inicia sesión una vez. Ver prerrequisitos completos en `README.md`.
+
 ## Comandos — guionista
 
 Todos desde la raíz del repo. `EP` es la carpeta de un expediente, por ejemplo
@@ -9,7 +11,7 @@ Todos desde la raíz del repo. `EP` es la carpeta de un expediente, por ejemplo
 
 | Tarea | Comando |
 |---|---|
-| Instalar o reparar el entorno | `bash blueprints/guionista/workspace/fabrica/herramientas/entornos/instalar_guionista.sh` |
+| Instalar o reparar el entorno | `bash fabrica/herramientas/entornos/instalar_guionista.sh` |
 | Versión | `.venv-guionista/bin/python -I -m guionista --version` |
 | Contexto de YouTube para una pregunta | `python3 -I fabrica/herramientas/curiosidad_datos.py "<pregunta>" --salida datos.md` |
 | Proponer premisas (antes del expediente) | `.venv-guionista/bin/python -I -m guionista premisas "<tema>" --datos datos.md` |
@@ -76,7 +78,7 @@ Con Claude Code (recomendado) usa tu sesión iniciada (`claude` en el PATH); no 
 
 | Tarea | Comando |
 |---|---|
-| Bootstrap offline | `python3 blueprints/fabrica-audiovisual/workspace/fabrica/herramientas/entornos/preparar_productor.py` |
+| Bootstrap offline | `python3 fabrica/herramientas/entornos/preparar_productor.py` |
 | CLI | `.venv-productor/bin/python -I -m productor --help` |
 | Pruebas | `.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -v` |
 | Gate final | `.venv-productor/bin/python -I fabrica/productor/aceptar.py --final` |
