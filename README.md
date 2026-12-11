@@ -16,7 +16,11 @@ No es un generador de un clic. Es la tubería completa, con chequeos automático
    - **La lectura en frío del guion**: `fabrica/herramientas/chatgpt_consultar.cjs` le muestra el guion a ChatGPT por la web para que señale defectos, como una segunda opinión de otro modelo.
 
    Para abrir ese Chromium: `chromium --remote-debugging-port=9222 --user-data-dir=<tu-perfil>` (o el navegador que ya uses con Playwright), entra una vez a Gemini y a ChatGPT con tu cuenta, y déjalo abierto. Los scripts se conectan a ese puerto (`9222` en el ejemplo) por `playwright.chromium.connectOverCDP`; nunca guardan ni piden tu contraseña.
-3. Opcional, solo si quieres voz con un servicio pagado: una clave de **ElevenLabs** en `fabrica/guionista/.env` (copia `fabrica/guionista/.env.example`). Sin ella, usa una voz de stock o tu propio backend.
+3. **La voz, opcional y es tuya.** Para que el narrador suene a una persona real (no obligatorio, pero es lo que mejor funcionó en la práctica):
+   - Crea una cuenta en [elevenlabs.io](https://elevenlabs.io) y clona tu propia voz en **Voice Lab** (2-3 minutos leyendo o, mejor, contando algo — leído de corrido suena "a lectura"). Clona solo tu propia voz, o la de alguien que te dio permiso explícito por escrito: clonar la voz de otra persona sin su consentimiento tiene problemas legales y éticos reales (detalle en `investigacion-fabrica-videos/09-tecnologia-y-costos/monetizacion-y-propiedad-intelectual.md`).
+   - Copia el **voice_id** que te da ElevenLabs y pásalo con `--voz <tu-voice-id>` donde las skills usan `VOICE_ID_EJEMPLO_*` (son solo marcadores de ejemplo, reemplázalos por el tuyo).
+   - Pon tu clave en `fabrica/guionista/.env` (copia `fabrica/guionista/.env.example`).
+   - Si no quieres clonar nada: usa una voz de la biblioteca de ElevenLabs (gratis, de stock), o Gemini TTS, o tu propio backend de voz. El motor funciona igual, solo cambia el generador.
 
 Con (1) y (2) ya puedes pedirle a Claude Code que te haga un video de punta a punta.
 
