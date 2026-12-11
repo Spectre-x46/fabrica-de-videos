@@ -67,7 +67,7 @@ Con la idea clara, proponer **3 cortos con etapas distintas de la historia**: se
 
 ## Entrega a producción
 
-Reutiliza las skills locales `direccion-locucion`, `produccion-audiovisual` y `revision-audiovisual` cuando el alcance incluya esas etapas. Voz base: clon «Felipe Contando» (`pPL1kwAsGwZXFd98sEPN`, desde el 05-11-2026); motor: HyperFrames. Lee `fabrica/README.md` antes de ejecutar comandos: el productor actual es específico del minuto de prueba.
+Reutiliza las skills locales `direccion-locucion`, `produccion-audiovisual` y `revision-audiovisual` cuando el alcance incluya esas etapas. Voz base: clon «Felipe Contando» (`VOICE_ID_EJEMPLO_A`, desde el 05-11-2026); motor: HyperFrames. Lee `fabrica/README.md` antes de ejecutar comandos: el productor actual es específico del minuto de prueba.
 
 Entrega por escena intención, **quién está en pantalla y qué le está pasando**, acción visible, relación con la voz, recursos necesarios y fuente cuando sea relevante. Separa «reutilizar» de «generar» con razones narrativas. No impongas cierto número de eventos por minuto ni una plantilla visual única.
 

@@ -57,9 +57,9 @@ bash fabrica/prueba-motores/producir_minuto.sh <etiqueta> [voice_id]
 
 Hace la narración, la alineación, los tiempos, la escena, la mezcla, la revisión de sonido y el render. El resultado queda en `resultados/<etiqueta>/`, con versión completa, liviana y voz sola. Tarda unos 3 min.
 
-- **Voz base (desde el 06-11-2026): «Felipe Contando»** (`pPL1kwAsGwZXFd98sEPN`), clon de Felipe hecho con 2:36 de él contando historias. Ganó a ciegas a «Felipe Nueva Prueba» (30 s) y al B, que se hizo leyendo y por eso sonaba a lectura. El acento argentino todavía aparece al azar en algunas tomas: se generan dos y Felipe elige (`investigacion-fabrica-videos/medidas/pruebas/README.md`, E4, E6-E8).
-- **Voz anterior: B, "Chilean 30' Grave"** (`jtekZclmp9G5uNmtvqRE`), la de los episodios 001-003 y del minuto de prueba; los comandos del minuto de abajo la conservan para reproducir esos resultados.
-- **Voz alternativa: A, "Chilean Men 30's"** (`WJueQxWChZYQJBe2M1YW`).
+- **Voz base (desde el 06-11-2026): «Felipe Contando»** (`VOICE_ID_EJEMPLO_A`), clon de Felipe hecho con 2:36 de él contando historias. Ganó a ciegas a «Felipe Nueva Prueba» (30 s) y al B, que se hizo leyendo y por eso sonaba a lectura. El acento argentino todavía aparece al azar en algunas tomas: se generan dos y Felipe elige (`investigacion-fabrica-videos/medidas/pruebas/README.md`, E4, E6-E8).
+- **Voz anterior: B, "Chilean 30' Grave"** (`VOICE_ID_EJEMPLO_B`), la de los episodios 001-003 y del minuto de prueba; los comandos del minuto de abajo la conservan para reproducir esos resultados.
+- **Voz alternativa: A, "Chilean Men 30's"** (`VOICE_ID_EJEMPLO_C`).
 - La narración se guarda frase por frase en `audio/voz-cache/`. La prueba histórica v7-B reutilizó su caché. El flujo actual reutiliza solo peticiones efectivas verificadas (modelo, voz, parámetros y contexto); el texto igual por sí solo no garantiza un acierto. La caché legacy queda preservada y no se certifica automáticamente.
 - Con escenas nuevas, antes del render definitivo hay que revisar con imágenes usando la skill `revision-audiovisual` (sin `--sin-imagen`).
 
@@ -112,7 +112,7 @@ indica reinstalarlo como reparación automática.
 
 ```bash
 cd fabrica/prueba-motores
-../../.venv-analisis/bin/python -I ../herramientas/voz_dirigida.py guion-locucion-clon.md audio/voz-clon-B.wav --proveedor elevenlabs --voz jtekZclmp9G5uNmtvqRE --modelo eleven_v4 --estimar  # solo estimación; generar requiere límites
+../../.venv-analisis/bin/python -I ../herramientas/voz_dirigida.py guion-locucion-clon.md audio/voz-clon-B.wav --proveedor elevenlabs --voz VOICE_ID_EJEMPLO_B --modelo eleven_v4 --estimar  # solo estimación; generar requiere límites
 ../../.venv-whisper/bin/python -I escena/alinear.py audio/voz-clon-B.wav   # → escena/palabras.json
 python3 -I escena/tiempos.py audio/voz-clon-B.wav escena/respiros-clon.json   # → audio/voz_final.wav + escena/tiempos.json
 python3 -I escena/generar.py                     # → hyperframes/index.html y remotion/src/generado.js
