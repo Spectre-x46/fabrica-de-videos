@@ -4,13 +4,13 @@
 
 An engine that turns a question into a finished explainer video: script, voice and audiovisual production by code, directed by AI agents with a human approving every step that matters.
 
-**The intended use is literal: you hand Claude Code the topic and it starts working.** It chains research, scriptwriting, voice and production on its own; it asks you when a real choice has to be made (which premise, which voice take, whether to publish) and stops there to wait for you.
+**The intended use is literal: you hand your AI agent the topic and it starts working.** It chains research, scriptwriting, voice and production on its own; it asks you when a real choice has to be made (which premise, which voice take, whether to publish) and stops there to wait for you.
 
 This is not a one-click generator. It's the full pipeline, with automated checks at every stage and a human at the points where what to tell and what to publish get decided.
 
 ## Requirements before you start
 
-1. **Claude Code** on your PATH, signed in with your subscription — it directs the whole process. No AI API key is required for this to run: Claude Code is the default engine for every text stage.
+1. **A tool-using AI coding agent** on your PATH, signed in — it directs the whole process. It was built and tested with Claude Code; the design (skills in `.claude/skills/`, instructions in `CLAUDE.md`) follows that convention, but any compatible agent works. No AI API key is required for the text stages.
 2. **A Chromium instance open with remote debugging, already signed in to your Google and OpenAI accounts**, for two things that happen through the browser, not an API:
    - **Images**: `fabrica/herramientas/gemini_imagenes.cjs` generates backgrounds and characters by asking Gemini through the web UI, with your own account (free or Pro, whatever you have).
    - **Cold reads of the script**: `fabrica/herramientas/chatgpt_consultar.cjs` shows the script to ChatGPT through the web UI so it can flag weak spots, as a second opinion from another model.
@@ -22,7 +22,7 @@ This is not a one-click generator. It's the full pipeline, with automated checks
    - Put your key in `fabrica/guionista/.env` (copy `fabrica/guionista/.env.example`).
    - If you'd rather not clone anything: use a stock voice from ElevenLabs' free library, Gemini TTS, or your own voice backend. The engine works the same either way — only the generator changes.
 
-With (1) and (2) you can already ask Claude Code to make you a video end to end.
+With (1) and (2) you can already ask your agent to make you a video end to end.
 
 ## What it actually does
 
@@ -35,7 +35,7 @@ Given a topic, the engine:
 5. Builds the scenes by code — layers, Gemini images, GSAP animation, synced to the exact timing of each word — and renders them.
 6. Checks the result against measurable criteria (visual continuity, gaps, loudness) before proposing it for publishing.
 
-Nothing paid happens, and nothing gets published, on its own: every expensive stage (voice, images) is an explicit call that you or Claude Code trigger, never an automatic loop, and publishing is always a human decision.
+Nothing paid happens, and nothing gets published, on its own: every expensive stage (voice, images) is an explicit call that you or your agent trigger, never an automatic loop, and publishing is always a human decision.
 
 ## What this repository does NOT include
 
@@ -51,7 +51,7 @@ Also not included: already-produced episodes, real audience or monetization figu
 | `fabrica/productor/` | Audiovisual production coordinator: scenes, cache, QA, packaging. |
 | `fabrica/herramientas/` | The scripts that actually wire everything together: Gemini/browser images, ChatGPT cold reads, voice anchors, cuts, audio mixing. |
 | `blueprints/` | Architecture and build plan for both engines (for anyone who wants to understand or extend the design). |
-| `.claude/skills/` | The skills Claude Code uses at each stage (episode, voice direction, audiovisual production, review, YouTube packaging). |
+| `.claude/skills/` | The skills your agent uses at each stage (episode, voice direction, audiovisual production, review, YouTube packaging). |
 | `docs/auditoria-audiovisual/` | Technical audit of the whole system, from idea to final file. |
 | `investigacion-fabrica-videos/` | General research on what makes an explainer video effective. See its own [README](investigacion-fabrica-videos/README.md). |
 
@@ -64,7 +64,7 @@ cp fabrica/guionista/.env.example fabrica/guionista/.env   # only if you'll use 
 
 ### The kickoff prompt
 
-With Claude Code at the repo root, and your Chromium signed into Gemini/ChatGPT on the port you chose:
+With your AI agent at the repo root, and your Chromium signed into Gemini/ChatGPT on the port you chose:
 
 ```
 Topic: "<your question or topic, in one sentence someone would repeat at dinner>"
@@ -81,7 +81,7 @@ My browser's CDP port for Gemini/ChatGPT: <9222 or whichever you use>
    approve before moving on to narration or production.
 ```
 
-From there, Claude Code chains the remaining skills (`direccion-locucion`, `produccion-audiovisual`, `revision-audiovisual`, `empaque-youtube`) as you ask for them. Full command reference lives in `CLAUDE.md`.
+From there, your agent chains the remaining skills (`direccion-locucion`, `produccion-audiovisual`, `revision-audiovisual`, `empaque-youtube`) as you ask for them. Full command reference lives in `CLAUDE.md`.
 
 ## Why this is public
 

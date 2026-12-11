@@ -4,13 +4,13 @@
 
 Un motor que convierte una pregunta en un video de divulgación terminado: guion, voz y producción audiovisual por código, dirigido por agentes de IA con una persona aprobando cada paso que importa.
 
-**La idea de uso es literal: le das el tema a Claude Code y empieza a trabajar.** Él encadena investigación, guion, voz y producción solo; te pregunta cuando hay que elegir (qué premisa, qué toma de voz, si publicar) y se detiene ahí a esperarte.
+**La idea de uso es literal: le das el tema a tu agente de IA y empieza a trabajar.** Él encadena investigación, guion, voz y producción solo; te pregunta cuando hay que elegir (qué premisa, qué toma de voz, si publicar) y se detiene ahí a esperarte.
 
 No es un generador de un clic. Es la tubería completa, con chequeos automáticos en cada etapa y un humano en los puntos donde se decide qué contar y qué publicar.
 
 ## Requisitos antes de empezar
 
-1. **Claude Code** en el PATH, con tu suscripción iniciada — es quien dirige todo el proceso. No hace falta ninguna clave de IA para que esto corra: Claude Code es el motor por defecto en todas las etapas de texto.
+1. **Un agente de IA con acceso a herramientas** (coding agent) en el PATH, con tu sesión iniciada — es quien dirige todo el proceso. Se construyó y se probó con Claude Code; el diseño (skills en `.claude/skills/`, instrucciones en `CLAUDE.md`) sigue su convención, pero cualquier agente compatible funciona. No hace falta ninguna clave de IA para las etapas de texto.
 2. **Un Chromium abierto con depuración remota, con tu cuenta de Google y de OpenAI ya iniciadas sesión**, para dos cosas que se hacen por navegador, no por API:
    - **Las imágenes**: `fabrica/herramientas/gemini_imagenes.cjs` genera los fondos y personajes pidiéndoselos a Gemini por la web, con tu cuenta (gratis o Pro, lo que tengas).
    - **La lectura en frío del guion**: `fabrica/herramientas/chatgpt_consultar.cjs` le muestra el guion a ChatGPT por la web para que señale defectos, como una segunda opinión de otro modelo.
@@ -22,7 +22,7 @@ No es un generador de un clic. Es la tubería completa, con chequeos automático
    - Pon tu clave en `fabrica/guionista/.env` (copia `fabrica/guionista/.env.example`).
    - Si no quieres clonar nada: usa una voz de la biblioteca de ElevenLabs (gratis, de stock), o Gemini TTS, o tu propio backend de voz. El motor funciona igual, solo cambia el generador.
 
-Con (1) y (2) ya puedes pedirle a Claude Code que te haga un video de punta a punta.
+Con (1) y (2) ya puedes pedirle a tu agente que te haga un video de punta a punta.
 
 ## Qué hace de verdad
 
@@ -35,7 +35,7 @@ A partir de un tema, el motor:
 5. Construye las escenas por código — capas, imágenes de Gemini, animación con GSAP, sincronía con el tiempo exacto de cada palabra — y las renderiza.
 6. Revisa el resultado contra criterios medibles (continuidad visual, huecos, sonoridad) antes de proponerlo para publicar.
 
-Nada paga ni se publica solo: cada etapa cara (voz, imágenes) es una llamada explícita que tú o Claude Code disparan, nunca un bucle automático, y publicar siempre lo decide una persona.
+Nada paga ni se publica solo: cada etapa cara (voz, imágenes) es una llamada explícita que tú o tu agente disparan, nunca un bucle automático, y publicar siempre lo decide una persona.
 
 ## Qué NO incluye este repositorio
 
@@ -51,7 +51,7 @@ Tampoco incluye: episodios ya producidos, cifras de audiencia o monetización re
 | `fabrica/productor/` | Coordinador de la producción audiovisual: escenas, caché, QA, empaque. |
 | `fabrica/herramientas/` | Los scripts que de verdad conectan todo: Gemini e imágenes por navegador, lectura en frío con ChatGPT, anclas de voz, cortes, mezcla de audio. |
 | `blueprints/` | Arquitectura y plan de construcción de ambos motores (para quien quiera entender o extender el diseño). |
-| `.claude/skills/` | Las skills que Claude Code usa en cada etapa (episodio, dirección de locución, producción audiovisual, revisión, empaque para YouTube). |
+| `.claude/skills/` | Las skills que tu agente usa en cada etapa (episodio, dirección de locución, producción audiovisual, revisión, empaque para YouTube). |
 | `docs/auditoria-audiovisual/` | Auditoría técnica del sistema completo, de la idea al archivo final. |
 | `investigacion-fabrica-videos/` | Estudios generales sobre qué hace efectivo a un video de divulgación. Ver su propio [README](investigacion-fabrica-videos/README.md). |
 
@@ -64,7 +64,7 @@ cp fabrica/guionista/.env.example fabrica/guionista/.env   # solo si usarás un 
 
 ### El prompt de arranque
 
-Con Claude Code en la raíz del repo, y tu Chromium con Gemini/ChatGPT iniciados sesión en el puerto que elegiste:
+Con tu agente de IA en la raíz del repo, y tu Chromium con Gemini/ChatGPT iniciados sesión en el puerto que elegiste:
 
 ```
 Tema: "<tu pregunta o tema, en una frase que un adulto repetiría en una sobremesa>"
@@ -81,7 +81,7 @@ Puerto de mi navegador para Gemini/ChatGPT: <9222 o el que uses>
    muéstramelo para aprobar antes de seguir a locución o producción.
 ```
 
-Desde ahí, Claude Code encadena las skills (`direccion-locucion`, `produccion-audiovisual`, `revision-audiovisual`, `empaque-youtube`) según lo que pidas. El detalle completo de comandos está en `CLAUDE.md`.
+Desde ahí, tu agente encadena las skills (`direccion-locucion`, `produccion-audiovisual`, `revision-audiovisual`, `empaque-youtube`) según lo que pidas. El detalle completo de comandos está en `CLAUDE.md`.
 
 ## Por qué esto es público
 
