@@ -1,0 +1,41 @@
+[
+  {
+    "idea_rectora": "El pan no se endurece porque pierda agua, sino porque su almidón se vuelve a ordenar; por eso el frío lo empeora y el calor lo rescata por un rato.",
+    "pregunta": "¿Por qué el pan de ayer está duro si sigue húmedo por dentro?",
+    "promesa": "Entender qué le pasa al pan por dentro y poder predecir dónde conviene guardarlo.",
+    "antes": "el pan se pone duro porque se seca",
+    "despues": "el pan se pone duro porque el almidón se reordena; el frío lo acelera y el calor lo deshace por un rato",
+    "transferencia": "Decidir dónde guardar el pan de mañana.",
+    "forma": "Error intuitivo",
+    "conductor": "Una marraqueta olvidada en la cocina",
+    "personajes": [
+      {
+        "nombre": "La marraqueta",
+        "rol": "protagonista",
+        "deseo": "seguir crujiente",
+        "obstaculo": "su propio almidón",
+        "voz": "orgullosa y un poco dramática",
+        "arco": "de víctima del aire a protagonista de su propia química"
+      }
+    ],
+    "analogias": [
+      {
+        "id": "AN01",
+        "cotidiano": "una pieza desordenada que alguien ordena en filas apretadas",
+        "mecanismo": "las cadenas de almidón que se reacomodan y se vuelven rígidas",
+        "donde_falla": "nadie ordena el almidón: se reacomoda solo al enfriarse"
+      }
+    ],
+    "atmosfera": {
+      "registro": "cocina de mañana, íntima y curiosa",
+      "paleta_sensorial": ["crujido de la corteza", "olor a horno", "frío del refrigerador"],
+      "motivos": ["la marraqueta", "el refrigerador"],
+      "ritmo": "ágil, con una pausa larga antes del giro"
+    },
+    "tono": {
+      "humor": "complicidad doméstica, sin burlarse de nadie",
+      "prohibido": ["decir que el pan se pudre", "cifras sin afirmación"]
+    },
+    "hitos": []
+  }
+]

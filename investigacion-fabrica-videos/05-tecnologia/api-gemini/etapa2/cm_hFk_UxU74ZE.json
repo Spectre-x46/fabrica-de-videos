@@ -1,0 +1,442 @@
+{
+ "idioma_narracion": "es",
+ "gancho": {
+  "tipo": "escena narrativa",
+  "t_pregunta_titulo_dicha": "00:57",
+  "primeros_15s_que_pasa": "Aparece una advertencia humorística y disclaimer sobre la imitación de acentos con buena fe, seguido del patrocinio inicial de Platzi.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "taxonomia con rotulos",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:31",
+    "titulo_o_tema": "Aviso y patrocinio Platzi",
+    "rotulo_en_pantalla": "Atención / Platzi Black Friday"
+   },
+   {
+    "desde": "00:32",
+    "hasta": "01:01",
+    "titulo_o_tema": "Introducción humorística con diversos acentos",
+    "rotulo_en_pantalla": "¿De dónde viene tu acento?"
+   },
+   {
+    "desde": "01:02",
+    "hasta": "02:01",
+    "titulo_o_tema": "Definición de dialecto vs acento",
+    "rotulo_en_pantalla": "DIALECTO / Vocabulario / Fonética / Acento"
+   },
+   {
+    "desde": "02:02",
+    "hasta": "03:19",
+    "titulo_o_tema": "Componentes del acento: prosodia y pronunciación",
+    "rotulo_en_pantalla": "Prosodia / Ritmo / Tono / Pronunciación"
+   },
+   {
+    "desde": "03:20",
+    "hasta": "03:53",
+    "titulo_o_tema": "Adquisición fonética en el desarrollo humano",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:54",
+    "hasta": "05:20",
+    "titulo_o_tema": "Causa 1: Aislamiento geográfico y seseo andaluz",
+    "rotulo_en_pantalla": "Aislamiento / seseo / Puerto de Indias"
+   },
+   {
+    "desde": "05:21",
+    "hasta": "10:57",
+    "titulo_o_tema": "Causa 2: Contacto con otras lenguas y recorrido por dialectos hispanos",
+    "rotulo_en_pantalla": "Contacto con otras lenguas / México / Centroamérica / Caribeño / Ecuatorial / Andino / Amazónico / Ribereño / Camba / Chile / Paraguay / Rioplatense / España"
+   },
+   {
+    "desde": "10:58",
+    "hasta": "11:51",
+    "titulo_o_tema": "Variaciones socioeconómicas y segundas lenguas",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "11:52",
+    "hasta": "12:45",
+    "titulo_o_tema": "No hay acentos superiores y el español neutro",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "12:46",
+    "hasta": "13:27",
+    "titulo_o_tema": "Cierre y patrocinio final Platzi",
+    "rotulo_en_pantalla": "Platzi"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "narrador",
+  "descripcion": "No hay un único protagonista fijo; diversos personajes animados e ilustraciones representan cada país o dialecto analizado.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Personaje masculino argentino con camiseta a rayas celestes y blancas",
+   "rol": "Habla con acento argentino",
+   "apariciones": [
+    "00:32",
+    "02:21"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Personaje español con chaleco y boina marrón",
+   "rol": "Habla con acento castellano peninsular",
+   "apariciones": [
+    "00:39"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Personaje caribeño con sombrero de ala corta, guayabera y tabaco",
+   "rol": "Habla con acento cubano/caribeño",
+   "apariciones": [
+    "00:46",
+    "02:23"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Personaje charro mexicano con sombrero grande",
+   "rol": "Habla con acento mexicano",
+   "apariciones": [
+    "00:51",
+    "02:26"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Mimo francés con camiseta a rayas horizontales azules y boina",
+   "rol": "Ejemplifica el ritmo y prosodia musical",
+   "apariciones": [
+    "02:02"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "02:02",
+   "concepto": "Ritmo y tono del acento (prosodia)",
+   "metafora_u_objeto_cotidiano": "Pentagrama musical y notas cantadas",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "03:56",
+   "concepto": "Diferenciación dialectal por aislamiento",
+   "metafora_u_objeto_cotidiano": "Células/seres redondeados que se separan por un río",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "65 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "mapa",
+   "credito de foto",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:01",
+    "texto": "Atención: Varios de los acentos que presentamos aquí son imitaciones..."
+   },
+   {
+    "t": "01:18",
+    "texto": "DIALECTO"
+   },
+   {
+    "t": "02:37",
+    "texto": "Vibrante alveolar sonora"
+   },
+   {
+    "t": "03:54",
+    "texto": "Aislamiento"
+   },
+   {
+    "t": "04:28",
+    "texto": "seseo"
+   },
+   {
+    "t": "04:46",
+    "texto": "Puerto de Indias"
+   },
+   {
+    "t": "05:23",
+    "texto": "Contacto con otras lenguas"
+   },
+   {
+    "t": "06:19",
+    "texto": "Dialectos centroamericanos"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:12",
+    "que": "Presentadora humana en anuncio publicitario de Platzi",
+    "credito_visible": "no"
+   },
+   {
+    "t": "04:46",
+    "que": "Pintura histórica del Puerto de Indias en Sevilla",
+    "credito_visible": "Puerto de Indias"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "00:10",
+    "cita": "Come frutas y verduras."
+   },
+   {
+    "t": "12:31",
+    "cita": "Pero, ¡oh, por Dios! Hay ocasiones en que es demasiado evidente que nadie realmente habla así..."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "03:39",
+    "que": "Bebé balbuceando símbolos de insultos / groserías frente a padres avergonzados"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "12:42",
+  "tipo": [
+   "pregunta abierta",
+   "patrocinador",
+   "tarjeta de videos"
+  ],
+  "cita": "¿Detectas el acento con el que hablamos en Curiosamente?",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 15,
+  "genero_voz": "masculino principal con colaboraciones masculinas y femeninas de toda Latinoamérica y España",
+  "ppm_estimado": 160,
+  "tono": "educativo, dinámico y lúdico",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "00:32",
+    "que": "Imitación de acento argentino, español, cubano y mexicano en la introducción"
+   },
+   {
+    "t": "05:51",
+    "que": "Audios de hablantes nativos reales de diversas ciudades hispanohablantes"
+   },
+   {
+    "t": "12:31",
+    "que": "Imitación de doblaje neutro melodramático"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 65,
+  "cortes_por_minuto": 4.8,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom",
+   "camara que se mueve sobre escenario continuo"
+  ],
+  "estado": "OBSERVADO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "variada y luminosa, con mapas geográficos codificados por color (azul, verde, ocre, morado)",
+  "fondo_tipico": "fondo blanco con patrones hexagonales tenues y mapas vectoriales estilizados",
+  "personajes_dibujados": true,
+  "camara": "fija con frecuentes zooms y desplazamientos laterales en mapas",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "01:18",
+    "que": "pop o campana al aparecer rótulo de dialecto",
+    "con_que_imagen": "globo de diálogo verde"
+   },
+   {
+    "t": "05:52",
+    "que": "bip o estática sutil al reproducir ondas de audio",
+    "con_que_imagen": "caja negra con onda de voz"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:32",
+    "hasta": "12:45",
+    "caracter": "música instrumental alegre, rítmica y ligera de fondo",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Aviso de advertencia y promoción de Platzi",
+   "voz": "Explicación de intenciones y promoción de cursos"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Personajes animados conversando con diferentes banderas/acentos",
+   "voz": "Planteamiento de por qué hablamos con distintos acentos"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Diagrama de dialecto, vocabulario, gramática y semántica",
+   "voz": "Definición y componentes del dialecto"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Ejemplos de frases regionales en pantalla",
+   "voz": "Comparación léxica entre países"
+  },
+  {
+   "t": "02:00",
+   "imagen": "Pentagrama con notas y personajes vocalizando",
+   "voz": "Explicación de prosodia, ritmo y tono"
+  },
+  {
+   "t": "02:30",
+   "imagen": "Diagrama bucal anatómico con articulación de la R y otras letras",
+   "voz": "Fonética articulatoria según regiones"
+  },
+  {
+   "t": "03:00",
+   "imagen": "Personajes de Argentina y Uruguay ilustrando yeísmo",
+   "voz": "Yeísmo rehilado y variaciones de consonantes"
+  },
+  {
+   "t": "03:30",
+   "imagen": "Feto y bebé aprendiendo lenguaje",
+   "voz": "Adquisición de la fonética desde el útero y primeros meses"
+  },
+  {
+   "t": "04:00",
+   "imagen": "Ilustración de poblaciones divididas por accidentes geográficos",
+   "voz": "El aislamiento como motor de dialectos"
+  },
+  {
+   "t": "04:30",
+   "imagen": "Mapa de España destacando Andalucía y Sevilla",
+   "voz": "Origen del seseo y colonización de América"
+  },
+  {
+   "t": "05:00",
+   "imagen": "Clases altas coloniales intentando mantener distinción z/s",
+   "voz": "Expansión del seseo en el 90% de hispanohablantes"
+  },
+  {
+   "t": "05:30",
+   "imagen": "Mapa de América Latina dividido por familias dialectales",
+   "voz": "Contacto del español con lenguas autóctonas y africanas"
+  },
+  {
+   "t": "06:00",
+   "imagen": "Mapa y muestras de audio de México central y norteño",
+   "voz": "Influencias del náhuatl, purépecha y lenguas del norte"
+  },
+  {
+   "t": "06:30",
+   "imagen": "Mapa de Centroamérica y audio de Guatemala",
+   "voz": "Dialectos centroamericanos y uso del voseo"
+  },
+  {
+   "t": "07:00",
+   "imagen": "Mapa del Caribe y audios de Venezuela, República Dominicana y Colombia",
+   "voz": "Español caribeño y herencia andaluza y taína"
+  },
+  {
+   "t": "07:30",
+   "imagen": "Mapa de Ecuador y Perú con muestras de audio",
+   "voz": "Español ecuatorial y andino con quechua y aimara"
+  },
+  {
+   "t": "08:00",
+   "imagen": "Región amazónica y audio de Bogotá",
+   "voz": "Español amazónico y ribereño limeño"
+  },
+  {
+   "t": "08:30",
+   "imagen": "Mapa de Bolivia y Chile con audios locales",
+   "voz": "Español camba y particularidades fonéticas de Chile"
+  },
+  {
+   "t": "09:00",
+   "imagen": "Mapa de Paraguay y audio en yopará",
+   "voz": "Español paraguayo y bilingüismo con guaraní"
+  },
+  {
+   "t": "09:30",
+   "imagen": "Mapa de Río de la Plata y Córdoba con audios de Argentina",
+   "voz": "Influencia italiana en rioplatense y acento cordobés"
+  },
+  {
+   "t": "10:00",
+   "imagen": "Mapa de Brasil y mención del gallego/portugués",
+   "voz": "Variaciones en Brasil y lenguas hermanas peninsulares"
+  },
+  {
+   "t": "10:30",
+   "imagen": "Mapa de España septentrional y meridional con audios de Madrid y Córdoba",
+   "voz": "Dialectos dentro del territorio español"
+  },
+  {
+   "t": "11:00",
+   "imagen": "Contraste de clases sociales en una misma ciudad",
+   "voz": "Variación socioeconómica y sociolectos"
+  },
+  {
+   "t": "11:30",
+   "imagen": "Persona aprendiendo una segunda lengua con dificultades de pronunciación",
+   "voz": "Adquisición tardía y acento extranjero"
+  },
+  {
+   "t": "12:00",
+   "imagen": "Podio con diferentes personajes a la misma altura",
+   "voz": "Desmitificación de que existan acentos superiores"
+  },
+  {
+   "t": "12:30",
+   "imagen": "Actor de doblaje ante el micrófono en pantalla de televisor",
+   "voz": "El artificio comercial del español neutro"
+  },
+  {
+   "t": "13:00",
+   "imagen": "Pantalla final con links de Platzi y redes sociales",
+   "voz": "Despedida e invitación a cursos en Platzi"
+  }
+ ],
+ "no_procesado": "ninguno",
+ "_meta": {
+  "video_id": "hFk_UxU74ZE",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=hFk_UxU74ZE",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=1022), ModalityTokens(modality='video', tokens=73356)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=74378 total_output_tokens=3661 total_thought_tokens=0 total_tokens=78039 total_tool_use_tokens=0",
+  "segundos": 41.0,
+  "fecha": "2026-10-13 04:44"
+ }
+}

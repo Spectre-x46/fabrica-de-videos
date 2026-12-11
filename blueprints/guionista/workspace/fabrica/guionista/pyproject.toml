@@ -1,0 +1,25 @@
+# Configuración de HERRAMIENTAS del guionista (ruff y pytest). No es un paquete instalable:
+# sin [build-system] ni [project]. El paquete se importa gracias al guionista.pth que escribe
+# fabrica/herramientas/entornos/instalar_guionista.sh.
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+# El bundle del blueprint vive dentro del repo (blueprints/guionista/workspace/ trae una copia de
+# este archivo): nunca se lintea ni se formatea.
+extend-exclude = ["blueprints"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["guionista"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib -p no:cacheprovider"
+norecursedirs = ["blueprints", ".venv*", "__pycache__", "fixtures"]

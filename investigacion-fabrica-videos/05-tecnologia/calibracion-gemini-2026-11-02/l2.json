@@ -1,0 +1,461 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "repeticiones": [
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "dos latas de refresco heladas sobre una mesa de cocina, una con polerón amarillo tiritando",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el dilema visual con la lata abrigada plantea una paradoja intuitiva muy atractiva"
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:00",
+      "quien_esta_en_pantalla": "las dos latas en la mesa y luego ambas cubiertas bajo un paño de cocina a cuadros",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "tapar el experimento genera suspenso y obliga a replantearse la intuición inicial"
+     },
+     {
+      "desde": "01:00",
+      "hasta": "01:30",
+      "quien_esta_en_pantalla": "niño en pijama en su habitación de invierno mirando con recelo un polerón frío en una silla",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la experiencia cotidiana de ponerse ropa helada en la mañana conecta de inmediato"
+     },
+     {
+      "desde": "01:30",
+      "hasta": "02:00",
+      "quien_esta_en_pantalla": "el niño con globos de diálogo contradictorios y luego la sala de clases vacía nevando afuera",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la confrontación de las dos ideas opuestas prepara bien el caso histórico escolar"
+     },
+     {
+      "desde": "02:00",
+      "hasta": "02:30",
+      "quien_esta_en_pantalla": "gorros y chalecos sobre el escritorio con termómetros y un alumno sosteniendo uno",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "el experimento de los niños de Massachusetts añade rigor empírico y curiosidad"
+     },
+     {
+      "desde": "02:30",
+      "hasta": "03:00",
+      "quien_esta_en_pantalla": "termómetros marcando 20 grados en la ropa y en la pared de la sala",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el dato contundente de que la ropa no sube de temperatura desafía la creencia popular"
+     },
+     {
+      "desde": "03:00",
+      "hasta": "03:30",
+      "quien_esta_en_pantalla": "ropa abrigada sellada en bolsas plásticas, armarios y una caja de herramientas de metal",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "muestra con humor la obstinación de los alumnos intentando salvar su hipótesis"
+     },
+     {
+      "desde": "03:30",
+      "hasta": "04:00",
+      "quien_esta_en_pantalla": "mano humana acomodándole la capucha con ternura a la lata de gaseosa",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el gesto de arropar la lata fría evidencia cómo proyectamos nuestra experiencia corporal"
+     },
+     {
+      "desde": "04:00",
+      "hasta": "04:30",
+      "quien_esta_en_pantalla": "niños corriendo al patio nevado con gorros y luego un parque frío con una banca solitaria",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "la transición del patio escolar a la baranda del parque abre una nueva incógnita sensorial"
+     },
+     {
+      "desde": "04:30",
+      "hasta": "05:00",
+      "quien_esta_en_pantalla": "mano tocando la baranda metálica escarchada comparada con la madera de la banca",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el contraste táctil entre metal y madera explica de forma brillante el engaño térmico"
+     },
+     {
+      "desde": "05:00",
+      "hasta": "05:30",
+      "quien_esta_en_pantalla": "flechas de flujo de calor saliendo de la mano hacia el metal y luego niño tocando un abrigo tibio",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la distinción entre temperatura y velocidad de transferencia de calor queda cristalina"
+     },
+     {
+      "desde": "05:30",
+      "hasta": "06:00",
+      "quien_esta_en_pantalla": "silueta humana emitiendo flechas de calor al lado de una ampolleta incandescente encendida",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la metáfora de los 100 vatios de calor corporal ilustra con precisión quién genera la energía"
+     },
+     {
+      "desde": "06:00",
+      "hasta": "06:30",
+      "quien_esta_en_pantalla": "el niño mirando el polerón y luego los niños saliendo al recreo abrigados",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "cierra la historia del aula conectando la cabeza del niño como fuente térmica"
+     },
+     {
+      "desde": "06:30",
+      "hasta": "07:00",
+      "quien_esta_en_pantalla": "niño caminando por la calle abrigado y encogiéndose sorprendido por una ráfaga de viento",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el efecto del viento introduce de manera natural la mecánica del aislamiento"
+     },
+     {
+      "desde": "07:00",
+      "hasta": "07:30",
+      "quien_esta_en_pantalla": "primer plano microscópico de las fibras de tela con burbujas de aire inmóvil atrapadas",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la visualización de las microbolsas de aire quieto aclara el mecanismo físico del aislante"
+     },
+     {
+      "desde": "07:30",
+      "hasta": "08:00",
+      "quien_esta_en_pantalla": "el paño sobre las latas con flechas de calor ambiental ingresando desde la cocina",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "invertir la dirección del flujo de calor hacia el objeto frío resuelve la trampa de la pregunta"
+     },
+     {
+      "desde": "08:00",
+      "hasta": "08:30",
+      "quien_esta_en_pantalla": "las latas descubiertas, la lata desnuda sudando y la del polerón guiñando un ojo fría",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el desenlace visual premia el razonamiento y valida el aprendizaje"
+     },
+     {
+      "desde": "08:30",
+      "hasta": "09:00",
+      "quien_esta_en_pantalla": "niño comiendo un helado de cono en la calle pensando si envolverlo en su chaqueta",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la aplicación práctica con el helado pone a prueba lo aprendido de forma divertida"
+     },
+     {
+      "desde": "09:00",
+      "hasta": "09:34",
+      "quien_esta_en_pantalla": "niño llevando el helado arropado en su polerón y luego en su cuarto entendiendo la lección",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la conclusión sintetiza con contundencia que el abrigo solo frena el intercambio de calor"
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "la narrativa mantiene la curiosidad activa todo el tiempo mediante preguntas y giros intuitivos bien explicados"
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Un ejemplo sobresaliente de divulgación que desarma un error conceptual arraigado usando animación impecable y experimentos sencillos. El ritmo es constante y la alternancia entre la teoría y ejemplos de la vida diaria funciona a la perfección."
+   },
+   "uso": {
+    "promptTokenCount": 52693,
+    "candidatesTokenCount": 3270,
+    "totalTokenCount": 57086,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 52234
+     }
+    ],
+    "thoughtsTokenCount": 1123,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "dos latas animadas sobre la mesa, la encapuchada tiritando",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la animación de la lata con polerón tiritando plantea un dilema intuitivo inmediato"
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:00",
+      "quien_esta_en_pantalla": "las latas cubiertas por un mantel a cuadros en la mesa",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el misterio de tapar las latas y pedir que apuestes sostiene la curiosidad"
+     },
+     {
+      "desde": "01:00",
+      "hasta": "01:30",
+      "quien_esta_en_pantalla": "niño con uniforme escolar mirando con frío un chaleco sobre la silla",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la escena de ponerse ropa helada en la mañana conecta con la vivencia cotidiana de cualquiera"
+     },
+     {
+      "desde": "01:30",
+      "hasta": "02:00",
+      "quien_esta_en_pantalla": "niño con bocadillos de pensamiento y luego sala de clases vacía nevando afuera",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "confronta dos ideas contradictorias y salta a un experimento histórico en un colegio"
+     },
+     {
+      "desde": "02:00",
+      "hasta": "02:30",
+      "quien_esta_en_pantalla": "sala de clases con ropa sobre la mesa y un niño sosteniendo un termómetro",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "las predicciones infantiles sobre la temperatura de la ropa muestran el error intuitivo"
+     },
+     {
+      "desde": "02:30",
+      "hasta": "03:00",
+      "quien_esta_en_pantalla": "termómetros marcando 20 grados en la ropa y la pared, luego volvemos a las latas tapadas",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el dato de que toda la ropa marca igual que la habitación desconcierta de buena forma"
+     },
+     {
+      "desde": "03:00",
+      "hasta": "03:30",
+      "quien_esta_en_pantalla": "gorros y chalecos metidos en bolsas plásticas, clósets y cajas de metal",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "las hipótesis de los niños intentando salvar su idea previa son entretenidas y didácticas"
+     },
+     {
+      "desde": "03:30",
+      "hasta": "04:00",
+      "quien_esta_en_pantalla": "mano ajustando la capucha a la lata animada y luego niño con termómetro en la sala",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la lata abrigada reaparece recordándote tu propia complicidad con la intuición errónea"
+     },
+     {
+      "desde": "04:00",
+      "hasta": "04:30",
+      "quien_esta_en_pantalla": "niños saliendo al patio nevado con gorros y luego parque solitario con banca",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "corta la respuesta del recreo para introducir el experimento sensorial de la baranda y la banca"
+     },
+     {
+      "desde": "04:30",
+      "hasta": "05:00",
+      "quien_esta_en_pantalla": "primer plano de una mano tocando la baranda de metal y luego la madera",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "explica con claridad por qué sentimos el metal más frío aunque esté a la misma temperatura"
+     },
+     {
+      "desde": "05:00",
+      "hasta": "05:30",
+      "quien_esta_en_pantalla": "niño tocando el polerón en la silla y luego sala de clases vacía con pizarra",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "enlaza la sensación táctil con la pregunta central de quién aporta realmente la energía"
+     },
+     {
+      "desde": "05:30",
+      "hasta": "06:00",
+      "quien_esta_en_pantalla": "esquema comparando una figura humana irradiando calor con una ampolleta encendida",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la analogía visual de la bombilla de 100 vatios dimensiona perfecto el calor corporal"
+     },
+     {
+      "desde": "06:00",
+      "hasta": "06:30",
+      "quien_esta_en_pantalla": "niño tiritando mirando el chaleco y luego niños corriendo felices hacia la nieve",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "retoma el misterio de los niños en el recreo vinculándolo con el cuerpo humano como fuente"
+     },
+     {
+      "desde": "06:30",
+      "hasta": "07:00",
+      "quien_esta_en_pantalla": "niño caminando abrigado por la calle otoñal sorprendido por una ráfaga de viento",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el viento congelando al caminar expone la falla del modelo mental de que el abrigo guarda calor"
+     },
+     {
+      "desde": "07:00",
+      "hasta": "07:30",
+      "quien_esta_en_pantalla": "primer plano microscópico de fibras textiles con burbujas de aire y flechas térmicas",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la visualización de los bolsillos de aire estancado aclara la física del aislamiento térmico"
+     },
+     {
+      "desde": "07:30",
+      "hasta": "08:00",
+      "quien_esta_en_pantalla": "mesa de cocina con las latas bajo el mantel y flechas de calor ambiental entrando",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "aplica el mismo principio del freno aislante en reversa desde el ambiente cálido hacia las latas"
+     },
+     {
+      "desde": "08:00",
+      "hasta": "08:30",
+      "quien_esta_en_pantalla": "las dos latas descubiertas, la desnuda chorreando y la encapuchada guiñando el ojo",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "el desenlace de la apuesta inicial se revela de manera gráfica, simpática y contundente"
+     },
+     {
+      "desde": "08:30",
+      "hasta": "09:00",
+      "quien_esta_en_pantalla": "niño caminando por la calle con un cono de helado en la mano",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "plantea un nuevo dilema práctico sobre envolver un helado en el polerón para llegar a casa"
+     },
+     {
+      "desde": "09:00",
+      "hasta": "09:34",
+      "quien_esta_en_pantalla": "niño llevando el helado envuelto en su abrigo y luego reflexionando con su chaleco",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "cierra con elegancia demostrando que el aislante protege tanto del aire como del calor de la propia mano"
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "mantiene un ritmo narrativo impecable con enigmas progresivos y analogías intuitivas"
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 5,
+     "la_pregunta_me_toca": 5
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un ejemplo brillante de divulgación científica que desmonta un prejuicio intuitivo común con experimentos reales, ritmo impecable y animaciones expresivas. La estructura de apuestas y preguntas prácticas mantiene al espectador pensando y aprendiendo sin sentirse sermoneado."
+   },
+   "uso": {
+    "promptTokenCount": 52693,
+    "candidatesTokenCount": 3275,
+    "totalTokenCount": 59503,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 52234
+     }
+    ],
+    "thoughtsTokenCount": 3535,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}

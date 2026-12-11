@@ -1,0 +1,378 @@
+{
+ "idioma_narracion": "espanol",
+ "gancho": {
+  "tipo": "afirmacion cotidiana",
+  "t_pregunta_titulo_dicha": "00:41",
+  "primeros_15s_que_pasa": "La cámara desciende por una pirámide vertical interminable rematada con un cartel que dice 'Éxito y Felicidad', mientras la voz en off explica cómo el sistema económico actual exige un crecimiento continuo infinito.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "problema con protagonista",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:47",
+    "titulo_o_tema": "El mito del crecimiento perpetuo y la pregunta central",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:48",
+    "hasta": "02:18",
+    "titulo_o_tema": "Antecedentes históricos y el informe Los límites del crecimiento",
+    "rotulo_en_pantalla": "Los límites Del Crecimiento"
+   },
+   {
+    "desde": "02:19",
+    "hasta": "03:34",
+    "titulo_o_tema": "Los límites planetarios y la huella ecológica actual",
+    "rotulo_en_pantalla": "Día del sobregiro de la Tierra 1970 - 2021"
+   },
+   {
+    "desde": "03:35",
+    "hasta": "04:35",
+    "titulo_o_tema": "Desigualdad, consumismo y replanteamiento de necesidades",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "04:36",
+    "hasta": "06:35",
+    "titulo_o_tema": "Modelos alternativos: Desarrollo Sostenible, ODS y Economía de la Dona",
+    "rotulo_en_pantalla": "DESARROLLO SOSTENIBLE"
+   },
+   {
+    "desde": "06:36",
+    "hasta": "07:49",
+    "titulo_o_tema": "La transformación cultural y educativa necesaria",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "07:50",
+    "hasta": "08:10",
+    "titulo_o_tema": "Llamado a la acción y cierre",
+    "rotulo_en_pantalla": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "No hay un protagonista individual continuo; se utiliza una variedad de personajes arquetípicos para ilustrar situaciones sociales y ambientales.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Niña con coleta castaña, camiseta blanca y vaqueros con lupa",
+   "rol": "Mascota / intro del canal Curiosamente",
+   "apariciones": [
+    "00:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "John Evelyn con traje de época siglo XVII plantando un árbol",
+   "rol": "Figura histórica",
+   "apariciones": [
+    "01:06"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Dos empresarios sonrientes idénticos con traje negro y maletines de billetes",
+   "rol": "Representación de la ambición corporativa",
+   "apariciones": [
+    "02:46"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Persona con traje hermético amarillo y máscara de gas",
+   "rol": "Futuro distópico contaminado",
+   "apariciones": [
+    "03:35"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "00:03",
+   "concepto": "Crecimiento económico infinito",
+   "metafora_u_objeto_cotidiano": "Una pirámide escalonada que sube infinitamente hacia las nubes",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "03:13",
+   "concepto": "Capacidad de regeneración de la Tierra",
+   "metafora_u_objeto_cotidiano": "1.75 planetas representados con un segundo globo terráqueo al que le falta una mordida",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "03:46",
+   "concepto": "Distribución desigual de recursos",
+   "metafora_u_objeto_cotidiano": "Una pizza repartida desigualmente donde alguien se lleva casi todo",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "04:30",
+   "concepto": "Consumismo inducido por publicidad",
+   "metafora_u_objeto_cotidiano": "Una marioneta atada a hilos gritando por comprar caprichos",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "05:31",
+   "concepto": "Diseño modular y circular",
+   "metafora_u_objeto_cotidiano": "Bloques de construcción estilo Lego formando y reformando una casa",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "40 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "linea de tiempo"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:02",
+    "texto": "ÉXITO Y FELICIDAD"
+   },
+   {
+    "t": "00:42",
+    "texto": "¿Podemos seguir creciendo sin límites?"
+   },
+   {
+    "t": "01:07",
+    "texto": "1662 John Evelyn"
+   },
+   {
+    "t": "01:24",
+    "texto": "Los límites Del Crecimiento 1972"
+   },
+   {
+    "t": "01:55",
+    "texto": "CATÁSTROFE"
+   },
+   {
+    "t": "03:13",
+    "texto": "1.75 planetas Tierra"
+   },
+   {
+    "t": "04:06",
+    "texto": "10 mil millones / 8 mil millones"
+   },
+   {
+    "t": "04:37",
+    "texto": "DESARROLLO SOSTENIBLE"
+   },
+   {
+    "t": "07:13",
+    "texto": "APRENDER: CONOCER, HACER, SER, VIVIR"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "01:26",
+    "que": "Foto de la portada del libro 'The Limits to Growth'",
+    "credito_visible": "literal"
+   },
+   {
+    "t": "06:24",
+    "que": "Video real de una mina a cielo abierto con maquinaria pesada",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [],
+  "chistes_visuales": [
+   {
+    "t": "00:24",
+    "que": "Dirigible publicitario anunciando una absurda 'cuchara eléctrica'"
+   },
+   {
+    "t": "04:31",
+    "que": "Marioneta humana histérica exigiendo un 'unicornio' y un 'reloj de oro'"
+   },
+   {
+    "t": "05:56",
+    "que": "Una pesa enorme de una tonelada aplasta un teléfono móvil antiguo"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "07:36",
+  "tipo": [
+   "pregunta abierta",
+   "llamado a la accion",
+   "tarjeta de videos"
+  ],
+  "cita": "¿Tú cómo te imaginas un mundo sostenible? Cambiemos el paradigma. En la descripción te dejamos un enlace con 170 pequeñas acciones...",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculina",
+  "ppm_estimado": 135,
+  "tono": "educativo, reflexivo, claro y divulgativo",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "04:30",
+    "que": "Efecto de voz aguda/chillante interpretando los gritos caprichosos de la marioneta"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 55,
+  "cortes_por_minuto": 6.8,
+  "transiciones_tipicas": [
+   "corte seco",
+   "camara que se mueve sobre escenario continuo",
+   "zoom"
+  ],
+  "estado": "OBSERVADO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "tonos pastel de fondo blanco/gris con acentos vivos en verde, naranja, azul y amarillo",
+  "fondo_tipico": "fondo claro con patron de panal hexagonal translucido",
+  "personajes_dibujados": true,
+  "camara": "paneos",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:46",
+    "que": "whoosh / transicion al portal espacial",
+    "con_que_imagen": "intro del canal Curiosamente"
+   },
+   {
+    "t": "01:54",
+    "que": "efecto de impacto sonoro o alarma",
+    "con_que_imagen": "texto de CATÁSTROFE en la pantalla de simulación"
+   },
+   {
+    "t": "05:56",
+    "que": "golpe sordo",
+    "con_que_imagen": "pesa aplastando el celular"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "08:10",
+    "caracter": "musica instrumental ritmica, reflexiva y motivadora",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Pirámide ascendente infinita y publicidad en zepelín",
+   "voz": "El sistema económico actual persigue el crecimiento perpetuo y crea falsas necesidades."
+  },
+  {
+   "t": "00:30",
+   "imagen": "Ciclo de crecimiento, producción y consumo; entrada de cabecera",
+   "voz": "Se plantea la pregunta de si podemos seguir creciendo sin límites."
+  },
+  {
+   "t": "01:00",
+   "imagen": "Evolución urbana hacia la contaminación y referencia a John Evelyn en 1662",
+   "voz": "La actividad humana daña el entorno; ya desde el siglo XVII se advertía sobre la deforestación."
+  },
+  {
+   "t": "01:30",
+   "imagen": "Gráfico de simulación en computadora retro de 'Los límites del crecimiento'",
+   "voz": "En 1972 el estudio proyectó un colapso en 100 años si no se frenaba el modelo."
+  },
+  {
+   "t": "02:00",
+   "imagen": "Industria petrolera y científica ignorando advertencias; planeta fragmentándose",
+   "voz": "El informe fue criticado, pero demostró que el crecimiento infinito en un planeta finito es imposible."
+  },
+  {
+   "t": "02:30",
+   "imagen": "Diagrama de los nueve límites planetarios sobre la Tierra",
+   "voz": "Científicos definieron nueve límites planetarios, habiendo superado ya cinco de ellos."
+  },
+  {
+   "t": "03:00",
+   "imagen": "Empresarios estrechando manos, tala indiscriminada y acumulación de basura",
+   "voz": "Tratamos los recursos como infinitos y asumimos falsamente que los desechos desaparecen solos."
+  },
+  {
+   "t": "03:30",
+   "imagen": "Gráfico del día de sobregiro ecológico y persona con máscara de gas",
+   "voz": "Consumimos 1.75 planetas al año, endeudándonos con los recursos de futuras generaciones."
+  },
+  {
+   "t": "04:00",
+   "imagen": "Reparto de pizza desigual y góndolas de supermercado repletas",
+   "voz": "Producimos comida para 10 mil millones, pero 820 millones pasan hambre por mala distribución."
+  },
+  {
+   "t": "04:30",
+   "imagen": "Marioneta de consumo y diagrama de Venn del Desarrollo Sostenible",
+   "voz": "Debemos cubrir necesidades reales, no caprichos, buscando un desarrollo sostenible y regenerativo."
+  },
+  {
+   "t": "05:00",
+   "imagen": "Los 17 Objetivos de Desarrollo Sostenible (ODS) de la ONU",
+   "voz": "La ONU estableció 17 objetivos articulando los aspectos económicos, sociales y ambientales."
+  },
+  {
+   "t": "05:30",
+   "imagen": "Gráfico de la Economía de la Dona y casa construida con bloques modulares",
+   "voz": "Modelos como la Economía de la Dona proponen economía circular, modular y regenerativa."
+  },
+  {
+   "t": "06:00",
+   "imagen": "Obsolescencia programada de dispositivos y comparación de costes de ropa",
+   "voz": "Debe erradicarse la obsolescencia y aplicarse la contabilidad de costes ambientales reales."
+  },
+  {
+   "t": "06:30",
+   "imagen": "Escalones institucionales hacia la sostenibilidad y profesionales diversos",
+   "voz": "La transformación exige cambios políticos, económicos y especialmente de mentalidad y valores."
+  },
+  {
+   "t": "07:00",
+   "imagen": "Templo del aprendizaje con cuatro pilares y personas viviendo en armonía verde",
+   "voz": "La educación integral es clave para imaginar e instaurar un futuro sostenible y equitativo."
+  },
+  {
+   "t": "07:30",
+   "imagen": "Folleto con 170 acciones diarias y pantalla final con llamadas a suscribirse",
+   "voz": "Llamado a la acción del espectador y recomendación de recursos en la descripción."
+  }
+ ],
+ "no_procesado": "ninguna",
+ "_meta": {
+  "video_id": "S6Zxmc1sQnA",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=S6Zxmc1sQnA",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=1022), ModalityTokens(modality='video', tokens=44501)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=45523 total_output_tokens=3870 total_thought_tokens=0 total_tokens=49393 total_tool_use_tokens=0",
+  "segundos": 31.5,
+  "fecha": "2026-10-13 04:48"
+ }
+}

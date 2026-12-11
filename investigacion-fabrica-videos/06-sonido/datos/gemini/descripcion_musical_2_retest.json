@@ -1,0 +1,166 @@
+{
+  "extractos": {
+    "planetas_atmo_0130-0205": {
+      "instrumentos_seguros": [
+        "sintetizador pad",
+        "secuencia/arpegio de sintetizador suave",
+        "bajo sintetizado / sub-bass"
+      ],
+      "instrumentos_posibles": [
+        "pulsos electrónicos sutiles"
+      ],
+      "textura": "mixta (colchón de sinte sostenido con arpegio rítmico continuo)",
+      "armonia": "progresión lenta; modo menor/dórico; consonante y reflexiva",
+      "movimiento_melodico": "motivo breve repetitivo en el arpegio en registro medio-agudo",
+      "dinamica": "plana con sutiles variaciones de filtro",
+      "pulso": "pulso claro, bpm aprox 115",
+      "espacio": "reverb larga; estéreo amplio",
+      "sensacion": [
+        "espacial",
+        "científica",
+        "curiosa",
+        "reflexiva",
+        "tecnológica"
+      ],
+      "artefactos_separacion": "voz fantasma inteligible filtrada a partir de 00:23 ('en sentido contrario... eje perpendicular...')",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 23,
+          "que": "residuo vocal audible de la locución original"
+        },
+        {
+          "t_aprox_s": 31,
+          "que": "residuo vocal en segundo plano"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "planetas_mix_0000-0030": {
+      "instrumentos_seguros": [
+        "sintetizador pad",
+        "secuencia/arpegio de sintetizador suave",
+        "bajo sintetizado"
+      ],
+      "instrumentos_posibles": [
+        "sintetizador tipo plucks"
+      ],
+      "textura": "mixta (cama de sintetizador con arpegio bajo voz hablada predominante)",
+      "armonia": "progresión lenta; modo menor; consonante y didáctica",
+      "movimiento_melodico": "motivo breve en arpegio de fondo",
+      "dinamica": "plana (diseñada como fondo de locución)",
+      "pulso": "pulso claro, bpm aprox 115",
+      "espacio": "reverb moderada en la música; estéreo",
+      "sensacion": [
+        "divulgativa",
+        "didáctica",
+        "espacial",
+        "curiosa",
+        "amable"
+      ],
+      "artefactos_separacion": "ninguno (mezcla original con locución frontal)",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 0,
+          "que": "inicio de locución principal ('¿Por qué los planetas son redondos...?')"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "cristiada_atmo_0430-0530": {
+      "instrumentos_seguros": [
+        "cuerdas frotadas graves (violonchelos/contrabajos)",
+        "dron grave / sub-bass"
+      ],
+      "instrumentos_posibles": [
+        "sintetizador atmosférico oscuro",
+        "campana o metal resonante lejano",
+        "procesado orquestal"
+      ],
+      "textura": "dron y colchón sostenido",
+      "armonia": "estática con notas de tensión pedal; modo menor/modal; sombría y ligeramente disonante",
+      "movimiento_melodico": "ninguno (mantas sonoras estáticas con micro-modulaciones tímbricas)",
+      "dinamica": "swells lentos de tensión acumulada",
+      "pulso": "sin pulso",
+      "espacio": "reverb larga; estéreo profundo",
+      "sensacion": [
+        "sombría",
+        "fúnebre",
+        "dramática",
+        "opresiva",
+        "tensa",
+        "histórica"
+      ],
+      "artefactos_separacion": "residuos de voz espectral apagada (00:08-00:15) y posible golpe sordo/artefacto seco al final",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 9,
+          "que": "residuo vocal de locución ('asistencia...')"
+        },
+        {
+          "t_aprox_s": 58,
+          "que": "golpe percusivo seco / portazo o ruido de sala"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "cristiada_atmo_0255-0345": {
+      "instrumentos_seguros": [
+        "dron grave continuo",
+        "cuerdas graves / pads orquestales oscuros",
+        "campana/impacto metálico resonante"
+      ],
+      "instrumentos_posibles": [
+        "percusión tipo madera/tic-tac discreto"
+      ],
+      "textura": "dron y colchón sostenido con eventos metálicos aislados",
+      "armonia": "estática; modo menor/ambiguo; disonante y opresiva",
+      "movimiento_melodico": "ninguno",
+      "dinamica": "swells lentos",
+      "pulso": "sin pulso (salvo sutil percusión rítmica aislada tipo reloj a partir de 00:34)",
+      "espacio": "reverb muy larga; estéreo",
+      "sensacion": [
+        "desoladora",
+        "ominosa",
+        "solemne",
+        "tensa",
+        "misteriosa",
+        "pesada"
+      ],
+      "artefactos_separacion": "siseo y formantes vocales atenuados de la voz eliminada",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 7,
+          "que": "tañido de campana o impacto metálico con decaimiento largo"
+        },
+        {
+          "t_aprox_s": 15,
+          "que": "segundo tañido metálico resonante"
+        },
+        {
+          "t_aprox_s": 34,
+          "que": "entrada de patrón tenue tipo tic-tac / madera"
+        }
+      ],
+      "certeza_global": "alta"
+    }
+  },
+  "comparacion": {
+    "misma_pieza_musical": "no; son dos proyectos claramente diferenciados: los dos extractos de 'planetas' forman parte de la misma composición sintética/electrónica continua, mientras que los dos de 'cristiada' pertenecen a un mismo fondo documental dramático/orquestal.",
+    "misma_instrumentacion": "'planetas' se basa íntegramente en sintetizadores analógicos/digitales y pulsos secuenciados; 'cristiada' emplea cuerdas orquestales graves frotadas, drones oscuros y percusiones metálicas/campanas procesadas.",
+    "misma_estetica": "'planetas' maneja una estética sci-fi/divulgativa brillante y reflexiva; 'cristiada' aborda una estética cinematográfica de tragedia histórica, lúgubre y opresiva.",
+    "diferencias_principales": "'planetas' cuenta con pulso rítmico constante y armonía tonal diáfana; 'cristiada' carece de pulso evidente, basándose en la textura, el estatismo armónico y la tensión modal.",
+    "parecido_con_neoclasico_ambient": "'cristiada' encaja con la vertiente dark neoclassical ambient underscore gracias al protagonismo de cuerdas acústicas graves, campanas fúnebres y ausencia de beat; 'planetas' pertenece al electronic ambient underscore y carece de elementos neoclásicos."
+  },
+  "descripcion_para_buscar_o_generar": "A dark, tension-filled neoclassical ambient underscore driven by bowed low string drones, sub-bass rumbles, and distant tolling metallic bells. Unhurried and devoid of rhythm or melody, crafted to underline solemn, tragic, or suspenseful historical documentary scenes.",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "extractos": [
+      "planetas_atmo_0130-0205=planetas_atmo_0130-0205.mp3",
+      "planetas_mix_0000-0030=planetas_mix_0000-0030.mp3",
+      "cristiada_atmo_0430-0530=cristiada_atmo_0430-0530.mp3",
+      "cristiada_atmo_0255-0345=cristiada_atmo_0255-0345.mp3"
+    ],
+    "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=742), ModalityTokens(modality='audio', tokens=4375)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=5117 total_output_tokens=1830 total_thought_tokens=2549 total_tokens=9496 total_tool_use_tokens=0",
+    "fecha": "2026-10-13 04:16"
+  }
+}

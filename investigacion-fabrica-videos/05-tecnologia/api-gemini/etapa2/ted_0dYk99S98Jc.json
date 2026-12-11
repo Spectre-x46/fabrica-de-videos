@@ -1,0 +1,319 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "epigrafe o cita",
+  "t_pregunta_titulo_dicha": "no",
+  "primeros_15s_que_pasa": "Aparece una cita de Thomas Lynch sobre el inodoro de descarga; luego se traslada a la antigua Ostia donde ciudadanos romanos conversan sentados juntos en letrinas comunitarias de piedra.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "cronologia",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:44",
+    "titulo_o_tema": "Introducción y letrinas romanas",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:45",
+    "hasta": "01:31",
+    "titulo_o_tema": "Sistemas primitivos: Mesopotamia, Valle del Indo y Creta",
+    "rotulo_en_pantalla": "3000 BCE / Bronze Age"
+   },
+   {
+    "desde": "01:32",
+    "hasta": "02:04",
+    "titulo_o_tema": "Residuos, enfermedades y primeros registros de higiene",
+    "rotulo_en_pantalla": "1860 / 100BCE"
+   },
+   {
+    "desde": "02:05",
+    "hasta": "02:46",
+    "titulo_o_tema": "Acueductos romanos y reciclaje de heces en China",
+    "rotulo_en_pantalla": "100AD / Cloaca Maxima"
+   },
+   {
+    "desde": "02:47",
+    "hasta": "03:38",
+    "titulo_o_tema": "Edad Media en Europa: pozos negros y 'Groom of the Stool'",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:39",
+    "hasta": "04:22",
+    "titulo_o_tema": "La invención del retrete moderno: Harington, Cumming y Crapper",
+    "rotulo_en_pantalla": "1596 / 1775"
+   },
+   {
+    "desde": "04:23",
+    "hasta": "05:04",
+    "titulo_o_tema": "Tratamiento moderno y la crisis global de saneamiento",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "05:05",
+    "hasta": "05:22",
+    "titulo_o_tema": "Pregunta de cierre y créditos",
+    "rotulo_en_pantalla": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "personaje inventado",
+  "descripcion": "Una hez antropomórfica sonriente de color marrón con brazos y piernas delgados que guía visualmente la evolución histórica del saneamiento.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Masa de heces marrón con ojos, boca sonriente, brazos y piernas delgadas tipo palito",
+   "rol": "Guía conductor / representación de los desechos",
+   "apariciones": [
+    "01:36",
+    "02:18",
+    "02:44",
+    "03:07",
+    "03:39",
+    "04:10",
+    "04:30",
+    "04:50"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Ciudadanos romanos con togas blancas y coronas de laurel",
+   "rol": "Usuarios de letrinas públicas comunitarias",
+   "apariciones": [
+    "00:08",
+    "00:23"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Hombre de aspecto noble renacentista con gorguera y traje negro",
+   "rol": "Sir John Harington",
+   "apariciones": [
+    "03:44"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Reina Isabel I con corona y vestimenta real con cuello alzado",
+   "rol": "Receptora del primer inodoro moderno",
+   "apariciones": [
+    "03:49"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "01:32",
+   "concepto": "Dudas sobre el origen de los primeros sistemas de alcantarillado",
+   "metafora_u_objeto_cotidiano": "Tuberías ensambladas con forma de signo de interrogación",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "04:36",
+   "concepto": "Población mundial sin acceso a saneamiento básico",
+   "metafora_u_objeto_cotidiano": "Planeta Tierra dividido en gráfico de sectores / tarta",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "25 %",
+  "tipos": [
+   "cita",
+   "rotulo de seccion",
+   "mapa",
+   "cifra grande"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:01",
+    "texto": "“The flush toilet, more than any single invention, has civilized us in a way that religion and law could never accomplish.” - Thomas Lynch"
+   },
+   {
+    "t": "00:23",
+    "texto": "LATRINA PUBLICA"
+   },
+   {
+    "t": "00:58",
+    "texto": "MESOPOTAMIA"
+   },
+   {
+    "t": "01:52",
+    "texto": "Louis Pasteur • The Germ Theory"
+   },
+   {
+    "t": "02:15",
+    "texto": "CLOACA MAXIMA"
+   },
+   {
+    "t": "04:37",
+    "texto": "2 BILLION"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": false,
+  "ejemplos": [],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "00:19",
+    "cita": "while simultaneously attending to more urgent business."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "02:37",
+    "que": "Un cerdo corre persiguiendo alegremente a la caca antropomórfica."
+   },
+   {
+    "t": "03:28",
+    "que": "El sirviente real ausculta el estómago del rey con una trompetilla para examinar su digestión."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "05:05",
+  "tipo": [
+   "pregunta abierta",
+   "llamado a la accion",
+   "creditos"
+  ],
+  "cita": "Why isn't the planet covered in an endless stream of feces? Check out this video on the humble dung beetle...",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculina",
+  "ppm_estimado": 135,
+  "tono": "educativo, ameno, de narración histórica y divulgativa",
+  "acotaciones_o_cambios_de_voz": [],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 45,
+  "cortes_por_minuto": 9,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom",
+   "camara que se mueve sobre escenario continuo"
+  ],
+  "estado": "OBSERVADO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D con texturas",
+  "paleta": "tonos terrosos, azulados, ocres y verdes pastel con texturas de papel",
+  "fondo_tipico": "escenarios arquitectónicos estilizados y diagramas esquemáticos",
+  "personajes_dibujados": true,
+  "camara": "paneos y zooms dinámicos laterales y verticales",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:21",
+    "que": "sonido sutil de gota o plop",
+    "con_que_imagen": "romanos sentados en letrinas"
+   },
+   {
+    "t": "01:29",
+    "que": "sonido de agua vertida",
+    "con_que_imagen": "jarra arrojando agua a la letrina en Creta"
+   },
+   {
+    "t": "05:00",
+    "que": "sonido de descarga de inodoro / remolino de agua",
+    "con_que_imagen": "la caca siendo succionada por el inodoro"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:05",
+    "hasta": "05:22",
+    "caracter": "música instrumental ligera y rítmica con percusión suave y cuerdas",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Logo TED-Ed y cita de Thomas Lynch sobre el inodoro.",
+   "voz": "Música introductoria sin voz."
+  },
+  {
+   "t": "00:30",
+   "imagen": "Mujer en baño moderno conectada a una compleja red de tuberías.",
+   "voz": "Explicación de cómo las redes de alcantarillado conectan la privacidad actual."
+  },
+  {
+   "t": "01:00",
+   "imagen": "Mesopotamia y letrinas conectadas a canales de agua de la calle.",
+   "voz": "Primeros indicios de gestión de residuos en civilizaciones antiguas."
+  },
+  {
+   "t": "01:30",
+   "imagen": "Pregunta armada con tuberías y aparición del personaje de caca.",
+   "voz": "Importancia del tratamiento de residuos para la salud pública y prevención de bacterias."
+  },
+  {
+   "t": "02:00",
+   "imagen": "Nota histórica sobre olor y enfermedad en el 100 a.C. y acueductos en Roma.",
+   "voz": "Cloaca Máxima romana y transporte de desechos fuera de la ciudad."
+  },
+  {
+   "t": "02:30",
+   "imagen": "Recolector chino llevando excrementos hacia el mercado de fertilizantes.",
+   "voz": "Tradición de reciclaje agrícola de excrementos en China."
+  },
+  {
+   "t": "03:00",
+   "imagen": "Carretones nocturnos de residuos en la Europa medieval.",
+   "voz": "Involución sanitaria europea en la Edad Media y pozos negros."
+  },
+  {
+   "t": "03:30",
+   "imagen": "El 'Groom of the Stool' asistiendo al monarca inglés.",
+   "voz": "Cajas inodoro de la corte inglesa y el rol de los sirvientes reales."
+  },
+  {
+   "t": "04:00",
+   "imagen": "Desarrollo del sifón en S y U para bloquear malos olores.",
+   "voz": "Invenciones de John Harington, Alexander Cumming y Thomas Crapper."
+  },
+  {
+   "t": "04:30",
+   "imagen": "Inodoros modernos frente al gráfico mundial de carencia sanitaria.",
+   "voz": "Miles de millones de personas sin acceso a inodoros seguros."
+  },
+  {
+   "t": "05:00",
+   "imagen": "Remolino de agua descargando al personaje y tuberías con créditos.",
+   "voz": "Llamado a ver el video sobre el escarabajo pelotero."
+  }
+ ],
+ "no_procesado": "ninguna",
+ "_meta": {
+  "video_id": "0dYk99S98Jc",
+  "canal": "ted",
+  "url": "https://www.youtube.com/watch?v=0dYk99S98Jc",
+  "model": "gemini-3.7-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=1022), ModalityTokens(modality='video', tokens=29302)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=30324 total_output_tokens=2729 total_thought_tokens=0 total_tokens=33053 total_tool_use_tokens=0",
+  "segundos": 72.7,
+  "fecha": "2026-10-13 11:07"
+ }
+}

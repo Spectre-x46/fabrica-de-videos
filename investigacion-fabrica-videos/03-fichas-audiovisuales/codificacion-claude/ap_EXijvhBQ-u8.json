@@ -1,0 +1,395 @@
+{
+ "idioma_narracion": "español (de España)",
+ "gancho": {
+  "tipo": "otro",
+  "t_pregunta_titulo_dicha": "no",
+  "primeros_15s_que_pasa": "Arranca en un lienzo blanco con una mano que dibuja con rotulador (0:00). La voz define de entrada: 'La Guerra Fría fue un enfrentamiento iniciado al finalizar la Segunda Guerra Mundial en 1945.' Se dibuja la bandera híbrida EE. UU./URSS con el rótulo 'LA GUERRA FRÍA', un misil y la esvástica tachada con 'Segunda Guerra Mundial' (0:05); a los 0:15 aparecen el Tío Sam y un oso ruso a ambos lados de un mapamundi con '1945'. Es una definición directa, sin pregunta ni escena: gancho de tipo definición/tesis. La pregunta '¿Por qué se llamó Guerra Fría?' llega a los 0:21.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "cronologia",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:49",
+    "titulo_o_tema": "Definición, los dos bloques y por qué se llamó 'fría'; razones ideológicas, políticas, económicas y propagandísticas",
+    "rotulo_en_pantalla": "¿POR QUÉ SE LLAMÓ GUERRA FRÍA?"
+   },
+   {
+    "desde": "00:49",
+    "hasta": "01:23",
+    "titulo_o_tema": "Antecedentes: Revolución Rusa de 1917 y guerra civil rusa",
+    "rotulo_en_pantalla": "1917 / Triunfo Revolución Rusa"
+   },
+   {
+    "desde": "01:23",
+    "hasta": "02:09",
+    "titulo_o_tema": "1945: Yalta, Potsdam y división de Alemania",
+    "rotulo_en_pantalla": "LA CONFERENCIA DE YALTA / LA CONFERENCIA DE POTSDAM / DIVISIÓN DE ALEMANIA"
+   },
+   {
+    "desde": "02:09",
+    "hasta": "02:56",
+    "titulo_o_tema": "Plan Marshall",
+    "rotulo_en_pantalla": "PLAN MARSHALL"
+   },
+   {
+    "desde": "02:56",
+    "hasta": "03:33",
+    "titulo_o_tema": "OTAN, Pacto de Varsovia y telón de acero",
+    "rotulo_en_pantalla": "OTAN / PACTO DE VARSOVIA / TELÓN DE ACERO"
+   },
+   {
+    "desde": "03:33",
+    "hasta": "04:09",
+    "titulo_o_tema": "Guerra civil china y guerra de Corea; muerte de Stalin",
+    "rotulo_en_pantalla": "GUERRA CIVIL CHINA / Guerra de Corea"
+   },
+   {
+    "desde": "04:09",
+    "hasta": "04:54",
+    "titulo_o_tema": "Emigración este-oeste y Muro de Berlín",
+    "rotulo_en_pantalla": "Construcción Muro de Berlín / DIVISIÓN DE BERLÍN"
+   },
+   {
+    "desde": "04:54",
+    "hasta": "05:36",
+    "titulo_o_tema": "Riesgo nuclear, Cuba y crisis de los misiles",
+    "rotulo_en_pantalla": "RIESGO NUCLEAR / BATISTA / CASTRO"
+   },
+   {
+    "desde": "05:36",
+    "hasta": "05:59",
+    "titulo_o_tema": "Guerra de Vietnam",
+    "rotulo_en_pantalla": "GUERRA DE VIETNAM"
+   },
+   {
+    "desde": "05:59",
+    "hasta": "06:32",
+    "titulo_o_tema": "Espionaje y carrera espacial",
+    "rotulo_en_pantalla": "CARRERA ESPACIAL"
+   },
+   {
+    "desde": "06:32",
+    "hasta": "07:07",
+    "titulo_o_tema": "Reagan, Thatcher y Doctrina Reagan",
+    "rotulo_en_pantalla": "Gasto Militar / Imperio del Mal / Reagan Doc[trina]"
+   },
+   {
+    "desde": "07:07",
+    "hasta": "07:35",
+    "titulo_o_tema": "Caída del Muro (1989) y fin de la Guerra Fría; presente",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "07:35",
+    "hasta": "07:57",
+    "titulo_o_tema": "Tarjeta final de Patreon",
+    "rotulo_en_pantalla": "Entra en PATREON"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "No hay un protagonista que guíe el relato: el narrador en off recorre hechos y figuras históricas en orden cronológico. El Tío Sam y el oso ruso funcionan como emblemas de los dos bloques, no como protagonistas que actúen.",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Tío Sam: anciano de barba blanca con sombrero de copa de barras y estrellas, chaqueta azul con estrellas; emblema del bloque occidental capitalista",
+   "rol": "personificación de EE. UU. / bloque occidental",
+   "apariciones": [
+    "00:15",
+    "00:45",
+    "03:15",
+    "06:45",
+    "07:15",
+    "07:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Oso pardo con gorro y uniforme rojo con hombreras doradas (estilo soviético); emblema del bloque del este comunista",
+   "rol": "personificación de la URSS / bloque del este",
+   "apariciones": [
+    "00:15",
+    "00:45",
+    "07:15",
+    "07:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Retratos enmarcados de figuras reales dibujados en caricatura: Stalin, Churchill, Roosevelt, Hitler, George Marshall, Mao Zedong, Chiang Kai-shek, Nikita Khrushchev, Batista, Castro, Kennedy, Yuri Gagarin, Reagan, M. Thatcher",
+   "rol": "figuras históricas citadas en cada etapa",
+   "apariciones": [
+    "01:45",
+    "02:00",
+    "02:30",
+    "03:45",
+    "04:00",
+    "04:45",
+    "05:15",
+    "05:45",
+    "06:30",
+    "06:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Reagan caricaturizado como diablo con cuernos rojos junto al rótulo 'EL MONTÓN DE CENIZAS DE LA HISTORIA' e 'Imperio del Mal'",
+   "rol": "ilustra la retórica de Reagan contra la URSS",
+   "apariciones": [
+    "07:00"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "00:15",
+   "concepto": "EE. UU. y la URSS como potencias rivales",
+   "metafora_u_objeto_cotidiano": "Tío Sam frente al oso ruso",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "01:00",
+   "concepto": "erosión de las relaciones ruso-estadounidenses",
+   "metafora_u_objeto_cotidiano": "dos guantes de boxeo con banderas de EE. UU. y la URSS chocando",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "03:25",
+   "concepto": "división de Europa en dos bloques",
+   "metafora_u_objeto_cotidiano": "'telón de acero' (expresión de Churchill) dibujado como línea negra sobre el mapa de Europa",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "06:28",
+   "concepto": "EE. UU. supera a la URSS en la carrera espacial",
+   "metafora_u_objeto_cotidiano": "'les mojaron la oreja' (expresión coloquial)",
+   "se_dibuja_literalmente": false,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "95 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "linea de tiempo",
+   "mapa"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:05",
+    "texto": "LA GUERRA FRÍA"
+   },
+   {
+    "t": "00:30",
+    "texto": "¿POR QUÉ SE LLAMÓ GUERRA FRÍA?"
+   },
+   {
+    "t": "00:45",
+    "texto": "BLOQUE OCCIDENTAL CAPITALISTA"
+   },
+   {
+    "t": "01:15",
+    "texto": "Erosiones en las relaciones ruso-estadounidenses."
+   },
+   {
+    "t": "01:45",
+    "texto": "LA CONFERENCIA DE YALTA"
+   },
+   {
+    "t": "04:30",
+    "texto": "15 millones de personas emigraron"
+   },
+   {
+    "t": "05:00",
+    "texto": "RIESGO NUCLEAR"
+   },
+   {
+    "t": "06:30",
+    "texto": "CARRERA ESPACIAL"
+   },
+   {
+    "t": "07:00",
+    "texto": "EL MONTÓN DE CENIZAS DE LA HISTORIA"
+   },
+   {
+    "t": "07:45",
+    "texto": "Entra en PATREON"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": false,
+  "ejemplos": [],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "06:28",
+    "cita": "los americanos les mojaron la oreja enviando una nave tripulada a la Luna."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:15",
+    "que": "la URSS dibujada como un oso con gorro y uniforme soviético y EE. UU. como Tío Sam"
+   },
+   {
+    "t": "07:00",
+    "que": "Reagan caricaturizado como diablo con cuernos rojos junto a 'Imperio del Mal'"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "07:20",
+  "tipo": [
+   "dato extra",
+   "llamado a la accion"
+  ],
+  "cita": "Tras la caída, la tensión entre los países del antiguo comunismo y los capitalistas se acabaría diluyendo. De hecho, actualmente, la mayoría de los estados del antiguo bloque comunista han acogido las políticas e ideologías del mundo capitalista.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculina",
+  "ppm_estimado": 168,
+  "tono": "expositivo, de manual escolar, ritmo rápido y constante",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "01:36",
+    "que": "hueco de ~13 s sin voz en la transcripción (01:36-01:49), posiblemente una pausa con solo imagen o un tramo que Whisper no transcribió"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 0,
+  "cortes_por_minuto": 0,
+  "transiciones_tipicas": [
+   "camara que se mueve sobre escenario continuo",
+   "zoom"
+  ],
+  "estado": "OBSERVADO"
+ },
+ "estilo_visual": {
+  "tecnica": "pizarra",
+  "paleta": "fondo gris azulado muy claro; rojo, azul y blanco dominantes (colores de las banderas), contornos negros y algo de amarillo",
+  "fondo_tipico": "lienzo gris muy claro donde una mano real (recorte fotográfico típico de animación de pizarra) dibuja con un rotulador de Academia Play iconos, retratos, fechas en bocadillos de estrella y mapas que se acumulan en un único mural continuo; al final la cámara se aleja y muestra el mural completo (07:15-07:30)",
+  "personajes_dibujados": true,
+  "camara": "paneos",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [],
+  "musica": [],
+  "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "lienzo vacío, mano con rotulador",
+   "voz": "definición: enfrentamiento iniciado en 1945"
+  },
+  {
+   "t": "00:30",
+   "imagen": "'BLOQUE OCCIDENTAL CAPITALISTA', '¿POR QUÉ SE LLAMÓ GUERRA FRÍA?', avión, tanque, 'No hubo acciones directas', 'Conflictos derivados'",
+   "voz": "no fue una guerra al uso; razones del enfrentamiento"
+  },
+  {
+   "t": "01:00",
+   "imagen": "'1917' con Lenin dibujado, la mano dibuja",
+   "voz": "antecedentes: Revolución Rusa, erosión de relaciones"
+  },
+  {
+   "t": "01:30",
+   "imagen": "la cámara pasa entre zonas del mural (Hitler a medio dibujar)",
+   "voz": "aliados contra Hitler; Yalta"
+  },
+  {
+   "t": "02:00",
+   "imagen": "retratos de Stalin, Churchill, Roosevelt; Hitler tachado; 'DIVISIÓN DE ALEMANIA' con mapa",
+   "voz": "división de Alemania en cuatro zonas"
+  },
+  {
+   "t": "02:30",
+   "imagen": "mapa de Europa en rojo y azul, George Marshall, 'PLAN MARSHALL', '4 AÑOS'",
+   "voz": "Plan Marshall desde 1948"
+  },
+  {
+   "t": "03:00",
+   "imagen": "'OTAN', '1948', 'imperialismo económico', mapa de Europa",
+   "voz": "fundación de la OTAN"
+  },
+  {
+   "t": "03:30",
+   "imagen": "'TELÓN DE ACERO', 'PACTO DE VARSOVIA', 'Europa del Este'",
+   "voz": "telón de acero, expresión de Churchill; Mao"
+  },
+  {
+   "t": "04:00",
+   "imagen": "'República Popular China', bandera china, '1949'",
+   "voz": "Corea; muerte de Stalin, le sucede Khrushchev"
+  },
+  {
+   "t": "04:30",
+   "imagen": "'1950', '15 millones de personas emigraron', 'Control férreo', 'PACTO DE VARSOVIA'",
+   "voz": "control de pasaportes; Berlín era un coladero"
+  },
+  {
+   "t": "05:00",
+   "imagen": "'1953 Guerra de Corea', banderas de las dos Coreas, 'RIESGO NUCLEAR', 'Construcción Muro de Berlín 1961'",
+   "voz": "equilibrio por riesgo nuclear; Batista y Castro"
+  },
+  {
+   "t": "05:30",
+   "imagen": "vista amplia: '1955 PACTO DE VARSOVIA', Khrushchev, 'DIVISIÓN DE BERLÍN'",
+   "voz": "Khrushchev cede; entrada en Vietnam"
+  },
+  {
+   "t": "06:00",
+   "imagen": "'Vietnam del Sur', 'GUERRA DE VIETNAM', emblema de la CIA dibujándose",
+   "voz": "espionaje, carrera espacial"
+  },
+  {
+   "t": "06:30",
+   "imagen": "'CARRERA ESPACIAL': Sputnik 1957, Explorer I 1958, Vostok I / Yuri Gagarin 1961, Apolo XI",
+   "voz": "llegada a la Luna; Reagan 1980"
+  },
+  {
+   "t": "07:00",
+   "imagen": "'1957 1958 1961', Reagan como diablo, 'Imperio del Mal', M. Thatcher, 'Reagan Doc'",
+   "voz": "Doctrina Reagan; caída del Muro en 1989"
+  },
+  {
+   "t": "07:30",
+   "imagen": "plano general del mural completo: Tío Sam, oso, mapamundi, 'LA GUERRA FRÍA'",
+   "voz": "los antiguos estados comunistas adoptan el capitalismo"
+  }
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. No vi lo que ocurre entre fotogramas (cada 15 s), así que la secuencia exacta de dibujado y los movimientos de cámara entre ellos son inferidos. El hueco de voz 01:36-01:49 no puedo saber si es silencio real o fallo de Whisper. Whisper escribió 'guerra luso' (0:26), probablemente 'guerra al uso'. El rótulo de la sección 07:07-07:35 (caída del Muro) no cae en ningún fotograma. Notas: humor escaso, tono expositivo; 'les mojaron la oreja' es la única salida coloquial. Tras la última frase (07:31) hay una tarjeta 'Entra en PATREON' (07:45) sin voz. 0 cortes duros medidos: todo es un único lienzo recorrido por la cámara.",
+ "_meta": {
+  "video_id": "EXijvhBQ-u8",
+  "canal": "ap",
+  "url": "https://www.youtube.com/watch?v=EXijvhBQ-u8",
+  "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos",
+  "model": "claude (codificación manual asistida)",
+  "fps": 0.067,
+  "usage": "",
+  "segundos": 0,
+  "fecha": "2026-10-13"
+ }
+}

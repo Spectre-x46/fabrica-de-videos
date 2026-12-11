@@ -1,0 +1,311 @@
+{
+ "duracion_s": 155.6,
+ "fin_voz_aprox_s": 146.7,
+ "voz_dBFS_media_hablando": -26.7,
+ "atmosfera_dBFS": {
+  "mediana_hasta_fin_voz": -53.7,
+  "p90": -45.1,
+  "tras_fin_voz": -32.9
+ },
+ "diferencia_voz_menos_atmosfera_dB": 27.0,
+ "correlacion_envolventes": -0.37,
+ "atmosfera_mediana_por_10s": [
+  [
+   "0:00.00",
+   -59.3
+  ],
+  [
+   "0:10.00",
+   -61.0
+  ],
+  [
+   "0:20.00",
+   -57.1
+  ],
+  [
+   "0:30.00",
+   -55.5
+  ],
+  [
+   "0:40.00",
+   -52.2
+  ],
+  [
+   "0:50.00",
+   -52.8
+  ],
+  [
+   "1:00.00",
+   -51.8
+  ],
+  [
+   "1:10.00",
+   -52.9
+  ],
+  [
+   "1:20.00",
+   -50.9
+  ],
+  [
+   "1:30.00",
+   -49.3
+  ],
+  [
+   "1:40.00",
+   -51.6
+  ],
+  [
+   "1:50.00",
+   -63.5
+  ],
+  [
+   "2:00.00",
+   -64.8
+  ],
+  [
+   "2:10.00",
+   -62.1
+  ],
+  [
+   "2:20.00",
+   -28.1
+  ]
+ ],
+ "eventos_atmosfera": [
+  {
+   "t": "0:00.30",
+   "+dB": 17.5,
+   "pico_dBFS": -30.7,
+   "guion": "or que los planeas son redondos y giran? || La Tierra, al igual que t"
+  },
+  {
+   "t": "0:01.10",
+   "+dB": 29.7,
+   "pico_dBFS": -29.1,
+   "guion": "or que los planeas son redondos y giran? || La Tierra, al igual que t"
+  },
+  {
+   "t": "0:01.90",
+   "+dB": 28.6,
+   "pico_dBFS": -30.6,
+   "guion": "or que los planeas son redondos y giran? || La Tierra, al igual que t"
+  },
+  {
+   "t": "0:02.70",
+   "+dB": 28.4,
+   "pico_dBFS": -30.8,
+   "guion": "or que los planeas son redondos y giran? || La Tierra, al igual que t"
+  },
+  {
+   "t": "0:12.10",
+   "+dB": 24.8,
+   "pico_dBFS": -35.2,
+   "guion": "o el material hacia el centro y el único || modo de que toda la masa "
+  },
+  {
+   "t": "0:13.30",
+   "+dB": 26.3,
+   "pico_dBFS": -34.4,
+   "guion": "o el material hacia el centro y el único || modo de que toda la masa "
+  },
+  {
+   "t": "0:14.40",
+   "+dB": 29.7,
+   "pico_dBFS": -31.3,
+   "guion": "o el material hacia el centro y el único || modo de que toda la masa "
+  },
+  {
+   "t": "0:15.60",
+   "+dB": 21.7,
+   "pico_dBFS": -39.8,
+   "guion": "o el material hacia el centro y el único || modo de que toda la masa "
+  },
+  {
+   "t": "0:16.40",
+   "+dB": 16.1,
+   "pico_dBFS": -44.7,
+   "guion": "o el material hacia el centro y el único || modo de que toda la masa "
+  },
+  {
+   "t": "0:40.00",
+   "+dB": 17.6,
+   "pico_dBFS": -35.8,
+   "guion": "te proceso se llama “ajuste isostático”, || y es el que hace que las "
+  },
+  {
+   "t": "0:41.40",
+   "+dB": 18.1,
+   "pico_dBFS": -35.2,
+   "guion": "te proceso se llama “ajuste isostático”, || y es el que hace que las "
+  },
+  {
+   "t": "0:42.60",
+   "+dB": 21.5,
+   "pico_dBFS": -31.9,
+   "guion": "te proceso se llama “ajuste isostático”, || y es el que hace que las "
+  },
+  {
+   "t": "0:43.70",
+   "+dB": 11.6,
+   "pico_dBFS": -41.1,
+   "guion": "te proceso se llama “ajuste isostático”, || y es el que hace que las "
+  },
+  {
+   "t": "0:50.60",
+   "+dB": 8.7,
+   "pico_dBFS": -44.3,
+   "guion": "o altos o se caen o empujan a los demás. || En el caso de los asteroi"
+  },
+  {
+   "t": "0:51.50",
+   "+dB": 21.5,
+   "pico_dBFS": -31.5,
+   "guion": "o altos o se caen o empujan a los demás. || En el caso de los asteroi"
+  },
+  {
+   "t": "0:52.30",
+   "+dB": 8.2,
+   "pico_dBFS": -44.6,
+   "guion": "o altos o se caen o empujan a los demás. || En el caso de los asteroi"
+  },
+  {
+   "t": "1:57.10",
+   "+dB": 11.7,
+   "pico_dBFS": -52.2,
+   "guion": "Urano, que se puso loco y gira de manera || perpendicular a la eclípt"
+  },
+  {
+   "t": "2:05.00",
+   "+dB": 9.0,
+   "pico_dBFS": -55.8,
+   "guion": "orque recibieron sendos guamazos que los || voltearon de cabeza y de "
+  },
+  {
+   "t": "2:06.40",
+   "+dB": 49.8,
+   "pico_dBFS": -15.0,
+   "guion": "orque recibieron sendos guamazos que los || voltearon de cabeza y de "
+  },
+  {
+   "t": "2:09.00",
+   "+dB": 49.2,
+   "pico_dBFS": -14.5,
+   "guion": "on de cabeza y de lado, respectivamente. || En el caso de Venus podrí"
+  },
+  {
+   "t": "2:09.80",
+   "+dB": 26.4,
+   "pico_dBFS": -37.2,
+   "guion": "on de cabeza y de lado, respectivamente. || En el caso de Venus podrí"
+  },
+  {
+   "t": "2:16.50",
+   "+dB": 17.1,
+   "pico_dBFS": -38.1,
+   "guion": "al Sol, decidió quedarse ¡Curiosamente! || Te invitamos a ver nuestr"
+  },
+  {
+   "t": "2:17.30",
+   "+dB": 12.5,
+   "pico_dBFS": -36.5,
+   "guion": "vedad y sobre la formación de huracanes. || ¡Y a suscribirte a nuestr"
+  },
+  {
+   "t": "2:23.80",
+   "+dB": 12.5,
+   "pico_dBFS": -21.9,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  },
+  {
+   "t": "2:24.80",
+   "+dB": 11.1,
+   "pico_dBFS": -16.8,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  },
+  {
+   "t": "2:25.80",
+   "+dB": 8.8,
+   "pico_dBFS": -18.4,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  },
+  {
+   "t": "2:26.80",
+   "+dB": 8.6,
+   "pico_dBFS": -17.3,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  },
+  {
+   "t": "2:28.10",
+   "+dB": 8.7,
+   "pico_dBFS": -16.4,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  },
+  {
+   "t": "2:29.30",
+   "+dB": 9.0,
+   "pico_dBFS": -16.3,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  },
+  {
+   "t": "2:30.80",
+   "+dB": 11.0,
+   "pico_dBFS": -15.9,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  },
+  {
+   "t": "2:31.80",
+   "+dB": 11.1,
+   "pico_dBFS": -15.9,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  }
+ ],
+ "n_eventos": 31,
+ "eventos_por_minuto": 12.68,
+ "atmosfera_caracter": {
+  "centroide_Hz_mediana": 2730.0,
+  "planitud_mediana": 0.0025,
+  "fuerza_pulso": 0.54,
+  "tempo_bpm_estimado": 120.0
+ },
+ "cierre": {
+  "tempo_bpm": 120.0,
+  "fuerza_pulso": 0.5,
+  "nivel_dBFS": -32.9
+ },
+ "voz_f0": {
+  "mediana_Hz": 167.8,
+  "p10": 126.7,
+  "p90": 261.7,
+  "rango_st": 12.6,
+  "mediana_1a_mitad": 165.8,
+  "mediana_2a_mitad": 168.7
+ },
+ "pausas_f0_>=0.5s": {
+  "n": 7,
+  "mediana_s": 0.77,
+  "p90_s": 2.84,
+  "max_s": 5.87,
+  "n_>1s": 1,
+  "n_>1.5s": 1,
+  "por_minuto": 2.9
+ },
+ "pausas_mayores_1.2s": [
+  {
+   "desde": "2:24.96",
+   "hasta": "2:30.84",
+   "dur": 5.87,
+   "guion": "¡Y a suscribirte a nuestro canal! || "
+  }
+ ],
+ "ritmo": {
+  "palabras_subs": 431,
+  "ppm_sobre_duracion_voz": 176.0,
+  "silabas_por_s_voz_sonora": 7.05
+ },
+ "entonacion_final_por_linea_st": {
+  "n": 34,
+  "mediana": 0.7,
+  "pct_suben_>3st": 32.0,
+  "pct_bajan_<-3st": 38.0
+ }
+}

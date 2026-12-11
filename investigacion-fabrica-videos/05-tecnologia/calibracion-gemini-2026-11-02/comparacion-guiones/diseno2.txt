@@ -1,0 +1,20 @@
+Segunda ronda. Te muestro cómo quedó un diseño después de recibir críticas duras. Destruye lo que quede mal, sin elogios y sin repetir críticas ya resueltas. Si algo no se puede saber, dilo.
+
+CONTEXTO
+Fábrica automatizada de videos de divulgación en español, de 5 a 10 minutos, con ilustraciones animadas y voz clonada; canal nuevo y chico. Una sola persona, el dueño, revisa. No queremos paneles de personas. Un modelo multimodal le puso 4 o 5 de 5 en «engancha» a casi todo, incluido un video que el dueño rechazó, así que los puntajes de LLM ya no deciden. Datos propios: el dueño rechazó un guion porque «es una clase, no una historia», y dijo que le engancha que lo que oye le esté pasando a alguien que ve, y que la voz le hable.
+
+CÓMO QUEDÓ
+A. Premisas: dado un tema, un LLM propone 12 premisas distintas; cada una trae pregunta, revelación verificable, escena decisiva (la imagen que aporta lo que la voz no logra), quién o qué cambia a la vista, título y miniatura, y su riesgo más fuerte. Sin puntajes. El dueño elige.
+B. Contexto: autocompletado y videos existentes de YouTube se entregan como contexto. Nunca vetan.
+C. Prueba barata: se produce solo la escena decisiva, de 30 a 60 segundos, y el dueño la ve antes de invertir en el video completo.
+D. Guion: el motor escribe por etapas. Se sigue a quien o lo que cambia a la vista (por defecto el «tú» o una persona real; también un objeto). Héroe y guía son diagnóstico, no plantilla. Cada tramo entrega algo nuevo; la respuesta llega cuando la historia lo pida. El dueño lee el texto antes de gastar voz.
+E. Chequeos deterministas sobre el guion. Errores: órdenes al espectador, anuncios («volvamos a»), aclaraciones de producción en la voz. Avisos: nombres propios, muchas cifras en un bloque. Probados sobre guiones reales: el rechazado salta en todos; el aceptado, solo con un aviso.
+F. Revisión multimodal: describe por tramo quién está en pantalla, qué cambia, si calza con la voz y qué aporta la imagen. No puntúa.
+G. Después de publicar: una sola hipótesis por video, registrada antes. Una herramienta separa distribución (impresiones), elección (clics) y consumo (retención a 30 s), con intervalos de confianza de Wilson, y avisa cuando no se puede concluir. Ninguna regla del motor cambia por un solo video.
+
+RESPONDE, breve y concreto:
+1. Los 3 defectos más graves que quedan y cómo fallarían.
+2. ¿El dueño como único filtro es el nuevo punto ciego? ¿Cómo se reduce ese riesgo sin paneles?
+3. ¿Falta algo decisivo que sí esté a nuestro alcance, sobre todo en título y miniatura, voz o ritmo visual?
+4. ¿Qué sacarías por inútil?
+5. Si solo pudieras conservar 3 piezas, ¿cuáles?

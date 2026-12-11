@@ -1,0 +1,242 @@
+{
+ "idioma_narracion": "es",
+ "gancho": {
+  "tipo": "escena narrativa",
+  "t_pregunta_titulo_dicha": "no",
+  "primeros_15s_que_pasa": "Una manzana dorada parlante saluda a los seguidores y presenta el tema de Afrodita con una animación colorida y musical.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "cronologia",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:06",
+    "titulo_o_tema": "Introducción",
+    "rotulo_en_pantalla": "AFRODITA"
+   },
+   {
+    "desde": "00:06",
+    "hasta": "00:20",
+    "titulo_o_tema": "Nacimiento de Afrodita",
+    "rotulo_en_pantalla": "no determinable"
+   },
+   {
+    "desde": "00:20",
+    "hasta": "01:00",
+    "titulo_o_tema": "Vida y amores de Afrodita",
+    "rotulo_en_pantalla": "no determinable"
+   },
+   {
+    "desde": "01:00",
+    "hasta": "02:00",
+    "titulo_o_tema": "La manzana de la discordia y Paris",
+    "rotulo_en_pantalla": "TROYA"
+   },
+   {
+    "desde": "02:00",
+    "hasta": "02:33",
+    "titulo_o_tema": "Tragedia de Adonis y desenlace",
+    "rotulo_en_pantalla": "no determinable"
+   },
+   {
+    "desde": "02:33",
+    "hasta": "03:13",
+    "titulo_o_tema": "Cierre y anuncio del concierto",
+    "rotulo_en_pantalla": "no determinable"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "personaje mitico",
+  "descripcion": "Afrodita, la diosa del amor y la belleza, representada con cabello rubio y aspecto estilizadamente animado.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Manzana dorada con ojos y boca expresivos",
+   "rol": "Presentador",
+   "apariciones": [
+    "00:00",
+    "01:02"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Afrodita: mujer rubia con diversos atuendos modernos o clásicos",
+   "rol": "Protagonista",
+   "apariciones": [
+    "00:05",
+    "00:18",
+    "00:39",
+    "02:08"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Pascual y Rodri: dos hombres reales con ropa casual y banderas de México e Italia",
+   "rol": "Anfitriones del canal",
+   "apariciones": [
+    "02:34"
+   ],
+   "habla": true
+  }
+ ],
+ "analogias": [
+  {
+   "t": "00:27",
+   "concepto": "Viajes de la diosa",
+   "metafora_u_objeto_cotidiano": "Viaja en coche deportivo con chófer de paloma y equipaje de marca",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "20-40 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "credito de foto"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:05",
+    "texto": "AFRODITA"
+   },
+   {
+    "t": "01:08",
+    "texto": "TROYA"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "02:34",
+    "que": "Los creadores Pascual y Rodri hablando en vivo con banderas",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "02:30",
+    "cita": "Por favor, Poseidón otra vez no, por favor!"
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:29",
+    "que": "Un bebé cae sentado sobre las gafas de sol de Afrodita"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "02:33",
+  "tipo": [
+   "llamado a la accion",
+   "anuncio de evento"
+  ],
+  "cita": "Anuncio de su primer concierto en México el 9 de abril en el Teatro Metropólitan.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 2,
+  "genero_voz": "masculino",
+  "ppm_estimado": 180,
+  "tono": "musical, cómico y dinámico",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "02:34",
+    "que": "Cambio a voz real de los creadores"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 45,
+  "cortes_por_minuto": 15,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom"
+  ],
+  "estado": "OBSERVADO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "colores vivos, predominio de tonos rosados, dorados y celestes",
+  "fondo_tipico": "fondos planos con patrones o paisajes mitológicos simplificados",
+  "personajes_dibujados": true,
+  "camara": "paneos y zooms rápidos",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:14",
+    "que": "Sonido de agua chapoteando",
+    "con_que_imagen": "Nacimiento de Afrodita"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "03:14",
+    "caracter": "Canción pop rítmica y humorística sobre mitología",
+    "nivel": "protagonista"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Manzana dorada animada",
+   "voz": "Presentación del canal y del tema Afrodita"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Afrodita en la piscina con amorcillos",
+   "voz": "Canción sobre la belleza y legiones de enamorados"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Eris con la manzana dorada",
+   "voz": "La manzana de la discordia para la más guapa"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Paris eligiendo a Afrodita y Helena",
+   "voz": "El juicio de Paris y el inicio de la guerra"
+  },
+  {
+   "t": "02:00",
+   "imagen": "Muerte de Adonis y tristeza de Afrodita",
+   "voz": "La tragedia de Adonis y su dolor"
+  },
+  {
+   "t": "02:30",
+   "imagen": "Pascual y Rodri con banderas",
+   "voz": "Anuncio del concierto en México"
+  }
+ ],
+ "no_procesado": "ninguno",
+ "_meta": {
+  "video_id": "q1A7ardAe4o",
+  "canal": "dh",
+  "url": "https://www.youtube.com/watch?v=q1A7ardAe4o",
+  "fuente": "archivo local: Afrodita _ Destripando la Historia.mp4",
+  "model": "gemini-3.5-flash-lite",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=17652), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=18674 total_output_tokens=2097 total_thought_tokens=0 total_tokens=20771 total_tool_use_tokens=0",
+  "segundos": 116.4,
+  "fecha": "2026-10-13 12:17"
+ }
+}

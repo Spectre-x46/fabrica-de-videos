@@ -1,0 +1,109 @@
+{
+ "distancia_mfcc_euclidea": 81.37,
+ "distancia_mfcc_sin_c0": 54.2,
+ "tonalidad": [
+  "C mayor",
+  "E menor"
+ ],
+ "correlacion_perfiles_croma_sin_transponer": 0.792,
+ "correlacion_perfiles_croma_mejor_transposicion": {
+  "r": 0.792,
+  "semitonos": 0
+ },
+ "reutilizacion_literal": {
+  "mejor_diagonal_16s_cos": 0.981,
+  "control_barajado_p99": 0.963,
+  "control_barajado_max": 0.964,
+  "lectura": "si la mejor diagonal no supera claramente el máximo del control barajado, no hay evidencia de que compartan un pasaje musical literal"
+ },
+ "tabla": {
+  "textura.energia_armonica_pct": [
+   70.69999694824219,
+   97.19999694824219
+  ],
+  "armonia.estabilidad_croma_mediana_cos": [
+   0.968,
+   0.935
+  ],
+  "armonia.cambios_armonicos_por_min": [
+   0.82,
+   5.13
+  ],
+  "movimiento.onsets_armonicos_por_min": [
+   54.8,
+   47.3
+  ],
+  "movimiento.onsets_percusivos_por_min": [
+   23.3,
+   16.5
+  ],
+  "movimiento.fuerza_pulso_autocorr": [
+   0.508,
+   0.565
+  ],
+  "movimiento.tempo_estimado_bpm": [
+   123.0,
+   112.3
+  ],
+  "timbre.centroide_Hz_mediana": [
+   478.0,
+   193.0
+  ],
+  "timbre.rolloff85_Hz_mediana": [
+   673.0,
+   237.0
+  ],
+  "timbre.planitud_mediana": [
+   0.0,
+   0.0
+  ],
+  "dinamica.rms_1s_mediana_dBFS": [
+   -52.9,
+   -35.1
+  ],
+  "dinamica.rango_p10_p90_dB": [
+   21.2,
+   16.0
+  ],
+  "dinamica.variacion_lenta_std_10s_dB": [
+   7.8,
+   5.0
+  ],
+  "timbre.energia_por_banda_pct": [
+   {
+    "sub_<120": 27.5,
+    "graves_120-300": 23.0,
+    "medios_300-2k": 37.70000076293945,
+    "presencia_2k-5k": 2.4000000953674316,
+    "aire_>5k": 9.399999618530273
+   },
+   {
+    "sub_<120": 55.29999923706055,
+    "graves_120-300": 29.700000762939453,
+    "medios_300-2k": 11.100000381469727,
+    "presencia_2k-5k": 2.9000000953674316,
+    "aire_>5k": 1.0
+   }
+  ],
+  "timbre.notas_sostenidas_s": [
+   {
+    "n": 801,
+    "mediana": 0.21,
+    "p90": 0.56,
+    "max": 2.35
+   },
+   {
+    "n": 3712,
+    "mediana": 0.23,
+    "p90": 0.79,
+    "max": 8.96
+   }
+  ]
+ },
+ "musica_de_cierre": {
+  "costo_dtw_cola_a_vs_cola_b": 0.139,
+  "control_cola_a_vs_tramos_cuerpo_b_min": 0.259,
+  "control_mediana": 0.298,
+  "lectura": "si el costo cola-cola es claramente menor que el mínimo del control, las dos colas comparten material (misma música de cierre)"
+ }
+}

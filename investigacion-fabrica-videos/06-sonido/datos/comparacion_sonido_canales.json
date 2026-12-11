@@ -1,0 +1,324 @@
+{
+ "CM_planetas_2018": {
+  "duracion_s": 155.6,
+  "voz_dBFS": -26.6,
+  "cama_bajo_voz_dBFS": -54.1,
+  "cama_en_pausas_dBFS": -62.0,
+  "distancia_voz_cama_dB": 27.5,
+  "ducking_dB": -7.9,
+  "r_1s": -0.1,
+  "cama_presente_pct": 80.1,
+  "pct_tiempo_con_voz": 87.2,
+  "discurso_s": [
+   0.1,
+   144.0
+  ],
+  "bandas_cama_pct": {
+   "<200": 64.3,
+   "200-700": 24.1,
+   "700-2k": 6.7,
+   "2k-5k": 0.8,
+   ">5k": 4.3
+  },
+  "centroide_cama_Hz": 500
+ },
+ "CM_cristiada_2026": {
+  "duracion_s": 810.8,
+  "voz_dBFS": -21.8,
+  "cama_bajo_voz_dBFS": -37.7,
+  "cama_en_pausas_dBFS": -32.7,
+  "distancia_voz_cama_dB": 15.9,
+  "ducking_dB": 5.0,
+  "r_1s": -0.01,
+  "cama_presente_pct": 97.3,
+  "pct_tiempo_con_voz": 95.5,
+  "discurso_s": [
+   0.1,
+   809.1
+  ],
+  "bandas_cama_pct": {
+   "<200": 76.9,
+   "200-700": 17.2,
+   "700-2k": 2.8,
+   "2k-5k": 1.8,
+   ">5k": 1.4
+  },
+  "centroide_cama_Hz": 196
+ },
+ "ted_7K3KdgDcdYc": {
+  "duracion_s": 295.0,
+  "voz_dBFS": -20.8,
+  "cama_bajo_voz_dBFS": -34.5,
+  "cama_en_pausas_dBFS": -30.0,
+  "distancia_voz_cama_dB": 13.7,
+  "ducking_dB": 4.6,
+  "r_1s": 0.01,
+  "cama_presente_pct": 92.6,
+  "pct_tiempo_con_voz": 85.3,
+  "discurso_s": [
+   7.2,
+   286.2
+  ],
+  "bandas_cama_pct": {
+   "<200": 57.0,
+   "200-700": 37.1,
+   "700-2k": 5.3,
+   "2k-5k": 0.4,
+   ">5k": 0.2
+  },
+  "centroide_cama_Hz": 280
+ },
+ "ted_BGqkY-i0ZHU": {
+  "duracion_s": 340.7,
+  "voz_dBFS": -21.9,
+  "cama_bajo_voz_dBFS": -35.8,
+  "cama_en_pausas_dBFS": -36.0,
+  "distancia_voz_cama_dB": 13.9,
+  "ducking_dB": -0.2,
+  "r_1s": 0.16,
+  "cama_presente_pct": 96.4,
+  "pct_tiempo_con_voz": 76.7,
+  "discurso_s": [
+   8.3,
+   331.6
+  ],
+  "bandas_cama_pct": {
+   "<200": 79.1,
+   "200-700": 12.2,
+   "700-2k": 5.1,
+   "2k-5k": 1.8,
+   ">5k": 1.7
+  },
+  "centroide_cama_Hz": 305
+ },
+ "kz_zQGOcOUBi6s": {
+  "duracion_s": 468.8,
+  "voz_dBFS": -18.1,
+  "cama_bajo_voz_dBFS": -32.6,
+  "cama_en_pausas_dBFS": -30.8,
+  "distancia_voz_cama_dB": 14.5,
+  "ducking_dB": 1.9,
+  "r_1s": -0.13,
+  "cama_presente_pct": 100.0,
+  "pct_tiempo_con_voz": 83.2,
+  "discurso_s": [
+   0.6,
+   453.0
+  ],
+  "bandas_cama_pct": {
+   "<200": 64.6,
+   "200-700": 28.4,
+   "700-2k": 6.3,
+   "2k-5k": 0.5,
+   ">5k": 0.2
+  },
+  "centroide_cama_Hz": 316
+ },
+ "kz_W93XyXHI8Nw": {
+  "duracion_s": 594.3,
+  "voz_dBFS": -21.1,
+  "cama_bajo_voz_dBFS": -35.1,
+  "cama_en_pausas_dBFS": -33.1,
+  "distancia_voz_cama_dB": 14.1,
+  "ducking_dB": 2.1,
+  "r_1s": -0.09,
+  "cama_presente_pct": 99.4,
+  "pct_tiempo_con_voz": 82.3,
+  "discurso_s": [
+   2.5,
+   584.5
+  ],
+  "bandas_cama_pct": {
+   "<200": 88.1,
+   "200-700": 8.9,
+   "700-2k": 2.7,
+   "2k-5k": 0.2,
+   ">5k": 0.1
+  },
+  "centroide_cama_Hz": 237
+ },
+ "os_dHSQAEam2yc": {
+  "duracion_s": 383.8,
+  "voz_dBFS": -33.5,
+  "cama_bajo_voz_dBFS": -43.7,
+  "cama_en_pausas_dBFS": -45.2,
+  "distancia_voz_cama_dB": 10.3,
+  "ducking_dB": -1.4,
+  "r_1s": 0.24,
+  "cama_presente_pct": 97.6,
+  "pct_tiempo_con_voz": 75.7,
+  "discurso_s": [
+   2.4,
+   368.8
+  ],
+  "bandas_cama_pct": {
+   "<200": 74.8,
+   "200-700": 19.1,
+   "700-2k": 2.8,
+   "2k-5k": 0.8,
+   ">5k": 2.4
+  },
+  "centroide_cama_Hz": 312
+ },
+ "os_Jl3K63Rbygw": {
+  "duracion_s": 763.0,
+  "voz_dBFS": -21.7,
+  "cama_bajo_voz_dBFS": -40.9,
+  "cama_en_pausas_dBFS": -55.1,
+  "distancia_voz_cama_dB": 19.2,
+  "ducking_dB": -14.1,
+  "r_1s": 0.23,
+  "cama_presente_pct": 83.2,
+  "pct_tiempo_con_voz": 79.0,
+  "discurso_s": [
+   0.0,
+   741.3
+  ],
+  "bandas_cama_pct": {
+   "<200": 83.9,
+   "200-700": 12.3,
+   "700-2k": 2.5,
+   "2k-5k": 0.5,
+   ">5k": 0.9
+  },
+  "centroide_cama_Hz": 210
+ },
+ "ap_EXijvhBQ-u8": {
+  "duracion_s": 477.3,
+  "voz_dBFS": -21.0,
+  "cama_bajo_voz_dBFS": -42.8,
+  "cama_en_pausas_dBFS": -39.3,
+  "distancia_voz_cama_dB": 21.8,
+  "ducking_dB": 3.5,
+  "r_1s": 0.06,
+  "cama_presente_pct": 91.4,
+  "pct_tiempo_con_voz": 76.5,
+  "discurso_s": [
+   0.2,
+   468.2
+  ],
+  "bandas_cama_pct": {
+   "<200": 37.0,
+   "200-700": 39.4,
+   "700-2k": 19.7,
+   "2k-5k": 2.7,
+   ">5k": 1.2
+  },
+  "centroide_cama_Hz": 482
+ },
+ "ap_O4_2-qiWosE": {
+  "duracion_s": 251.8,
+  "voz_dBFS": -22.6,
+  "cama_bajo_voz_dBFS": -42.1,
+  "cama_en_pausas_dBFS": -38.3,
+  "distancia_voz_cama_dB": 19.6,
+  "ducking_dB": 3.9,
+  "r_1s": -0.03,
+  "cama_presente_pct": 93.8,
+  "pct_tiempo_con_voz": 79.0,
+  "discurso_s": [
+   0.9,
+   235.7
+  ],
+  "bandas_cama_pct": {
+   "<200": 62.1,
+   "200-700": 19.7,
+   "700-2k": 17.8,
+   "2k-5k": 0.2,
+   ">5k": 0.3
+  },
+  "centroide_cama_Hz": 171
+ },
+ "qf_YxELlBMP6W4": {
+  "duracion_s": 458.9,
+  "voz_dBFS": -22.8,
+  "cama_bajo_voz_dBFS": -43.6,
+  "cama_en_pausas_dBFS": -44.0,
+  "distancia_voz_cama_dB": 20.8,
+  "ducking_dB": -0.4,
+  "r_1s": 0.1,
+  "cama_presente_pct": 92.7,
+  "pct_tiempo_con_voz": 83.8,
+  "discurso_s": [
+   0.2,
+   447.3
+  ],
+  "bandas_cama_pct": {
+   "<200": 94.9,
+   "200-700": 2.7,
+   "700-2k": 1.4,
+   "2k-5k": 0.7,
+   ">5k": 0.3
+  },
+  "centroide_cama_Hz": 223
+ },
+ "qf_zSuD10EuIrk": {
+  "duracion_s": 685.1,
+  "voz_dBFS": -20.5,
+  "cama_bajo_voz_dBFS": -37.1,
+  "cama_en_pausas_dBFS": -35.9,
+  "distancia_voz_cama_dB": 16.6,
+  "ducking_dB": 1.2,
+  "r_1s": -0.05,
+  "cama_presente_pct": 89.7,
+  "pct_tiempo_con_voz": 85.4,
+  "discurso_s": [
+   0.5,
+   673.4
+  ],
+  "bandas_cama_pct": {
+   "<200": 92.9,
+   "200-700": 5.0,
+   "700-2k": 1.4,
+   "2k-5k": 0.5,
+   ">5k": 0.2
+  },
+  "centroide_cama_Hz": 86
+ },
+ "dh_q1A7ardAe4o": {
+  "duracion_s": 193.9,
+  "voz_dBFS": -25.0,
+  "cama_bajo_voz_dBFS": -25.2,
+  "cama_en_pausas_dBFS": -35.7,
+  "distancia_voz_cama_dB": 0.2,
+  "ducking_dB": -10.4,
+  "r_1s": -0.04,
+  "cama_presente_pct": 96.9,
+  "pct_tiempo_con_voz": 88.1,
+  "discurso_s": [
+   0.2,
+   191.5
+  ],
+  "bandas_cama_pct": {
+   "<200": 84.6,
+   "200-700": 11.1,
+   "700-2k": 1.1,
+   "2k-5k": 1.4,
+   ">5k": 1.8
+  },
+  "centroide_cama_Hz": 237
+ },
+ "dh_azzEfyGUfX0": {
+  "duracion_s": 223.6,
+  "voz_dBFS": -18.1,
+  "cama_bajo_voz_dBFS": -17.8,
+  "cama_en_pausas_dBFS": -25.9,
+  "distancia_voz_cama_dB": -0.4,
+  "ducking_dB": -8.2,
+  "r_1s": 0.41,
+  "cama_presente_pct": 98.6,
+  "pct_tiempo_con_voz": 88.6,
+  "discurso_s": [
+   1.2,
+   221.2
+  ],
+  "bandas_cama_pct": {
+   "<200": 84.0,
+   "200-700": 7.4,
+   "700-2k": 4.1,
+   "2k-5k": 3.7,
+   ">5k": 0.8
+  },
+  "centroide_cama_Hz": 316
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "idioma_narracion": "espanol latinoamericano",
+ "gancho": {
+  "tipo": "pregunta personal al espectador",
+  "t_pregunta_titulo_dicha": "00:12",
+  "primeros_15s_que_pasa": "Se muestran portadas de periódicos del mundo con noticias sobre terrorismo y Siria, fotos de bombardeos y refugiados, hasta plantear la pregunta central: ¿A qué se debe el conflicto en Siria?",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "cronologia",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:16",
+    "titulo_o_tema": "Introducción y pregunta detonante",
+    "rotulo_en_pantalla": "¿A qué se debe el conflicto en Siria?"
+   },
+   {
+    "desde": "00:16",
+    "hasta": "00:40",
+    "titulo_o_tema": "Historia antigua y posición estratégica / petróleo",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:40",
+    "hasta": "01:14",
+    "titulo_o_tema": "Imperio Otomano y Acuerdos Sykes-Picot",
+    "rotulo_en_pantalla": "Acuerdos Sykes-Picot"
+   },
+   {
+    "desde": "01:14",
+    "hasta": "01:48",
+    "titulo_o_tema": "Fin de la Segunda Guerra Mundial, creación de Israel y régimen de Háfez al-Ásad",
+    "rotulo_en_pantalla": "Háfez al-Ásad"
+   },
+   {
+    "desde": "01:48",
+    "hasta": "02:30",
+    "titulo_o_tema": "Bashar al-Ásad, Primavera Árabe y división religiosa interna",
+    "rotulo_en_pantalla": "Bashar al-Ásad"
+   },
+   {
+    "desde": "02:30",
+    "hasta": "03:57",
+    "titulo_o_tema": "Intereses internacionales y surgimiento de ISIS / Al Nusra",
+    "rotulo_en_pantalla": "ISIS"
+   },
+   {
+    "desde": "03:57",
+    "hasta": "04:13",
+    "titulo_o_tema": "Impacto civil y víctimas",
+    "rotulo_en_pantalla": "220,000 civiles muertos"
+   },
+   {
+    "desde": "04:13",
+    "hasta": "04:46",
+    "titulo_o_tema": "Cierre con Save the Children y llamado a la acción",
+    "rotulo_en_pantalla": "Save the Children"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "El video no sigue a un protagonista individual; expone un proceso geopolítico e histórico con múltiples actores.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Caricatura de hombre mayor con traje oscuro y bigote",
+   "rol": "Háfez al-Ásad",
+   "apariciones": [
+    "01:41"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Caricatura de hombre de traje formal oscuro, cabello corto",
+   "rol": "Bashar al-Ásad",
+   "apariciones": [
+    "01:50"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Esferas de Countryballs con banderas de Reino Unido, Francia, Rusia, etc.",
+   "rol": "Potencias extranjeras",
+   "apariciones": [
+    "00:53",
+    "02:32",
+    "02:40",
+    "03:37"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Figuras vestidas de negro y pasamontañas con rifles",
+   "rol": "Combatientes de ISIS / Al Nusra",
+   "apariciones": [
+    "02:46",
+    "03:17"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "01:10",
+   "concepto": "Falsa promesa de un Estado Árabe Unificado",
+   "metafora_u_objeto_cotidiano": "Burbuja verde que engloba a los países árabes y luego se desvanece",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "02:16",
+   "concepto": "Tensión y conflicto sectario",
+   "metafora_u_objeto_cotidiano": "Nubes negras con rayos sobre las cabezas de los grupos religiosos",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "75 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "linea de tiempo",
+   "mapa",
+   "credito de foto"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:13",
+    "texto": "¿A qué se debe el conflicto en Siria?"
+   },
+   {
+    "t": "00:50",
+    "texto": "Acuerdos Sykes-Picot"
+   },
+   {
+    "t": "02:13",
+    "texto": "12% / 15% / 60% / 3% / 10%"
+   },
+   {
+    "t": "04:07",
+    "texto": "220,000 civiles muertos"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:03",
+    "que": "Fotografías de periódicos de ataques en París y refugiados",
+    "credito_visible": "no"
+   },
+   {
+    "t": "01:56",
+    "que": "Fotografía de manifestantes con pancarta 'WE WANT FREEDOM FOR ALL'",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:21",
+    "que": "Foto de explosión en ciudad siria",
+    "credito_visible": "(Aris Messinis/AFP/Getty Images)"
+   },
+   {
+    "t": "04:16",
+    "que": "Fotografías de niños refugiados sirios de Save the Children",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [],
+  "chistes_visuales": [
+   {
+    "t": "00:22",
+    "que": "Viñeta de historieta de Astérix y Obélix en medio de flechas para ilustrar conflictos antiguos"
+   },
+   {
+    "t": "01:00",
+    "que": "Countryball de Rusia con gorro ushanka enfurruñada porque la dejaron fuera del reparto"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "04:14",
+  "tipo": [
+   "llamado a la accion",
+   "patrocinador",
+   "creditos"
+  ],
+  "cita": "Te invitamos a investigar más y contribuir con tus conocimientos en los comentarios.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculino",
+  "ppm_estimado": 145,
+  "tono": "educativo, serio y explicativo",
+  "acotaciones_o_cambios_de_voz": [],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 35,
+  "cortes_por_minuto": 8,
+  "transiciones_tipicas": [
+   "camara que se mueve sobre escenario continuo",
+   "corte seco",
+   "zoom"
+  ],
+  "estado": "OBSERVADO"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "tonos tierra, beige de pergamino, rojo opaco y colores de banderas",
+  "fondo_tipico": "mapa con textura de pergamino antiguo",
+  "personajes_dibujados": true,
+  "camara": "paneos",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:19",
+    "con_que_imagen": "Aparición de calendario y fecha",
+    "que": "Sonido de máquina de escribir o tecleo"
+   },
+   {
+    "t": "01:27",
+    "con_que_imagen": "Rayos saliendo de Israel hacia países vecinos",
+    "que": "Efecto eléctrico o chispazo"
+   },
+   {
+    "t": "03:55",
+    "con_que_imagen": "Explosiones en yacimientos de petróleo",
+    "que": "Efectos de detonación"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "04:45",
+    "caracter": "acústica reflexiva y dramática con guitarras y percusiones suaves",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Portadas de periódicos mundiales y fotos de refugiados",
+   "voz": "Introducción sobre la constante presencia de Siria en las noticias"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Línea de tiempo histórica en el mapa desde Mesopotamia hasta el petróleo",
+   "voz": "Importancia comercial y recursos petroleros de la región"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Caída del Imperio Otomano y división secreta con countryballs",
+   "voz": "Acuerdos Sykes-Picot entre Reino Unido y Francia"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Creación del Estado de Israel y nacimiento del partido Baaz",
+   "voz": "Tensiones territoriales y búsqueda de un nacionalismo árabe laico"
+  },
+  {
+   "t": "02:00",
+   "imagen": "Gobiernos de Háfez y Bashar al-Ásad y manifestaciones",
+   "voz": "Dictadura familiar y violenta represión durante la Primavera Árabe"
+  },
+  {
+   "t": "02:30",
+   "imagen": "Composición religiosa de la población y estallido bélico",
+   "voz": "Diferencias sectarias y crisis masiva de refugiados"
+  },
+  {
+   "t": "03:00",
+   "imagen": "Intervención de potencias y aparición de facciones yihadistas",
+   "voz": "Grupos rebeldes heterogéneos y formación de ISIS"
+  },
+  {
+   "t": "03:30",
+   "imagen": "Avance de ISIS, ataques internacionales y financiamiento",
+   "voz": "Atentados en París, control territorial e ingresos ilícitos"
+  },
+  {
+   "t": "04:00",
+   "imagen": "Bombardeos aéreos sobre la población civil con cifra de víctimas",
+   "voz": "Trágico balance de civiles muertos por ambos bandos"
+  },
+  {
+   "t": "04:30",
+   "imagen": "Campaña de Save the Children con rostro de niña refugiada",
+   "voz": "Invitación a donar, reflexionar y comentar el tema"
+  }
+ ],
+ "no_procesado": "ninguno",
+ "_meta": {
+  "video_id": "YFryL8XWqZY",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=YFryL8XWqZY",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=26032), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=27054 total_output_tokens=2683 total_thought_tokens=0 total_tokens=29737 total_tool_use_tokens=0",
+  "segundos": 56.7,
+  "fecha": "2026-10-13 04:43"
+ }
+}

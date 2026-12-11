@@ -1,0 +1,370 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "repeticiones": [
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "un niño con gorro y chaleco sosteniendo un termómetro en una sala de clases",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La apuesta insólita de que un gorro calentaría hasta hervir agua plantea una premisa intrigante de inmediato."
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:11",
+      "quien_esta_en_pantalla": "nadie (ventana nevada y luego ropa de invierno amontonada en pupitres)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La recreación visual del experimento escolar sitúa con claridad el contexto histórico y la acción."
+     },
+     {
+      "desde": "00:11",
+      "hasta": "00:17",
+      "quien_esta_en_pantalla": "nadie (gráfico animado de un termómetro sobre los chalecos)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El resultado nulo de temperatura crea el conflicto central contra la intuición común."
+     },
+     {
+      "desde": "00:17",
+      "hasta": "00:23",
+      "quien_esta_en_pantalla": "nadie (ventana con nieve y gorro con termómetro dentro de una bolsa transparente)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Ver los intentos de los niños por aislar variables en bolsas resulta muy entretenido y didáctico."
+     },
+     {
+      "desde": "00:23",
+      "hasta": "00:29",
+      "quien_esta_en_pantalla": "nadie (ropa en un armario y luego una lonchera metálica con gorro)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Las hipótesis infantiles para defender su creencia le dan un toque narrativo muy humano."
+     },
+     {
+      "desde": "00:29",
+      "hasta": "00:34",
+      "quien_esta_en_pantalla": "el niño mirando el termómetro con expresión contenta bajo confeti",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La celebración cómica por apenas un grado ilustra perfectamente el sesgo de confirmación."
+     },
+     {
+      "desde": "00:34",
+      "hasta": "00:40",
+      "quien_esta_en_pantalla": "el niño pensativo y luego varios niños saliendo al patio nevado",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La pregunta sobre qué le faltaba al experimento remata el gancho para aprender el concepto físico."
+     },
+     {
+      "desde": "00:40",
+      "hasta": "00:43",
+      "quien_esta_en_pantalla": "nadie (pantalla de cierre promocionando el video completo)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Es solo el llamado a la acción para ver el video completo en el canal."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "El video dura muy poco y mantiene la intriga sobre la física térmica de forma dinámica y visualmente agradable."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un formato corto impecable para cuestionar una intuición cotidiana a través de una anécdota escolar divertida. La animación acompaña cada detalle del relato sin tiempos muertos."
+   },
+   "uso": {
+    "promptTokenCount": 4372,
+    "candidatesTokenCount": 1479,
+    "totalTokenCount": 7226,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 3913
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "thoughtsTokenCount": 1375,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "un niño ilustrado con gorro sosteniendo un termómetro con sonrisa curiosa",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La premisa de la apuesta infantil del gorro caliente llama la atención de inmediato."
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:11",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Se recrea con claridad el experimento escolar de poner termómetros en la ropa de invierno."
+     },
+     {
+      "desde": "00:11",
+      "hasta": "00:17",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El resultado del termómetro estancado en 20 grados genera una intriga intuitiva."
+     },
+     {
+      "desde": "00:17",
+      "hasta": "00:23",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La solución ingenua de meter el gorro en una bolsa plástica muestra bien la perspectiva infantil."
+     },
+     {
+      "desde": "00:23",
+      "hasta": "00:29",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La propuesta exagerada de guardarlo en una caja de metal por un año resulta simpática."
+     },
+     {
+      "desde": "00:29",
+      "hasta": "00:34",
+      "quien_esta_en_pantalla": "el niño ilustrado sosteniendo el termómetro mientras cae confeti",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La celebración con confeti cuando sube apenas un grado retrata fielmente el sesgo de confirmación."
+     },
+     {
+      "desde": "00:34",
+      "hasta": "00:40",
+      "quien_esta_en_pantalla": "el niño ilustrado y luego niños corriendo hacia la nieve",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El cierre apela a nuestra intuición corporal y plantea la incógnita de fondo."
+     },
+     {
+      "desde": "00:40",
+      "hasta": "00:43",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "no",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Corta la narrativa abruptamente para promocionar el video largo en el canal."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "00:40",
+     "por_que": "Termina la historia en suspenso sin ofrecer la respuesta física dentro del propio video."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "El video tiene un ritmo narrativo impecable y una animación perfectamente coordinada con el relato. Sin embargo, resulta frustrante que funcione como un simple anzuelo publicitario sin resolver la duda."
+   },
+   "uso": {
+    "promptTokenCount": 4372,
+    "candidatesTokenCount": 1404,
+    "totalTokenCount": 7320,
+    "cachedContentTokenCount": 2586,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 3913
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 271
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2315
+     }
+    ],
+    "thoughtsTokenCount": 1544,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "niño ilustrado sonriendo mientras sostiene un termómetro",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la premisa de si un gorro de lana puede calentar un termómetro despierta curiosidad inmediata"
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:11",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "muestra la recreación en el aula con la ropa sobre las mesas ilustrando el experimento real"
+     },
+     {
+      "desde": "00:11",
+      "hasta": "00:18",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la animación del termómetro marcando 20 grados resume el resultado de forma clara y directa"
+     },
+     {
+      "desde": "00:18",
+      "hasta": "00:23",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "resulta entretenido ver las hipótesis ingenuas de los niños metiendo el gorro en una bolsa"
+     },
+     {
+      "desde": "00:23",
+      "hasta": "00:29",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la idea de meter el gorro en una caja metálica por un año refleja con humor la perseverancia infantil"
+     },
+     {
+      "desde": "00:29",
+      "hasta": "00:35",
+      "quien_esta_en_pantalla": "niño ilustrado sonriendo mientras cae confeti",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "explica con agudeza que su intuición venía de nueve años experimentando el abrigo en su propio cuerpo"
+     },
+     {
+      "desde": "00:35",
+      "hasta": "00:40",
+      "quien_esta_en_pantalla": "niños ilustrados de espaldas corriendo hacia la nieve",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la pregunta final interpela al espectador para que deduzca qué generaba en realidad el calor"
+     },
+     {
+      "desde": "00:40",
+      "hasta": "00:43",
+      "quien_esta_en_pantalla": "personaje animado con forma de lata de refresco con sudadera",
+      "le_pasa_lo_que_dice_la_voz": "parcial",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "es una pantalla de cierre con llamada a ver el video largo y corta la resolución directa"
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "00:40",
+     "por_que": "termina la narración con una pregunta abierta para derivar al video completo sin responderla aquí"
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 3,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "El relato parte de una paradoja intuitiva muy atractiva y la explica con ilustraciones limpias y buen ritmo narrativo. Aunque funciona como gancho para otro contenido más largo, plantea el dilema científico con enorme claridad."
+   },
+   "uso": {
+    "promptTokenCount": 4372,
+    "candidatesTokenCount": 1434,
+    "totalTokenCount": 6794,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 3913
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "thoughtsTokenCount": 988,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}

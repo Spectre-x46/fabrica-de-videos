@@ -1,0 +1,35 @@
+{
+ "nombre": "planetas",
+ "A_50ms": {
+  "ventanas": 17,
+  "r_mediana": -0.242,
+  "r_p25": -0.316,
+  "r_p75": -0.099,
+  "pct_ventanas_r<-0.3": 29.0,
+  "pct_ventanas_r>0.3": 0.0
+ },
+ "B_1s": {
+  "ventanas": 8,
+  "r_mediana": -0.147,
+  "r_p25": -0.209,
+  "r_p75": -0.023,
+  "pct_ventanas_r<-0.3": 12.0,
+  "pct_ventanas_r>0.3": 0.0
+ },
+ "C_tras_ultima_palabra": {
+  "t_ultima_palabra_s": 143.9,
+  "musica_antes_dBFS": -55.3,
+  "musica_cola_dBFS": -27.1,
+  "subida_dB": 28.2,
+  "tiempo_hasta_nivel_cola_menos_3dB_s": 0.0
+ },
+ "D_voz_fuerte_vs_suave_2s": {
+  "n_ventanas_con_voz": 70,
+  "voz_suave_dBFS": -26.2,
+  "musica_bajo_voz_suave_dBFS": -52.0,
+  "voz_fuerte_dBFS": -23.5,
+  "musica_bajo_voz_fuerte_dBFS": -54.9,
+  "r_voz_musica_2s": -0.129
+ },
+ "lectura": "A/B: r mediana < -0,3 en la mayoría de ventanas = ducking; |r| < 0,2 = la música no reacciona a la voz. C: rampa de varios segundos = fade/automatización; salto rápido = cambio de cue. D: si la música es más alta bajo la voz fuerte, la mezcla sube ambas por bloques (dramaturgia), no hay evitación."
+}

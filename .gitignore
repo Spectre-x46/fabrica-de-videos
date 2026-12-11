@@ -1,0 +1,11 @@
+.env
+.venv*/
+__pycache__/
+*.pyc
+node_modules/
+.playwright-mcp/
+*.mp4
+*.wav
+*.mp3
+.ruff_cache/
+.pytest_cache/

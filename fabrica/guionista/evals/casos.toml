@@ -1,0 +1,8 @@
+# Casos de evaluación del guionista: expedientes REALES (no copias) y commiteados, para que la
+# línea base sea la misma en cualquier clon. Un caso cuyo guion no existe en disco se omite con
+# aviso. El ep. 002 no está en Git: agregarlo aquí es opcional, local y volátil (blueprint §20.2).
+
+[[casos]]
+nombre = "001-arqueologos-del-futuro"
+guion = "fabrica/episodios/001-arqueologos-del-futuro/guion.md"
+fuentes = "fabrica/episodios/001-arqueologos-del-futuro/fuentes.md"

@@ -1,0 +1,148 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "dato sorprendente",
+  "t_pregunta_titulo_dicha": "01:02 (paráfrasis del tema del título: \"So what happens in the case of an infection?\")",
+  "primeros_15s_que_pasa": "Sin logo ni intro: desde 00:00 la voz afirma \"Every second of your life you are under attack.\" El fotograma 00:00 muestra a una chica dibujada (pelo rosa, camiseta blanca, hebilla tipo Pokéball) rodeada de nubes de puntos de colores (microbios). 00:03 bacterias, virus y hongos quieren vivir en ti (00:05: círculos-lupa con bacterias y virus); 00:07-00:13 el cuerpo tiene un 'ejército' con guardias, soldados, inteligencia, fábricas de armas y comunicadores, \"to protect you from, er, well, dying.\" En 00:15 aparecen esas células como personajes con cara (guardia con lanza y escudo, monstruo rojo con dientes, célula con cerebro, etc.).",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "relato lineal",
+  "secciones": [
+   {"desde": "00:00", "hasta": "00:17", "titulo_o_tema": "Gancho: siempre bajo ataque; el sistema inmune como ejército", "rotulo_en_pantalla": "no"},
+   {"desde": "00:17", "hasta": "01:02", "titulo_o_tema": "Taxonomía: 12 trabajos, 21 células y 2 fuerzas proteicas; código de colores y mapa de interacciones", "rotulo_en_pantalla": "THE HUMAN IMMUNE SYSTEM; EXAMPLE: THE MACROPHAGE"},
+   {"desde": "01:02", "hasta": "01:43", "titulo_o_tema": "La infección: un clavo oxidado rompe la piel y las bacterias se multiplican", "rotulo_en_pantalla": "A wild RUSTY NAIL appear"},
+   {"desde": "01:43", "hasta": "02:14", "titulo_o_tema": "Macrófagos: devoran intrusos y causan inflamación", "rotulo_en_pantalla": "MACROPHAGE; INSIDE THE MACROPHAGE"},
+   {"desde": "02:14", "hasta": "02:41", "titulo_o_tema": "Neutrófilos: refuerzo furioso que se autodestruye", "rotulo_en_pantalla": "BACTERIA; NEUTROPHIL; BODY CELLS; TOXINS"},
+   {"desde": "02:41", "hasta": "03:09", "titulo_o_tema": "Célula dendrítica: toma muestras y decide qué fuerzas llamar", "rotulo_en_pantalla": "DENDRITIC CELL"},
+   {"desde": "03:09", "hasta": "03:59", "titulo_o_tema": "Ganglio linfático: activación de células T colaboradoras y células de memoria", "rotulo_en_pantalla": "DENDRITIC CELL"},
+   {"desde": "03:59", "hasta": "04:54", "titulo_o_tema": "Células B como fábricas de armas; anticuerpos y sus clases", "rotulo_en_pantalla": "ANTIBODY CLASSES"},
+   {"desde": "04:54", "hasta": "05:43", "titulo_o_tema": "Batalla final en el foco de infección: llegan los anticuerpos y cambia el equilibrio", "rotulo_en_pantalla": "no"},
+   {"desde": "05:43", "hasta": "06:08", "titulo_o_tema": "Después de la infección: muerte programada y células de memoria", "rotulo_en_pantalla": "MEMORY HELPER T CELL; MEMORY B CELL"},
+   {"desde": "06:08", "hasta": "06:26", "titulo_o_tema": "Reflexión final sobre la complejidad y belleza de la vida", "rotulo_en_pantalla": "no"},
+   {"desde": "06:26", "hasta": "07:31", "titulo_o_tema": "Anuncio de la tienda propia de Kurzgesagt (pósters, productos)", "rotulo_en_pantalla": "Advertisement; MAP OF EVOLUTION"},
+   {"desde": "07:31", "hasta": "07:49", "titulo_o_tema": "Pantalla final de redes sociales", "rotulo_en_pantalla": "For more updates and fun, follow us on:"}
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "objeto o concepto",
+  "descripcion": "El sistema inmune, presentado como un ejército de células con oficios (guardias, soldados, inteligencia, fábricas, mensajeros) que se suceden durante una infección; el espectador ('you'/'your skin') es el cuerpo atacado. No hay un personaje individual que guíe todo el video.",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {"descripcion_visual": "Chica de pelo rosa largo, camiseta blanca con ribete, pantalón negro, hebilla de cinturón tipo Pokéball, zapatillas celestes", "rol": "el cuerpo humano / 'tú' bajo ataque", "apariciones": ["00:00"], "habla": false},
+  {"descripcion_visual": "Células personificadas con cara: rosa con lanza y escudo gris; roja redonda con dientes afilados; celeste con cerebro rosa expuesto; azul ovalada con boca; amarilla con alitas", "rol": "oficios del 'ejército' inmune (guardia, soldado, inteligencia, fábrica de armas, comunicador; correspondencia INFERIDA del orden de la narración en 00:10)", "apariciones": ["00:15"], "habla": false},
+  {"descripcion_visual": "Pájaro negro de pico rojo (mascota del canal) con globo de texto", "rol": "comentarista que tranquiliza al espectador: \"You don't have to remember all of this to understand the video! Hang on.\"", "apariciones": ["00:30"], "habla": false},
+  {"descripcion_visual": "Bacterias como cápsulas verde menta, a veces en oleadas que entran por la izquierda", "rol": "invasores", "apariciones": ["00:05", "01:30", "01:45", "02:00", "02:15", "02:30", "05:00", "05:15", "05:45"], "habla": false},
+  {"descripcion_visual": "Células como círculos planos con anillos de color según su función (macrófago rojo con anillo naranja/amarillo, dendrítica amarilla con borde blanco, T colaboradora azul con anillo amarillo, memoria con anillo morado)", "rol": "células inmunes durante la batalla", "apariciones": ["00:45", "01:45", "02:30", "02:45", "03:45", "04:00", "04:15", "04:30", "05:00", "06:00", "06:15"], "habla": false},
+  {"descripcion_visual": "Pájaros de colores (rojo, verde, azul, amarillo, gris) sentados como público frente a una pantalla de proyección", "rol": "público de la 'presentación' de la célula dendrítica", "apariciones": ["03:30"], "habla": false},
+  {"descripcion_visual": "Pájaro amarillo con pico rojo y varita mágica en un escenario con telón rojo y foco", "rol": "mago del anuncio de la tienda ('birbs with magical powers')", "apariciones": ["06:45"], "habla": false}
+ ],
+ "analogias": [
+  {"t": "00:07", "concepto": "sistema inmune y sus tipos de células", "metafora_u_objeto_cotidiano": "ejército con guardias, soldados, inteligencia, fábricas de armas y comunicadores", "se_dibuja_literalmente": true, "estado": "OBSERVADO (00:15 guardia con lanza y escudo, célula con cerebro)"},
+  {"t": "01:05", "concepto": "herida con un clavo oxidado que rompe la barrera de la piel", "metafora_u_objeto_cotidiano": "combate de videojuego Pokémon: \"A wild RUSTY NAIL appear\", niveles y barras de HP de RUSTY NAIL y YOUR SKIN", "se_dibuja_literalmente": true, "estado": "OBSERVADO (01:15)"},
+  {"t": "01:00", "concepto": "interacciones entre células inmunes", "metafora_u_objeto_cotidiano": "plano de metro con líneas de colores que conectan estaciones", "se_dibuja_literalmente": true, "estado": "INFERIDO (el fotograma 01:00 lo parece; la voz no lo dice)"},
+  {"t": "02:52", "concepto": "célula dendrítica que presenta fragmentos del enemigo en su membrana", "metafora_u_objeto_cotidiano": "presentación en una pantalla de proyección ante un público de pájaros", "se_dibuja_literalmente": true, "estado": "INFERIDO (fotograma 03:30 con rótulo DENDRITIC CELL)"},
+  {"t": "03:54", "concepto": "células B / células plasmáticas que producen anticuerpos", "metafora_u_objeto_cotidiano": "fábrica de armas que produce 'little weapons'", "se_dibuja_literalmente": false, "estado": "no determinable (en 04:00-04:30 solo se ven círculos; la fábrica no aparece en los fotogramas)"},
+  {"t": "04:19", "concepto": "señales de las T colaboradoras que mantienen vivas a las células B", "metafora_u_objeto_cotidiano": "un jefe que anima a obreros agotados: \"Don't die yet. We still need you. Keep going.\"", "se_dibuja_literalmente": false, "estado": "OBSERVADO (verbal); dibujo no determinable"}
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "≈45 % (texto en 15 de 32 fotogramas; en el cuerpo del video 11 de 26)",
+  "tipos": ["rotulo de seccion", "palabra clave", "otro"],
+  "ejemplos": [
+   {"t": "00:30", "texto": "THE HUMAN IMMUNE SYSTEM"},
+   {"t": "00:30", "texto": "You don't have to remember all of this to understand the video! Hang on."},
+   {"t": "00:45", "texto": "EXAMPLE: THE MACROPHAGE"},
+   {"t": "00:45", "texto": "Kill Enemies / Cause Inflammation / Communicate / Activate Cells"},
+   {"t": "01:15", "texto": "A wild RUSTY NAIL appear"},
+   {"t": "02:00", "texto": "INSIDE THE MACROPHAGE"},
+   {"t": "02:30", "texto": "BACTERIA / NEUTROPHIL / BODY CELLS / TOXINS"},
+   {"t": "04:45", "texto": "ANTIBODY CLASSES"},
+   {"t": "06:00", "texto": "MEMORY HELPER T CELL / MEMORY B CELL"},
+   {"t": "07:45", "texto": "For more updates and fun, follow us on:"}
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {"t": "07:15", "que": "fotos de productos de la tienda (peluche de bacteriófago, cuadernos 'Habit Journal' y 'Gratitude Journal', escritorio con peluche de pájaro) en una captura de la web, solo dentro del anuncio", "credito_visible": "no (solo la etiqueta \"Advertisement\")"},
+   {"t": "07:00", "que": "maqueta/foto del póster 'MAP OF EVOLUTION' sobre fondo verde (dentro del anuncio)", "credito_visible": "no (solo \"Advertisement\")"}
+  ],
+  "estado": "OBSERVADO (en el cuerpo del video, 00:00-06:26, solo hay dibujo; el material real aparece solo en el anuncio)"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {"t": "00:13", "cita": "to protect you from, er, well, dying."},
+   {"t": "00:54", "cita": "Isn't this complexity just awesome?"},
+   {"t": "01:05", "cita": "It's a beautiful day when suddenly a wild rusty nail appears and you cut yourself."},
+   {"t": "04:03", "cita": "And when a B cell and a T cell with the same setup meet, hell breaks loose."},
+   {"t": "04:22", "cita": "Don't die yet. We still need you. Keep going."},
+   {"t": "05:47", "cita": "No big deal, the losses are quickly replenished."},
+   {"t": "07:10", "cita": "all researched with care and created with love by the birbs with magical powers."}
+  ],
+  "chistes_visuales": [
+   {"t": "00:00", "que": "hebilla de cinturón con forma de Pokéball en la chica"},
+   {"t": "00:15", "que": "células con caras: guardia con lanza y escudo, monstruo rojo con dientes, célula con el cerebro al aire"},
+   {"t": "00:30", "que": "tras una tabla abrumadora de 21 células, un pájaro asoma con globo: \"You don't have to remember all of this to understand the video! Hang on.\""},
+   {"t": "01:15", "que": "parodia de combate Pokémon: RUSTY NAIL (L4) contra YOUR SKIN (L28) con barras de HP"},
+   {"t": "03:30", "que": "la célula dendrítica 'expone' en una pantalla de proyección ante pájaros espectadores"},
+   {"t": "06:45", "que": "pájaro mago con varita en un escenario (anuncio)"}
+  ],
+  "estado": "OBSERVADO (citas y fotogramas); intención humorística INFERIDA"
+ },
+ "cierre": {
+  "desde": "06:08",
+  "tipo": ["frase memorable", "pregunta abierta", "patrocinador", "llamado a la accion"],
+  "cita": "This was a very, very simplified explanation of parts of the immune system at work. Can you imagine how complex this system is? Even at this level, when we ignore so many players and all the chemistry. Life is awfully complicated, but if we take the time to understand it, we always encounter endless wonders and great beauty. [06:26 anuncio de la tienda propia] ... Every Kurzgesagt product you buy directly funds another moment we get to spend working on our videos. Thank you so much for being a part of our story and for making this channel possible.",
+  "estado": "OBSERVADO (voz y fotogramas; el 'patrocinador' es la tienda del propio canal, rotulada \"Advertisement\"; 07:45 pantalla \"For more updates and fun, follow us on:\" con iconos de redes)"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "no determinable (solo transcripción, sin escucha)",
+  "ppm_estimado": 173,
+  "tono": "rápido, entusiasta y desenfadado, con apelaciones directas al espectador ('you', 'let's') y comentarios irónicos",
+  "acotaciones_o_cambios_de_voz": [
+   {"t": "04:22", "que": "estilo directo de las células T colaboradoras: \"Don't die yet. We still need you. Keep going.\" (posible cambio de voz, no verificable)"},
+   {"t": "06:33", "que": "en el anuncio hay frases de diálogo ('Let's see a demonstration.', 'Wow...', 'Incredible!', 'Can she make all of evolution visible at a glance?') que podrían ser una segunda voz; no determinable sin audio"}
+  ],
+  "estado": "INFERIDO (1290 palabras entre 00:00 y 07:27 = 173 ppm; solo el cuerpo 00:00-06:26: 1126 palabras ≈ 175 ppm)"
+ },
+ "montaje": {
+  "n_cortes_estimado": 7,
+  "cortes_por_minuto": 0.9,
+  "transiciones_tipicas": ["camara que se mueve sobre escenario continuo", "zoom"],
+  "estado": "OBSERVADO (conteo medido: 7 líneas / 7,82 min). Los 7 cortes caen todos entre 06:46 y 07:22, dentro del anuncio: el cuerpo explicativo (00:00-06:26) no tiene NINGÚN corte duro detectado, así que avanza por transformaciones, zooms (p. ej. círculo-lupa en 02:15) y desplazamientos sobre un plano continuo (INFERIDO de los fotogramas)"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "fondo gris muy claro con viñeta; verde menta (bacterias), rojo coral, amarillo, naranja, azul, morado, rosa; en la parte del ganglio fondo verde oliva; anuncio con degradados, brillos y fondo azul noche",
+  "fondo_tipico": "fondo liso gris claro casi blanco con formas geométricas planas (círculos con anillos de color) y rótulos en cintas de color",
+  "personajes_dibujados": true,
+  "camara": "zooms y paneos (INFERIDO: sin cortes en el cuerpo y encuadres que cambian de escala entre fotogramas)",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {"sfx": [], "musica": [], "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"},
+ "linea_de_tiempo_30s": [
+  {"t": "00:00", "imagen": "chica de pelo rosa rodeada de puntos de colores (microbios)", "voz": "'Every second of your life you are under attack.'"},
+  {"t": "00:30", "imagen": "tabla 'THE HUMAN IMMUNE SYSTEM' con 21 nombres de células; pájaro con globo 'Hang on.'", "voz": "asignar trabajos a las células; interacciones"},
+  {"t": "01:00", "imagen": "mapa de líneas de colores tipo metro con células como estaciones", "voz": "'So what happens in the case of an infection?'"},
+  {"t": "01:30", "imagen": "muchas bacterias verdes en forma de cápsula", "voz": "las bacterias se duplican cada 20 minutos"},
+  {"t": "02:00", "imagen": "'INSIDE THE MACROPHAGE': bacteria encerrada en una membrana sobre fondo rojo", "voz": "enzimas destruyen al enemigo; inflamación"},
+  {"t": "02:30", "imagen": "neutrófilo rojo rodeado de puntos 'TOXINS' entre bacterias y células del cuerpo", "voz": "neutrófilos tan letales que se suicidan a los cinco días"},
+  {"t": "03:00", "imagen": "célula dendrítica amarilla asomando por abajo sobre gris", "voz": "decisión: fuerzas antivirus o antibacterias"},
+  {"t": "03:30", "imagen": "pantalla de proyección 'DENDRITIC CELL' con fragmentos verdes y pájaros de público", "voz": "busca la célula T colaboradora con la configuración justa"},
+  {"t": "04:00", "imagen": "célula azul con anillo celeste sobre fondo verde oliva", "voz": "célula B y T con la misma configuración: 'hell breaks loose'"},
+  {"t": "04:30", "imagen": "célula azul con anillo amarillo sobre verde oliva", "voz": "'But what is produced by the B cells?' anticuerpos"},
+  {"t": "05:00", "imagen": "oleada verde de bacterias con células rojas y amarillas combatiendo", "voz": "en el foco de infección la situación empeora"},
+  {"t": "05:30", "imagen": "anticuerpo verde en forma de Y sobre fondo verde", "voz": "los anticuerpos se enganchan a las células asesinas; macrófagos devoran"},
+  {"t": "06:00", "imagen": "'MEMORY HELPER T CELL' y 'MEMORY B CELL'", "voz": "las células de memoria se quedan"},
+  {"t": "06:30", "imagen": "telón rojo oscuro de un escenario", "voz": "inicio del anuncio: 'This bird has magical powers.'"},
+  {"t": "07:00", "imagen": "póster 'MAP OF EVOLUTION' con etiqueta 'Advertisement'", "voz": "relaciones entre especies; los pósters en la tienda"},
+  {"t": "07:30", "imagen": "taller ilustrado lleno de pájaros trabajando", "voz": "'Thank you so much for being a part of our story...'"}
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. Género, tono y número real de voces no audibles (sobre todo en el anuncio 06:26-07:31). Entre fotogramas hay 15 s sin ver: no se puede confirmar cómo se dibujan la 'fábrica de armas' de las células B ni el resto de células personificadas después de 00:15. El anuncio de la tienda y la pantalla final (iconos de X, Discord, TikTok) parecen añadidos posteriores al video original: lo distintivo del cuerpo debe leerse en 00:00-06:26. Whisper: 'Neutrophiles', 'swallow the intruder hole', 'gnoming up' se dejaron literales; la línea 01:05 dura hasta 01:17 (posible pausa sin voz).",
+ "_meta": {"video_id": "zQGOcOUBi6s", "canal": "kz", "url": "https://www.youtube.com/watch?v=zQGOcOUBi6s", "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos", "model": "claude (codificación manual asistida)", "fps": 0.067, "usage": "", "segundos": 0, "fecha": "2026-10-13"}
+}

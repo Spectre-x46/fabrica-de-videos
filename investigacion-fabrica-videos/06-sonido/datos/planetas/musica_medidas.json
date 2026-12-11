@@ -1,0 +1,255 @@
+{
+ "nombre": "planetas",
+ "duracion_s": 155.6,
+ "textura": {
+  "energia_armonica_pct": 70.69999694824219,
+  "energia_percusiva_pct": 29.299999237060547,
+  "lectura": "mayor % armónico = capa sostenida (pads/cuerdas/colchón); % percusivo recoge golpes, SFX y ataques de notas"
+ },
+ "armonia": {
+  "perfil_clases_altura_pct": {
+   "C": 15.699999809265137,
+   "C#": 7.400000095367432,
+   "D": 6.900000095367432,
+   "D#": 6.199999809265137,
+   "E": 14.899999618530273,
+   "F": 6.599999904632568,
+   "F#": 5.0,
+   "G": 10.300000190734863,
+   "G#": 4.5,
+   "A": 7.5,
+   "A#": 5.099999904632568,
+   "B": 9.800000190734863
+  },
+  "clases_dominantes": [
+   "C",
+   "E",
+   "G",
+   "B"
+  ],
+  "tonalidad": {
+   "estimada": "C mayor",
+   "r": 0.802,
+   "segunda": "E menor",
+   "r2": 0.758
+  },
+  "tonalidad_por_tercios": [
+   "C mayor",
+   "C mayor",
+   "E menor"
+  ],
+  "estabilidad_croma_mediana_cos": 0.968,
+  "cambios_armonicos_por_min": 0.82,
+  "cambios_armonicos_t": [
+   "0:02.00",
+   "0:56.00"
+  ],
+  "lectura": "estabilidad >0,95 = armonía casi estática (dron/pad); cambios/min bajos = progresiones lentas; la tonalidad es estimación por perfil, no lectura de partitura"
+ },
+ "movimiento": {
+  "onsets_armonicos_por_min": 54.8,
+  "onsets_percusivos_por_min": 23.3,
+  "onsets_armonicos_por_tramo_30s": [
+   [
+    "0:00.00",
+    14
+   ],
+   [
+    "0:30.00",
+    26
+   ],
+   [
+    "1:00.00",
+    20
+   ],
+   [
+    "1:30.00",
+    20
+   ],
+   [
+    "2:00.00",
+    54
+   ]
+  ],
+  "tempo_estimado_bpm": 123.0,
+  "fuerza_pulso_autocorr": 0.508,
+  "lectura": "onsets armónicos = ataques de nota detectables (melodía/arpegios); <20/min sugiere colchón; fuerza de pulso <0,3 = sin pulso audible estable"
+ },
+ "timbre": {
+  "centroide_Hz_mediana": 478.0,
+  "ancho_banda_Hz_mediana": 724.0,
+  "rolloff85_Hz_mediana": 673.0,
+  "planitud_mediana": 0.0,
+  "energia_por_banda_pct": {
+   "sub_<120": 27.5,
+   "graves_120-300": 23.0,
+   "medios_300-2k": 37.70000076293945,
+   "presencia_2k-5k": 2.4000000953674316,
+   "aire_>5k": 9.399999618530273
+  },
+  "mfcc_media": [
+   -488.77,
+   62.54,
+   22.55,
+   9.94,
+   7.3,
+   7.53,
+   -2.05,
+   -2.3,
+   -1.09,
+   -4.64,
+   -3.94,
+   -2.86,
+   -0.06
+  ],
+  "notas_sostenidas_s": {
+   "n": 801,
+   "mediana": 0.21,
+   "p90": 0.56,
+   "max": 2.35
+  },
+  "lectura": "planitud baja (<0,01) = tonal; notas sostenidas largas (>2 s) = pads/cuerdas/órgano; la identificación de instrumento NO se deduce de esto"
+ },
+ "dinamica": {
+  "rms_1s_mediana_dBFS": -52.9,
+  "rms_1s_p10": -63.1,
+  "rms_1s_p90": -41.9,
+  "rango_p10_p90_dB": 21.2,
+  "variacion_lenta_std_10s_dB": 7.8,
+  "crest_dB": 33.20000076293945,
+  "lectura": "rango p10-p90 <6 dB = cama plana; variación lenta alta = edición por bloques o swells largos"
+ },
+ "relacion_con_voz": {
+  "n_pausas_voz_>=0.4s": 1,
+  "atmosfera_en_pausa_menos_en_habla_dB": {
+   "mediana": 18.15,
+   "p25": 18.15,
+   "p75": 18.15,
+   "pct_pausas_con_subida_>2dB": 100.0,
+   "pct_pausas_con_bajada_<-2dB": 0.0
+  },
+  "control_mezcla_original_en_pausas_dB": {
+   "mediana_mix_menos_stem": -0.09,
+   "lectura": "≈0 dB: en las pausas la mezcla original contiene lo mismo que el stem (la separación no inventó nivel); >3 dB: hay en la mezcla algo que Demucs sacó de la atmósfera (p. ej. respiración, cola de voz)"
+  },
+  "correlacion_cruzada_voz_atmosfera": {
+   "lags_s": [
+    -2.0,
+    -1.9,
+    -1.8,
+    -1.7,
+    -1.6,
+    -1.5,
+    -1.4,
+    -1.3,
+    -1.2,
+    -1.1,
+    -1.0,
+    -0.9,
+    -0.8,
+    -0.7,
+    -0.6,
+    -0.5,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1,
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0
+   ],
+   "r": [
+    -0.043,
+    -0.06,
+    -0.074,
+    -0.084,
+    -0.085,
+    -0.099,
+    -0.12,
+    -0.118,
+    -0.123,
+    -0.136,
+    -0.135,
+    -0.146,
+    -0.153,
+    -0.162,
+    -0.177,
+    -0.179,
+    -0.183,
+    -0.185,
+    -0.203,
+    -0.201,
+    -0.285,
+    -0.234,
+    -0.222,
+    -0.233,
+    -0.229,
+    -0.226,
+    -0.217,
+    -0.209,
+    -0.21,
+    -0.217,
+    -0.192,
+    -0.186,
+    -0.167,
+    -0.148,
+    -0.143,
+    -0.128,
+    -0.138,
+    -0.122,
+    -0.134,
+    -0.133,
+    -0.141
+   ],
+   "max_abs": 0.285,
+   "lag_max_s": 0.0
+  },
+  "cortes_de_imagen": {
+   "n": 0,
+   "salto_nivel_dB_mediana": null,
+   "salto_abs_>3dB_pct": null,
+   "musica_salto_abs_>3dB_pct": null,
+   "musica_salto_dB_mediana": null,
+   "sfx_pico_en_corte_>8dB_pct": null,
+   "sfx_pico_control_aleatorio_>8dB_pct": null,
+   "continuidad_croma_en_corte_mediana": null,
+   "continuidad_croma_control_aleatorio_mediana": 0.984,
+   "lectura": "si la continuidad en cortes ≈ control, la música no cambia con el corte de imagen (es independiente del montaje)"
+  },
+  "entrada": {
+   "primera_musica_s": 0.0,
+   "primera_voz_s": 0.1
+  },
+  "lectura": "ducking real = atmósfera SUBE en pausas (mediana > +2 dB con mayoría de pausas); ≈0 = nivel fijo; negativo = la música baja en las pausas (poco probable, revisar)"
+ },
+ "cola_tras_voz": {
+  "dur_s": 8.9,
+  "nivel_dBFS": -23.1,
+  "tempo_bpm": 117.5,
+  "tonalidad": {
+   "estimada": "E mayor",
+   "r": 0.698,
+   "segunda": "E menor",
+   "r2": 0.649
+  },
+  "centroide_Hz": 3636.0
+ }
+}

@@ -1,0 +1,269 @@
+[
+ {
+  "pregunta_comun": "¿Por qué el pan de ayer está duro?",
+  "cortos": [
+   {
+    "etapa": "lo que creemos: se secó",
+    "banner": "¿Se secó o no se secó?",
+    "creencia": "El pan se pone duro porque se seca.",
+    "respuesta": "El almidón se reordena al enfriarse y endurece la miga.",
+    "terminos_respuesta": [
+     "almidón"
+    ],
+    "no_cuenta": "El refrigerador y cómo revivirlo.",
+    "guion": {
+     "titulo": "¿Se secó o no se secó?",
+     "escenas": [
+      {
+       "id": "S01",
+       "titulo": "lo que creemos: se secó",
+       "bloques": [
+        {
+         "intenciones": [
+          "apertura"
+         ],
+         "texto": "La marraqueta de ayer golpea el plato como una piedra. Pero por dentro sigue húmeda.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "pregunta"
+         ],
+         "texto": "Tú dirías que se secó, que el aire le robó el agua.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "giro"
+         ],
+         "texto": "Pero si fuera el agua, por dentro estaría seca, y no lo está.",
+         "afirmaciones": [
+          "A01"
+         ]
+        },
+        {
+         "intenciones": [
+          "informa"
+         ],
+         "texto": "La pista está en lo que pasa cuando se enfría.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "remate"
+         ],
+         "texto": "Lo que la endurece es el almidón, que se reordena al enfriarse.",
+         "afirmaciones": [
+          "A01"
+         ]
+        },
+        {
+         "intenciones": [
+          "cierre"
+         ],
+         "texto": "No se secó: la marraqueta se enfrió.",
+         "afirmaciones": []
+        }
+       ],
+       "anclas": [
+        [
+         "plato",
+         "la marraqueta golpea el plato"
+        ],
+        [
+         "húmeda",
+         "se abre y la miga brilla"
+        ]
+       ],
+       "accion_visible": [
+        "la miga por dentro"
+       ]
+      }
+     ]
+    },
+    "fallidas": [
+     {
+      "explicacion": "Se secó: el aire le robó el agua.",
+      "hecho": "A01",
+      "bloque": 3
+     }
+    ]
+   },
+   {
+    "etapa": "el refrigerador",
+    "banner": "¿El refrigerador cuida el pan?",
+    "creencia": "Guardar el pan en frío lo conserva mejor.",
+    "respuesta": "En el refrigerador el pan se endurece más rápido.",
+    "terminos_respuesta": [
+     "más rápido"
+    ],
+    "no_cuenta": "Por qué pasa y cómo revivirlo.",
+    "guion": {
+     "titulo": "¿El refrigerador cuida el pan?",
+     "escenas": [
+      {
+       "id": "S01",
+       "titulo": "el refrigerador",
+       "bloques": [
+        {
+         "intenciones": [
+          "apertura"
+         ],
+         "texto": "Guardas el pan en el refrigerador para que dure. Al día siguiente, piedra.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "pregunta"
+         ],
+         "texto": "Tú dirías que el frío lo protege.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "giro"
+         ],
+         "texto": "Pero el pan no es leche.",
+         "afirmaciones": [
+          "A02"
+         ]
+        },
+        {
+         "intenciones": [
+          "informa"
+         ],
+         "texto": "Lo que lo endurece es justamente enfriarse.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "remate"
+         ],
+         "texto": "Por eso, en el refrigerador, el pan se endurece más rápido.",
+         "afirmaciones": [
+          "A02"
+         ]
+        },
+        {
+         "intenciones": [
+          "cierre"
+         ],
+         "texto": "El pan que guardas para que dure, dura menos.",
+         "afirmaciones": []
+        }
+       ],
+       "anclas": [
+        [
+         "refrigerador",
+         "la puerta del refrigerador se abre"
+        ],
+        [
+         "leche",
+         "la leche al lado del pan"
+        ]
+       ],
+       "accion_visible": [
+        "la miga por dentro"
+       ]
+      }
+     ]
+    },
+    "fallidas": [
+     {
+      "explicacion": "El frío lo protege, como a la leche.",
+      "hecho": "A02",
+      "bloque": 3
+     }
+    ]
+   },
+   {
+    "etapa": "cómo revivirlo",
+    "banner": "¿Se puede revivir un pan duro?",
+    "creencia": "Un pan duro ya no tiene vuelta.",
+    "respuesta": "Calentarlo unos minutos lo ablanda, por un rato.",
+    "terminos_respuesta": [
+     "calientas",
+     "ablanda"
+    ],
+    "no_cuenta": "Por qué se endurece y el refrigerador.",
+    "guion": {
+     "titulo": "¿Se puede revivir un pan duro?",
+     "escenas": [
+      {
+       "id": "S01",
+       "titulo": "cómo revivirlo",
+       "bloques": [
+        {
+         "intenciones": [
+          "apertura"
+         ],
+         "texto": "Un pan duro parece perdido para siempre. Pero no está perdido.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "pregunta"
+         ],
+         "texto": "Tú lo botarías, o lo mojarías.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "giro"
+         ],
+         "texto": "Pero el agua no lo arregla del todo.",
+         "afirmaciones": [
+          "A03"
+         ]
+        },
+        {
+         "intenciones": [
+          "informa"
+         ],
+         "texto": "La pista es que se endureció al enfriarse.",
+         "afirmaciones": []
+        },
+        {
+         "intenciones": [
+          "remate"
+         ],
+         "texto": "Si lo calientas unos minutos, se ablanda de nuevo, por un rato.",
+         "afirmaciones": [
+          "A03"
+         ]
+        },
+        {
+         "intenciones": [
+          "cierre"
+         ],
+         "texto": "Perdido no: solo frío.",
+         "afirmaciones": []
+        }
+       ],
+       "anclas": [
+        [
+         "perdido",
+         "el pan en la basura"
+        ],
+        [
+         "calientas",
+         "el pan entra al horno"
+        ]
+       ],
+       "accion_visible": [
+        "la miga por dentro"
+       ]
+      }
+     ]
+    },
+    "fallidas": [
+     {
+      "explicacion": "Mojarlo lo arregla.",
+      "hecho": "A03",
+      "bloque": 3
+     }
+    ]
+   }
+  ]
+ }
+]

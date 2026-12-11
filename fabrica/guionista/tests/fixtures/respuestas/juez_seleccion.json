@@ -1,0 +1,28 @@
+[
+  {
+    "apertura": "escena",
+    "justificacion_apertura": "La escena se ve y se oye desde la primera frase y planta la contradicción que la escaleta resuelve.",
+    "elecciones": [
+      {
+        "escena": "S01",
+        "indice": 0,
+        "justificacion": "El giro de la miga húmeda prepara mejor el mecanismo que la corteza engañosa."
+      },
+      {
+        "escena": "S02",
+        "indice": 0,
+        "justificacion": "«Le sobra orden» es más memorable que la comparación explicada."
+      },
+      {
+        "escena": "S03",
+        "indice": 0,
+        "justificacion": "El refrigerador como traidor es más concreto que la comparación de dos panes."
+      },
+      {
+        "escena": "S04",
+        "indice": 0,
+        "justificacion": "El rescate con límite cierra el hilo con la palabra exacta del giro."
+      }
+    ]
+  }
+]

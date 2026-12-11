@@ -1,0 +1,433 @@
+[
+  {
+    "id": "E1-T1",
+    "title": "Esqueleto ejecutable y entorno",
+    "epic": "01-cimientos-y-plan",
+    "dependencies": [],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `.venv-guionista/bin/python -I -m guionista --version` corre desde la raíz del repo THE SYSTEM SHALL imprimir exactamente `guionista 0.1.0` y salir con 0.",
+      "WHEN `.venv-guionista/bin/python -I -m guionista` corre sin subcomando THE SYSTEM SHALL salir con 2 e imprimir en stderr una ayuda que empieza con `usage: guionista`.",
+      "WHEN `git check-ignore -q .venv-guionista/bin/python` y `git check-ignore -q .cache-guionista/x.json` corren THE SYSTEM SHALL salir con 0 en ambos, y `.gitignore` SHALL contener una sola vez cada una de las líneas `.venv-guionista/` y `.cache-guionista/`.",
+      "WHEN `.venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q` corre THE SYSTEM SHALL salir con 0 y 0 pruebas fallidas.",
+      "WHEN `.venv-guionista/bin/ruff check fabrica/guionista` y `.venv-guionista/bin/ruff format --check fabrica/guionista` corren THE SYSTEM SHALL salir con 0 en ambos."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m guionista --version | grep -qx 'guionista 0.1.0'",
+      "git check-ignore -q .venv-guionista/bin/python",
+      "git check-ignore -q .cache-guionista/x.json",
+      "test \"$(grep -cxF '.venv-guionista/' .gitignore)\" = 1",
+      "test \"$(grep -cxF '.cache-guionista/' .gitignore)\" = 1",
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-01",
+    "files": [
+      "fabrica/guionista/guionista/__init__.py",
+      "fabrica/guionista/guionista/__main__.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/test_cli.py",
+      ".gitignore"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T2",
+    "title": "Modelos, lectura del expediente y validar-entrada",
+    "epic": "01-cimientos-y-plan",
+    "dependencies": ["E1-T1"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `.venv-guionista/bin/python -I -m guionista validar-entrada fabrica/episodios/001-arqueologos-del-futuro` corre THE SYSTEM SHALL salir con 0 e imprimir la línea `id: 001` y una línea que empieza con `ids: F01 C01 `.",
+      "WHEN se lee la tabla de afirmaciones del ep. 001 THE SYSTEM SHALL marcar `F01` (tipo «Ficción didáctica») como ficción y `C10` (tipo «Hecho sobre un libro de ficción») como no ficción.",
+      "WHEN se lee un `fuentes.md` con el formato del ep. 002 (encabezado «Redacción permitida», IDs `A01`…, un ID con `**`, texto después de la tabla) THE SYSTEM SHALL devolver cada fila con sus columnas leídas por posición y el ID sin `**`.",
+      "WHEN el directorio del episodio no existe, falta `fuentes.md` o la tabla de afirmaciones no tiene filas válidas THE SYSTEM SHALL salir con 2 e imprimir en stderr una línea que empieza con `error:` y nombra el problema.",
+      "WHEN `validar-entrada` corre sobre `fabrica/guionista/tests/fixtures/episodio-prueba` con `--narrativa` apuntando a su `narrativa.md` THE SYSTEM SHALL imprimir exactamente la línea `ids: A01 A02 A03`.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/python -I -m guionista validar-entrada fabrica/episodios/001-arqueologos-del-futuro | grep -qx 'id: 001'",
+      ".venv-guionista/bin/python -I -m guionista validar-entrada fabrica/episodios/001-arqueologos-del-futuro | grep -q '^ids: F01 C01 '",
+      ".venv-guionista/bin/python -I -m guionista validar-entrada fabrica/guionista/tests/fixtures/episodio-prueba --narrativa fabrica/guionista/tests/fixtures/episodio-prueba/narrativa.md | grep -qx 'ids: A01 A02 A03'",
+      "status=0; .venv-guionista/bin/python -I -m guionista validar-entrada fabrica/guionista/tests/fixtures/no-existe 2>/dev/null || status=$?; test \"$status\" -eq 2",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-02",
+    "files": [
+      "fabrica/guionista/guionista/modelos.py",
+      "fabrica/guionista/guionista/expediente.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/conftest.py",
+      "fabrica/guionista/tests/test_expediente.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T3",
+    "title": "Gateway: falso, salida estructurada, caché y trazas",
+    "epic": "01-cimientos-y-plan",
+    "dependencies": ["E1-T2"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `Gateway.pedir` recibe del backend falso un texto con un objeto JSON rodeado de prosa THE SYSTEM SHALL devolver el modelo pydantic validado y agregar exactamente una línea a `trazas.jsonl` con las claves `ts`, `etapa`, `backend`, `modelo`, `latencia_s`, `tokens_entrada`, `tokens_salida`, `costo_usd`, `desde_cache`, `version_prompt` y `reparacion`; WHEN `crear_backend(\"falso\", cargar_config())`, con el `guionista.toml` real, completa una petición de la etapa `diagnostico` THE SYSTEM SHALL devolver un texto cuyo JSON es `{\"ok\": true}`.",
+      "WHEN la primera respuesta no valida contra el modelo y la segunda sí THE SYSTEM SHALL hacer exactamente una petición de reparación y devolver el modelo válido; WHEN ambas fallan THE SYSTEM SHALL lanzar `ErrorDefinitivo`.",
+      "WHEN la misma petición (backend, modelo, sistema, mensaje y versión de prompt) se hace dos veces por un backend que no es `falso` THE SYSTEM SHALL llamar al backend una sola vez y devolver `desde_cache=True` la segunda, con un archivo `.json` nombrado por el sha256 dentro del directorio de caché configurado.",
+      "WHEN un backend lanza `ErrorReintentable` dos veces y luego responde THE SYSTEM SHALL devolver la respuesta tras 3 llamadas; WHEN lo lanza 3 veces THE SYSTEM SHALL propagar `ErrorReintentable`.",
+      "WHEN se carga cada archivo de `fabrica/guionista/guionista/prompts/` THE SYSTEM SHALL leer su línea `version: N` y sus secciones `# sistema` y `# mensaje`, y `render` SHALL lanzar `ErrorConfiguracion` si falta una variable `{{nombre}}`.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/python -I -m guionista --version | grep -qx 'guionista 0.1.0'",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-03",
+    "files": [
+      "fabrica/guionista/guionista/config.py",
+      "fabrica/guionista/guionista/plantillas.py",
+      "fabrica/guionista/guionista/llm/__init__.py",
+      "fabrica/guionista/guionista/llm/estructurado.py",
+      "fabrica/guionista/tests/test_gateway.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T4",
+    "title": "Backends claude-code y openai-compatible, diagnostico",
+    "epic": "01-cimientos-y-plan",
+    "dependencies": ["E1-T3"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN el backend claude-code corre contra un ejecutable `claude` falso THE SYSTEM SHALL pasarle `-p`, `--output-format json`, `--model` con el alias de la etapa, `--system-prompt-file`, `--tools \"\"`, `--disallowedTools mcp__*`, `--max-turns 1` y `--no-session-persistence`, enviar el mensaje por stdin, correrlo con cwd en un directorio temporal vacío distinto de la raíz del repo y llevar `result`, `usage` y `total_cost_usd` a la `Respuesta`.",
+      "WHEN el `claude` falso responde con un `subtype` distinto de `success` THE SYSTEM SHALL lanzar `ErrorReintentable`; WHEN imprime algo que no es JSON THE SYSTEM SHALL lanzar `ErrorDefinitivo`.",
+      "WHEN el backend openai-compatible recibe por `httpx.MockTransport` un 200, un 429 o un 400 THE SYSTEM SHALL devolver `choices[0].message.content`, lanzar `ErrorReintentable` o lanzar `ErrorDefinitivo`, respectivamente, y SHALL enviar `Authorization: Bearer` solo si la variable que nombra `api_key_env` existe.",
+      "WHEN `.venv-guionista/bin/python -I -m guionista diagnostico --backend falso` corre THE SYSTEM SHALL imprimir una línea que empieza con `diagnostico: ok` y salir con 0.",
+      "WHEN el backend falla con `ErrorLLM` durante `diagnostico` (un `claude` falso que responde `subtype` `error_during_execution`) THE SYSTEM SHALL salir con 4 e imprimir en stderr una línea que empieza con `error:`.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/python -I -m guionista diagnostico --backend falso | grep -q '^diagnostico: ok'",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-04",
+    "files": [
+      "fabrica/guionista/guionista/llm/claude_code.py",
+      "fabrica/guionista/guionista/llm/openai_compatible.py",
+      "fabrica/guionista/guionista/llm/__init__.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/test_backends.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T5",
+    "title": "Chequeos de plan C03, C04, C05, C08, C09",
+    "epic": "01-cimientos-y-plan",
+    "dependencies": ["E1-T2"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN una escaleta abre el hilo `T01` y ninguna escena posterior lo cierra, o una escena cierra un hilo que no se abrió antes THE SYSTEM SHALL devolver una violación `C03` con severidad `error` y alcance `plan`.",
+      "WHEN un chiste se prepara en una escena y su remate no aparece en esa escena ni en una posterior THE SYSTEM SHALL devolver una violación `C04` con severidad `error`.",
+      "WHEN menos del 70 % de las escenas cambian de carga THE SYSTEM SHALL devolver una violación `C05` con severidad `error`, además de un `C05` con severidad `aviso` por cada escena sin cambio.",
+      "WHEN la tensión máxima no aparece en ninguna escena con índice ≥ n − ceil(0,4·n), o tres escenas seguidas tienen la misma tensión THE SYSTEM SHALL devolver una violación `C08` con severidad `error`.",
+      "WHEN un hito no aparece en ninguna ficha, o una de sus afirmaciones no está en ninguna de las fichas que lo llevan THE SYSTEM SHALL devolver una violación `C09` con severidad `error`; WHEN `chequear_plan` corre sobre la biblia, los hitos y la escaleta de `tests/fixtures/respuestas/` THE SYSTEM SHALL devolver cero errores.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-05",
+    "files": [
+      "fabrica/guionista/guionista/chequeos/__init__.py",
+      "fabrica/guionista/guionista/chequeos/plan.py",
+      "fabrica/guionista/tests/test_chequeos_plan.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T6",
+    "title": "planear: biblia, hitos, escaleta y reparación de plan",
+    "epic": "01-cimientos-y-plan",
+    "dependencies": ["E1-T4", "E1-T5"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `planear` corre con `--backend falso` sobre una copia de `episodio-prueba` THE SYSTEM SHALL crear `historia/v1/` con `biblia.json`, `biblia.md`, `escaleta.json`, `escaleta.md`, `informe-plan.md` y `trazas.jsonl`, salir con 0 y dejar idéntico byte a byte todo archivo que el episodio tenía antes.",
+      "WHEN `planear` corre por segunda vez sobre el mismo episodio THE SYSTEM SHALL crear `historia/v2/` sin modificar `historia/v1/`.",
+      "WHEN se arman los prompts de biblia y escaleta THE SYSTEM SHALL incluir el texto completo del archivo de narrativa recibido (la prueba encuentra `MARCADOR-NARRATIVA-PRUEBA` en las peticiones que registró el backend falso).",
+      "WHEN la escaleta devuelta viola `C08` y la respuesta de `reparar_escaleta` la corrige THE SYSTEM SHALL escribir la escaleta reparada y salir con 0; WHEN dos rondas de reparación dejan errores THE SYSTEM SHALL listarlos en `informe-plan.md` y salir con 3.",
+      "WHEN se lee `trazas.jsonl` de una corrida sin reparaciones THE SYSTEM SHALL tener una línea JSON por llamada al backend, y sus tres primeras líneas SHALL tener `etapa` igual a `biblia`, `hitos` y `escaleta`, en ese orden.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      "d=\"$(mktemp -d)\" && cp -R fabrica/guionista/tests/fixtures/episodio-prueba \"$d/ep\" && .venv-guionista/bin/python -I -m guionista planear \"$d/ep\" --backend falso --narrativa \"$d/ep/narrativa.md\" && test -f \"$d/ep/historia/v1/escaleta.json\" && test -f \"$d/ep/historia/v1/trazas.jsonl\"",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-06",
+    "files": [
+      "fabrica/guionista/guionista/etapas/__init__.py",
+      "fabrica/guionista/guionista/etapas/planificacion.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/test_planear.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T7",
+    "title": "Aperturas, variantes y juez de selección",
+    "epic": "01-cimientos-y-plan",
+    "dependencies": ["E1-T6"],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN `planear` corre con `--backend falso` sobre una copia de `episodio-prueba` THE SYSTEM SHALL escribir además `aperturas.json` y `aperturas.md`, con las tres aperturas de tipos `escena`, `contradiccion` y `prueba`, la elegida marcada y la justificación del juez.",
+      "WHEN el juez de selección elige el índice 1 para `S02` THE SYSTEM SHALL escribir en `escaleta.json` la segunda variante de `S02` conservando el id `S02`, y la variante 0 en las escenas que el juez no nombra.",
+      "WHEN una variante llega con `giro` vacío THE SYSTEM SHALL hacer la petición de reparación del gateway y, si sigue vacío, salir con 4.",
+      "WHEN la escaleta queda con errores de plan después de las rondas de reparación previas a las variantes THE SYSTEM SHALL omitir aperturas y variantes, listar los errores en `informe-plan.md` y salir con 3.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      "d=\"$(mktemp -d)\" && cp -R fabrica/guionista/tests/fixtures/episodio-prueba \"$d/ep\" && .venv-guionista/bin/python -I -m guionista planear \"$d/ep\" --backend falso --narrativa \"$d/ep/narrativa.md\" && test -f \"$d/ep/historia/v1/aperturas.md\" && test -f \"$d/ep/historia/v1/aperturas.json\"",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-07",
+    "files": [
+      "fabrica/guionista/guionista/etapas/variantes.py",
+      "fabrica/guionista/guionista/etapas/planificacion.py",
+      "fabrica/guionista/tests/test_variantes.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T1",
+    "title": "Escritura escena a escena con memoria",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E1-T6"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `escribir_escenas` corre con las respuestas falsas de `tests/fixtures/respuestas/` THE SYSTEM SHALL devolver un `Guion` con las escenas en el orden y con los ids de la escaleta (`S01` a `S04`) y la cabecera copiada de la biblia.",
+      "WHEN se arma el prompt de la escena k THE SYSTEM SHALL incluir los resúmenes de las escenas 1 a k−1 en orden, los hilos abiertos antes de k y aún sin cerrar, y la apertura elegida solo en la primera escena.",
+      "WHEN el prompt lista afirmaciones THE SYSTEM SHALL incluir solo el ID y la redacción (nunca fuentes ni estado), y marcar las ficciones con «(ficción: organiza, no prueba)».",
+      "WHEN el LLM devuelve una escena con un `id` distinto del de su ficha THE SYSTEM SHALL reemplazarlo por el id de la ficha.",
+      "WHEN `leer_intenciones` lee `fabrica/herramientas/voz_dirigida.py` con `ast` THE SYSTEM SHALL devolver un conjunto que contiene `apertura`, `informa`, `giro` y `cierre` sin importar ese módulo (`numpy` no aparece en `sys.modules` del subproceso de prueba).",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-08",
+    "files": [
+      "fabrica/guionista/guionista/intenciones.py",
+      "fabrica/guionista/guionista/etapas/escritura.py",
+      "fabrica/guionista/tests/test_escritura.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T2",
+    "title": "Render y parser de los formatos del repo",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E1-T2"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `render_guion` dibuja el guion de las respuestas falsas THE SYSTEM SHALL producir encabezados como `## S01 · La marraqueta de ayer`, un bloque `**Narración**` con párrafos `> ` separados por una línea `>` sola, y las viñetas `- **Afirmaciones:**`, `- **Intención:**`, `- **Acción visible:**`, `- **Recursos:**`, `- **Sonido:**`, `- **Anclas:**` y `- **Enlace:**` en ese orden.",
+      "WHEN `render_lectura` lo dibuja THE SYSTEM SHALL producir encabezados como `### S01 · La marraqueta de ayer · 40 palabras`, con el número igual a las palabras separadas por espacios de la narración de la escena, seguidos solo de los párrafos narrados.",
+      "WHEN `render_locucion` lo dibuja THE SYSTEM SHALL producir bajo `## S01 · La marraqueta de ayer` una línea por bloque con la forma `{apertura} texto (pausa 0.6)`, uniendo intenciones con `>` y omitiendo `(pausa …)` cuando la pausa es nula.",
+      "WHEN `parsear_guion` lee la salida de `render_guion` THE SYSTEM SHALL devolver los mismos ids, títulos, textos de bloque, anclas y afirmaciones por escena.",
+      "WHEN `parsear_guion` lee `fabrica/episodios/001-arqueologos-del-futuro/guion.md` THE SYSTEM SHALL devolver una escena `S01` con título `La placa` cuyas afirmaciones incluyen `F01` y `C11`, e ignorar las secciones `##` que no son escenas.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-09",
+    "files": [
+      "fabrica/guionista/guionista/render.py",
+      "fabrica/guionista/guionista/parser.py",
+      "fabrica/guionista/tests/test_render_parser.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T3",
+    "title": "Chequeos de guion y revisar --sin-jueces",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E1-T5", "E2-T1", "E2-T2"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN un bloque cita `A99`, que no está en `fuentes.md` THE SYSTEM SHALL devolver `C01` con severidad `error` y alcance `frase`, con la escena y el bloque.",
+      "WHEN una escena repite un ancla, tiene un ancla cuya palabra no aparece en su narración o repite el id de otra escena THE SYSTEM SHALL devolver `C02` con severidad `error` y alcance `escena`.",
+      "WHEN un bloque no tiene intención o usa una que no es clave de `INTENCIONES` THE SYSTEM SHALL devolver `C06` con severidad `error`; WHEN la narración contiene un dígito THE SYSTEM SHALL devolver `C07` con severidad `error`.",
+      "WHEN un texto de guion-lectura contiene `[A`, `{`, `(pausa` o `**` THE SYSTEM SHALL devolver `C10` con severidad `error`, y cada escena SHALL recibir un `C11` con severidad `aviso` con sus palabras y segundos a 169 palabras por minuto.",
+      "WHEN `revisar fabrica/episodios/001-arqueologos-del-futuro/guion.md --fuentes fabrica/episodios/001-arqueologos-del-futuro/fuentes.md --sin-jueces` corre THE SYSTEM SHALL imprimir un informe que nombra `S01` y salir con 0 o con 3.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      "salida=\"$(mktemp)\" && status=0 && { .venv-guionista/bin/python -I -m guionista revisar fabrica/episodios/001-arqueologos-del-futuro/guion.md --fuentes fabrica/episodios/001-arqueologos-del-futuro/fuentes.md --sin-jueces > \"$salida\" || status=$?; } && { test \"$status\" -eq 0 || test \"$status\" -eq 3; } && grep -q 'S01' \"$salida\"",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-10",
+    "files": [
+      "fabrica/guionista/guionista/chequeos/guion.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/test_chequeos_guion.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T4",
+    "title": "Jueces con citas verificadas y juez de hechos",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E1-T4", "E2-T3"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN el juez de rúbrica devuelve un puntaje cuya `cita` no es subcadena de la narración (con espacios normalizados) THE SYSTEM SHALL repetir la petición una vez y, si sigue inválida, descartar ese puntaje y agregar un `C13` con severidad `aviso`.",
+      "WHEN el juez de rúbrica devuelve citas válidas para los 10 criterios THE SYSTEM SHALL conservar los 10 puntajes (respuesta falsa `juez_rubrica.json` contra las escenas de `escena.json`).",
+      "WHEN el juez de hechos lista una frase que aparece en la escena indicada THE SYSTEM SHALL devolver `C12` con severidad `error` y alcance `frase`; WHEN la frase no aparece en esa escena THE SYSTEM SHALL devolver un `C13` con severidad `aviso` en su lugar.",
+      "WHEN `revisar fabrica/episodios/001-arqueologos-del-futuro/guion.md --fuentes fabrica/episodios/001-arqueologos-del-futuro/fuentes.md --backend falso` corre THE SYSTEM SHALL imprimir los hallazgos determinísticos y una sección `## Puntajes`, y salir con 0 o con 3.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      "salida=\"$(mktemp)\" && status=0 && { .venv-guionista/bin/python -I -m guionista revisar fabrica/episodios/001-arqueologos-del-futuro/guion.md --fuentes fabrica/episodios/001-arqueologos-del-futuro/fuentes.md --backend falso > \"$salida\" || status=$?; } && { test \"$status\" -eq 0 || test \"$status\" -eq 3; } && grep -qx '## Puntajes' \"$salida\"",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-11",
+    "files": [
+      "fabrica/guionista/guionista/jueces.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/test_jueces.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T5",
+    "title": "Reparación localizada y escribir",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E1-T7", "E2-T1", "E2-T4"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `planear` y luego `escribir --version v1 --backend falso` corren sobre una copia de `episodio-prueba` THE SYSTEM SHALL escribir `guion.md`, `guion-lectura.md`, `guion-locucion.md`, `guion.json` e `informe.md` en `historia/v1/`, salir con 0 y dejar idéntico byte a byte todo archivo fuera de `historia/`.",
+      "WHEN un bloque escrito contiene un dígito (`C07`, alcance `frase`) THE SYSTEM SHALL reemplazar solo ese bloque con la respuesta de `reparar_bloque` y dejar idénticos los demás bloques.",
+      "WHEN una escena tiene un error `C02` THE SYSTEM SHALL reescribir esa escena con `reparar_escena`; WHEN quedan errores tras dos rondas THE SYSTEM SHALL listarlos en `informe.md` y salir con 3.",
+      "WHEN `escribir` termina THE SYSTEM SHALL incluir en `informe.md` los puntajes, las violaciones restantes, la duración estimada y la suma de `costo_usd` de `trazas.jsonl`.",
+      "WHEN `--version v9` no existe en `historia/` THE SYSTEM SHALL salir con 2 e imprimir en stderr una línea que empieza con `error:`.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      "d=\"$(mktemp -d)\" && cp -R fabrica/guionista/tests/fixtures/episodio-prueba \"$d/ep\" && .venv-guionista/bin/python -I -m guionista planear \"$d/ep\" --backend falso --narrativa \"$d/ep/narrativa.md\" && .venv-guionista/bin/python -I -m guionista escribir \"$d/ep\" --version v1 --backend falso --narrativa \"$d/ep/narrativa.md\" && grep -q '^## S01 · ' \"$d/ep/historia/v1/guion.md\" && grep -qE '^### S01 · .+ · [0-9]+ palabras$' \"$d/ep/historia/v1/guion-lectura.md\" && grep -qE '^\\{[a-z>]+\\} ' \"$d/ep/historia/v1/guion-locucion.md\" && .venv-guionista/bin/python -I -m guionista revisar \"$d/ep/historia/v1/guion.md\" --fuentes \"$d/ep/fuentes.md\" --sin-jueces > /dev/null",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-12",
+    "files": [
+      "fabrica/guionista/guionista/reparacion.py",
+      "fabrica/guionista/guionista/etapas/escritura.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/test_escribir.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T6",
+    "title": "adoptar",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E2-T5"],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN `adoptar` corre sobre una copia de `episodio-prueba` con `v1` ya escrita THE SYSTEM SHALL copiar `guion.md` y `guion-lectura.md` a la carpeta del episodio y `guion-locucion.md` a `locucion/`, respaldando cada archivo previo con el sufijo `.anterior-AAAA-MM-DD.md` (por ejemplo `guion.anterior-2026-10-20.md`).",
+      "WHEN actualiza `episodio.json` THE SYSTEM SHALL dejar `version_guion` en `guionista-v1`, `fecha_guion` en la fecha de hoy `AAAA-MM-DD` y `estado` en `guion_en_revision`, conservando todas las demás claves, sus valores y su orden, con indentación de un espacio y caracteres no ASCII sin escapar.",
+      "WHEN el `estado` del episodio no es `investigacion`, `listo_para_borrador` ni `guion_en_revision` y falta `--forzar` THE SYSTEM SHALL salir con 2 sin cambiar ningún archivo.",
+      "WHEN a `historia/v1/` le falta alguno de los tres archivos de guion THE SYSTEM SHALL salir con 2 sin cambiar ningún archivo.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      "d=\"$(mktemp -d)\" && cp -R fabrica/guionista/tests/fixtures/episodio-prueba \"$d/ep\" && .venv-guionista/bin/python -I -m guionista planear \"$d/ep\" --backend falso --narrativa \"$d/ep/narrativa.md\" && .venv-guionista/bin/python -I -m guionista escribir \"$d/ep\" --version v1 --backend falso --narrativa \"$d/ep/narrativa.md\" && .venv-guionista/bin/python -I -m guionista adoptar \"$d/ep\" v1 && grep -q '\"estado\": \"guion_en_revision\"' \"$d/ep/episodio.json\" && grep -q '\"version_guion\": \"guionista-v1\"' \"$d/ep/episodio.json\" && test -f \"$d/ep/locucion/guion-locucion.md\"",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-13",
+    "files": [
+      "fabrica/guionista/guionista/adopcion.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/tests/test_adoptar.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T7",
+    "title": "evaluar, casos y línea base",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E2-T4"],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN `evaluar --backend falso --actualizar-linea-base` corre THE SYSTEM SHALL escribir `fabrica/guionista/evals/linea-base.json` con, bajo la clave `falso`, los conteos de errores por código y los puntajes por criterio de cada caso existente, y salir con 0.",
+      "WHEN `evaluar --backend falso` corre justo después THE SYSTEM SHALL imprimir `evaluación: sin regresiones` y salir con 0.",
+      "WHEN los errores de un código aumentan respecto de la línea base, o un puntaje baja más que `tolerancia` (0.3 en `guionista.toml`) THE SYSTEM SHALL salir con 1 nombrando el caso y el código o criterio.",
+      "WHEN el guion de un caso no existe THE SYSTEM SHALL imprimir una línea que empieza con `omitido` sin contarlo como regresión; WHEN no hay línea base para el backend THE SYSTEM SHALL salir con 2.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      "test -f fabrica/guionista/evals/linea-base.json",
+      "grep -q '\"falso\"' fabrica/guionista/evals/linea-base.json",
+      ".venv-guionista/bin/python -I -m guionista evaluar --backend falso | grep -qx 'evaluación: sin regresiones'",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-14",
+    "files": [
+      "fabrica/guionista/guionista/evaluacion.py",
+      "fabrica/guionista/guionista/cli.py",
+      "fabrica/guionista/evals/casos.toml",
+      "fabrica/guionista/evals/linea-base.json",
+      "fabrica/guionista/tests/test_evaluar.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T8",
+    "title": "Integración con las skills y diagnóstico real",
+    "epic": "02-escritura-y-revision",
+    "dependencies": ["E2-T6", "E2-T7"],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN se lee `.claude/skills/episodio/SKILL.md` después de este paso THE SYSTEM SHALL contener en su sección «Historia y guion» un párrafo que apunta a la skill `guionista` y al comando `.venv-guionista/bin/python -I -m guionista planear`, sin haber borrado ninguna línea (`git diff --numstat` del archivo reporta 0 líneas borradas).",
+      "WHEN `.venv-guionista/bin/python -I -m guionista diagnostico --backend claude-code` corre en esta máquina con la sesión de Claude Code iniciada THE SYSTEM SHALL imprimir una línea que empieza con `diagnostico: ok` y salir con 0.",
+      "WHEN la suite de pruebas, `ruff check` y `ruff format --check` corren sobre `fabrica/guionista` THE SYSTEM SHALL salir con 0 en los tres."
+    ],
+    "verify": [
+      "grep -qF '.venv-guionista/bin/python -I -m guionista planear' .claude/skills/episodio/SKILL.md",
+      "test \"$(git diff --numstat HEAD -- .claude/skills/episodio/SKILL.md | cut -f2)\" = 0",
+      ".venv-guionista/bin/python -I -m guionista diagnostico --backend claude-code | grep -q '^diagnostico: ok'",
+      ".venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q",
+      ".venv-guionista/bin/ruff check fabrica/guionista",
+      ".venv-guionista/bin/ruff format --check fabrica/guionista"
+    ],
+    "checkpoint": "guionista-paso-15",
+    "files": [
+      ".claude/skills/episodio/SKILL.md",
+      ".claude/skills/guionista/SKILL.md"
+    ],
+    "status": "done"
+  }
+]

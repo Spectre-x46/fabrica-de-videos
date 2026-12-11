@@ -1,0 +1,98 @@
+[
+  {
+    "escenas": [
+      {
+        "id": "S01",
+        "titulo": "La marraqueta de ayer",
+        "pregunta_local": "¿Por qué el pan de ayer está duro si sigue húmedo por dentro?",
+        "expectativa": "Que se secó con el aire de la cocina",
+        "resultado": "Por dentro sigue húmedo: el secado no lo explica todo",
+        "valor_en_juego": "lo que creemos saber de la cocina diaria",
+        "carga_inicial": "+",
+        "carga_final": "-",
+        "giro": "La miga sigue húmeda, pero el pan está duro",
+        "tension": 3,
+        "analogia": null,
+        "preparaciones": ["J01"],
+        "remates": [],
+        "hilos_abre": ["T01"],
+        "hilos_cierra": [],
+        "afirmaciones": [],
+        "hitos": ["H01"],
+        "intencion_visual": "Una marraqueta cae sobre un plato con un golpe seco",
+        "enlace": "Si no es el agua, ¿qué cambió adentro?"
+      },
+      {
+        "id": "S02",
+        "titulo": "Lo que pasa adentro",
+        "pregunta_local": "¿Qué cambia dentro del pan cuando se enfría?",
+        "expectativa": "Que algo se evapora",
+        "resultado": "El almidón se reordena y se vuelve rígido",
+        "valor_en_juego": "entender el mecanismo",
+        "carga_inicial": "-",
+        "carga_final": "+",
+        "giro": "No le falta agua: le sobra orden",
+        "tension": 5,
+        "analogia": "AN01",
+        "preparaciones": [],
+        "remates": [],
+        "hilos_abre": [],
+        "hilos_cierra": [],
+        "afirmaciones": ["A01"],
+        "hitos": ["H02"],
+        "intencion_visual": "Cadenas de almidón dibujadas que se alinean en filas",
+        "enlace": "Y hay un lugar de la casa que acelera ese orden"
+      },
+      {
+        "id": "S03",
+        "titulo": "El refrigerador traidor",
+        "pregunta_local": "¿Guardarlo en el frío lo protege?",
+        "expectativa": "Que el refrigerador lo conserva mejor",
+        "resultado": "En el frío se endurece antes",
+        "valor_en_juego": "la costumbre de guardar el pan en el refrigerador",
+        "carga_inicial": "+",
+        "carga_final": "-",
+        "giro": "El lugar más frío de la casa es el peor para el pan",
+        "tension": 8,
+        "analogia": null,
+        "preparaciones": [],
+        "remates": [],
+        "hilos_abre": [],
+        "hilos_cierra": [],
+        "afirmaciones": ["A02"],
+        "hitos": ["H03"],
+        "intencion_visual": "La puerta del refrigerador se abre y deja ver la bolsa del pan con escarcha",
+        "enlace": "¿Hay vuelta atrás?"
+      },
+      {
+        "id": "S04",
+        "titulo": "El rescate del horno",
+        "pregunta_local": "¿Se puede deshacer lo que el frío hizo?",
+        "expectativa": "Que el pan duro ya no tiene arreglo",
+        "resultado": "Unos minutos de calor lo ablandan por un rato",
+        "valor_en_juego": "el desayuno de mañana",
+        "carga_inicial": "-",
+        "carga_final": "+",
+        "giro": "El calor rescata el pan, pero solo por un rato",
+        "tension": 9,
+        "analogia": null,
+        "preparaciones": [],
+        "remates": ["J01"],
+        "hilos_abre": [],
+        "hilos_cierra": ["T01"],
+        "afirmaciones": ["A03", "A01", "A02"],
+        "hitos": ["H03"],
+        "intencion_visual": "El horno se enciende y la marraqueta vuelve a crujir",
+        "enlace": "Cierre: dónde guardar el pan de mañana"
+      }
+    ],
+    "hilos": [{"id": "T01", "descripcion": "¿Dónde conviene guardar el pan?"}],
+    "chistes": [
+      {
+        "id": "J01",
+        "preparacion": "La marraqueta culpa al aire de la cocina",
+        "remate": "Al final la culpa era de su propio almidón"
+      }
+    ]
+  }
+]

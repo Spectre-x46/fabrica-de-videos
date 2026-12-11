@@ -1,0 +1,15 @@
+{
+ "id": "900",
+ "slug": "episodio-prueba",
+ "titulo_trabajo": "¿Por qué el pan de ayer está duro?",
+ "estado": "listo_para_borrador",
+ "fecha_expediente": "2026-10-20",
+ "duracion_objetivo_segundos": 120,
+ "brief": "brief.md",
+ "fuentes": "fuentes.md",
+ "version_guion": "v0",
+ "fecha_guion": "2026-10-20",
+ "guion": "guion.md",
+ "guion_lectura": "guion-lectura.md",
+ "nota": "Expediente sintético para las pruebas del guionista. No es un episodio del canal."
+}

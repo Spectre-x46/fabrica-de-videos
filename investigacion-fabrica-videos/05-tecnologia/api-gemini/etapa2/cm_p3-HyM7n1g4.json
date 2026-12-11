@@ -1,0 +1,383 @@
+{
+ "idioma_narracion": "español",
+ "gancho": {
+  "tipo": "error ajeno o mito",
+  "t_pregunta_titulo_dicha": "00:19",
+  "primeros_15s_que_pasa": "Un gnomo ilustrado reflexiona sobre la respuesta típica de Cristóbal Colón en 1492 y se aclara que no fue el primero en llegar.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "cronologia",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:38",
+    "titulo_o_tema": "Introducción y mito de Colón",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:39",
+    "hasta": "01:06",
+    "titulo_o_tema": "Hipótesis china de 1421 (Zheng He y Fusang)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:07",
+    "hasta": "01:38",
+    "titulo_o_tema": "Vikingos en el siglo X",
+    "rotulo_en_pantalla": "literal"
+   },
+   {
+    "desde": "01:39",
+    "hasta": "02:50",
+    "titulo_o_tema": "Polinesios (camote, gallinas y ADN)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:51",
+    "hasta": "03:16",
+    "titulo_o_tema": "Leyenda irlandesa de San Brandán",
+    "rotulo_en_pantalla": "literal"
+   },
+   {
+    "desde": "03:17",
+    "hasta": "04:19",
+    "titulo_o_tema": "Especulaciones sobre egipcios, africanos y romanos",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "04:20",
+    "hasta": "06:03",
+    "titulo_o_tema": "Primeros pobladores de América (hace 15.000 a 20.000 años y coprolitos)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "06:04",
+    "hasta": "06:27",
+    "titulo_o_tema": "Cierre comercial y patrocinio",
+    "rotulo_en_pantalla": "literal"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "personaje inventado",
+  "descripcion": "Gnomo de barba blanca con gorro de rayas de colores que plantea las preguntas iniciales y reacciona.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Gnomo con barba blanca, túnica morada y gorro cónico colorido",
+   "rol": "Presentador e hilo conductor de las dudas",
+   "apariciones": [
+    "00:00",
+    "04:20"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Gavin Menzies en traje formal y Zheng He en atuendo tradicional chino",
+   "rol": "Referentes de la hipótesis de expediciones chinas",
+   "apariciones": [
+    "00:39",
+    "00:53"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Guerreros vikingos con cascos, escudos y barcos dragón",
+   "rol": "Colonizadores nórdicos en Groenlandia y Vinland",
+   "apariciones": [
+    "01:07",
+    "01:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Navegante polinesia en canoa de vela inspirada en Moana",
+   "rol": "Representante de navegantes polinesios",
+   "apariciones": [
+    "01:42"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Cazadores recolectores asiáticos con abrigos de pieles y lanzas",
+   "rol": "Primeros humanos migrando por Beringia",
+   "apariciones": [
+    "04:25",
+    "05:07"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Dr. Dennis Jenkins con pala y camisa celeste",
+   "rol": "Arqueólogo descubridor de coprolitos antiguos",
+   "apariciones": [
+    "05:42"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "04:47",
+   "concepto": "Puente de Beringia durante la glaciación",
+   "metafora_u_objeto_cotidiano": "Puente de hielo transitable sobre el estrecho",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "05:03",
+   "concepto": "Ruta migratoria costera siguiendo recursos marinos",
+   "metafora_u_objeto_cotidiano": "Ruta del kelp (autopista de algas y nutrias)",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "40 %",
+  "tipos": [
+   "palabra clave",
+   "cifra grande",
+   "mapa",
+   "credito de foto",
+   "rotulo de seccion"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:04",
+    "texto": "Cristóbal Colón"
+   },
+   {
+    "t": "00:08",
+    "texto": "1492"
+   },
+   {
+    "t": "00:19",
+    "texto": "¿Quién llegó a América antes que Colón?"
+   },
+   {
+    "t": "01:15",
+    "texto": "Siglo X"
+   },
+   {
+    "t": "01:19",
+    "texto": "Groenland / Helluland / Markland / Vinland"
+   },
+   {
+    "t": "02:08",
+    "texto": "Kumala / K'umar"
+   },
+   {
+    "t": "04:31",
+    "texto": "15,000"
+   },
+   {
+    "t": "05:51",
+    "texto": "Coprolito"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:51",
+    "que": "Mapa mundial antiguo atribuido a Zheng He",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:56",
+    "que": "Grabado histórico del viaje de San Brandán sobre la ballena",
+    "credito_visible": "no"
+   },
+   {
+    "t": "04:00",
+    "que": "Fotografía de mosaico romano con canasta de frutas y piña",
+    "credito_visible": "no"
+   },
+   {
+    "t": "05:57",
+    "que": "Cartel publicitario de la conferencia del Dr. Dennis Jenkins sobre coprolitos",
+    "credito_visible": "literal"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "02:54",
+    "cita": "Conocido acá como Samborondón"
+   },
+   {
+    "t": "05:46",
+    "cita": "Fue apodado el Doctor Popó"
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "01:55",
+    "que": "Aparece Batman en forma de murciélago diciendo 'Batata'"
+   },
+   {
+    "t": "02:30",
+    "que": "Una gallina vestida de conquistador con espada y bandera cloquea victoriosa"
+   },
+   {
+    "t": "04:16",
+    "que": "Un pitufo enterrando con una pala una cabeza romana para gastar una broma"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "06:03",
+  "tipo": [
+   "llamado a la accion",
+   "patrocinador",
+   "tarjeta de videos"
+  ],
+  "cita": "Entra a platzi.com/curiosamente y recibe un mes gratis para que nunca pares de aprender.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculino",
+  "ppm_estimado": 135,
+  "tono": "didáctico, animado y lúdico",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "00:02",
+    "que": "Imitación de voz grave y solemne al preguntar quién descubrió América"
+   },
+   {
+    "t": "02:02",
+    "que": "Grito callejero de vendedor ambulante imitando: ¡Camotes!"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 45,
+  "cortes_por_minuto": 7,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom",
+   "camara que se mueve sobre escenario continuo"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "variada con tonos saturados (verde, azul marino, tierra y blanco de fondo)",
+  "fondo_tipico": "textura de papel rugoso blanco / mapas ilustrados",
+  "personajes_dibujados": true,
+  "camara": "paneos y zooms dinámicos sobre ilustraciones",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:03",
+    "que": "Efecto de campana o burbuja",
+    "con_que_imagen": "Aparición de globo de diálogo"
+   },
+   {
+    "t": "02:35",
+    "que": "Cloqueo de gallina",
+    "con_que_imagen": "Gallina polinesia con armadura"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "06:27",
+    "caracter": "acústica ligera, alegre y rítmica",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Gnomo pensando ante el mapa mundi y mención de Colón 1492",
+   "voz": "Cuestionamiento sobre si Colón fue el primer descubridor"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Cortinilla de Platzi e introducción de la hipótesis de Zheng He",
+   "voz": "Gavin Menzies y la propuesta del viaje chino de 1421"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Ilustración de Fusang y llegada de barcos vikingos en el mapa",
+   "voz": "Mito de Fusang y presencia confirmada de vikingos en el siglo X"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Barco nórdico con nativas y transición a la navegación polinesia",
+   "voz": "Genética amerindia en Islandia y viajes polinesios"
+  },
+  {
+   "t": "02:00",
+   "imagen": "Mapa de dispersión del camote e intercambio lingüístico kumala/k'umar",
+   "voz": "Evidencia botánica y lingüística del camote entre polinesios y andinos"
+  },
+  {
+   "t": "02:30",
+   "imagen": "Huesos de gallina excavados en Arauco fechados antes de 1492",
+   "voz": "Pruebas radiocarbónicas de gallinas y rastros genéticos humanos"
+  },
+  {
+   "t": "03:00",
+   "imagen": "Grabado de San Brandán y llegada a una ciudad dorada legendaria",
+   "voz": "Leyenda irlandesa de San Brandán y el paraíso terrenal"
+  },
+  {
+   "t": "03:30",
+   "imagen": "Sarcófago egipcio con coca y cabeza olmeca colosal",
+   "voz": "Hipótesis sobre contactos egipcios y africanos prehispánicos"
+  },
+  {
+   "t": "04:00",
+   "imagen": "Ánforas en el fondo del mar y mosaico romano con piña",
+   "voz": "Posibles naufragios romanos en costas de América"
+  },
+  {
+   "t": "04:30",
+   "imagen": "Cazadores nómadas asiáticos cruzando por el estrecho de Bering",
+   "voz": "Llegada de los primeros humanos hace más de 15.000 años"
+  },
+  {
+   "t": "05:00",
+   "imagen": "Canoa siguiendo la costa entre algas y puntas de flecha Clovis",
+   "voz": "Ruta marítima del kelp y debate sobre la cultura Clovis"
+  },
+  {
+   "t": "05:30",
+   "imagen": "Campamentos paleolíticos y hallazgo de coprolitos por Dennis Jenkins",
+   "voz": "Evidencia arqueológica de presencia humana de hasta 20.000 años"
+  },
+  {
+   "t": "06:00",
+   "imagen": "Coprolito animado y transición a pantalla final de Platzi",
+   "voz": "Cierre reflexivo y promoción de cursos de Platzi"
+  }
+ ],
+ "no_procesado": "ninguna",
+ "_meta": {
+  "video_id": "p3-HyM7n1g4",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=p3-HyM7n1g4",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=35219), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=36241 total_output_tokens=3148 total_thought_tokens=560 total_tokens=39949 total_tool_use_tokens=0",
+  "segundos": 38.0,
+  "fecha": "2026-10-13 04:42"
+ }
+}

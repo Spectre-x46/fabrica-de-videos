@@ -1,0 +1,343 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "escena narrativa",
+  "t_pregunta_titulo_dicha": "01:53 (paráfrasis: 'If this is how it's been over the ages, what about us today?'); reformulada a las 03:58 'So, how likely is all of this?'",
+  "primeros_15s_que_pasa": "Estandarte rojo con águila dorada ondeando (00:00) y legionario romano con estandarte sobre una colina frente a una ciudad (00:05); la voz arranca con un dato: 'At its height, the Roman Empire was home to about 30% of the world's population' y enumera sus logros (calefacción central, hormigón, doble acristalamiento, banca). A las 00:15 se ven iconos de calefacción y bloques de hormigón sobre pedestales sobre fondo morado. El giro llega a las 00:34: 'Until it wasn't anymore.'",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "preguntas encadenadas",
+  "secciones": [
+   {
+    "desde": "00:01",
+    "hasta": "00:41",
+    "titulo_o_tema": "Caso Roma: auge y caída ('First slowly, then suddenly')",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:42",
+    "hasta": "01:52",
+    "titulo_o_tema": "Qué es una civilización y por qué el colapso es la regla (media de 340 años)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:53",
+    "hasta": "03:57",
+    "titulo_o_tema": "¿Y nosotros hoy? Civilización global interconectada, más vulnerable; colapso como catástrofe existencial",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:58",
+    "hasta": "05:51",
+    "titulo_o_tema": "¿Qué tan probable es? Buenas noticias: ningún colapso descarriló la civilización global; Peste Negra e Hiroshima como ejemplos de resiliencia",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "05:52",
+    "hasta": "08:52",
+    "titulo_o_tema": "'Why recovery is likely even in the worst case': nuevos riesgos (nuclear, pandemias diseñadas) y razones para recuperarse (comida, industria, carbón como seguro, bibliotecas)",
+    "rotulo_en_pantalla": "no determinable (la frase suena a rótulo, pero no cae en ningún fotograma)"
+   },
+   {
+    "desde": "08:53",
+    "hasta": "09:44",
+    "titulo_o_tema": "Conclusión: optimismo con riesgo alto; llamado a prepararse",
+    "rotulo_en_pantalla": "no"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "objeto o concepto",
+  "descripcion": "La civilización (primero Roma como caso, luego la civilización global actual / la humanidad). No hay un personaje que conduzca el relato; la narración habla en primera persona del plural ('we', 'us').",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Legionario romano con casco, túnica roja y estandarte rojo con águila dorada",
+   "rol": "encarna el Imperio romano en el gancho",
+   "apariciones": [
+    "00:00",
+    "00:05"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Ejércitos de figuras humanas: romanos con escudos rojos frente a guerreros con escudos redondos",
+   "rol": "ilustra conflicto / caída",
+   "apariciones": [
+    "06:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Personas genéricas de estilo plano sin rasgos fijos recurrentes (grupo en plataforma por clases sociales, supervivientes con tienda y fogata, pareja de espaldas viendo 'PANDEMIC NEWS' en la tele)",
+   "rol": "figurantes ilustrativos; no recurren como personajes",
+   "apariciones": [
+    "00:45",
+    "09:15",
+    "09:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Mono/primate en una selva frondosa",
+   "rol": "ilustración puntual (probablemente 'sin civilización'); no recurrente",
+   "apariciones": [
+    "02:00"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "09:30",
+   "concepto": "riesgo que corre la humanidad",
+   "metafora_u_objeto_cotidiano": "'Humanity is like a teenager, speeding around blind corners, drunk without a seatbelt.'",
+   "se_dibuja_literalmente": "no determinable",
+   "estado": "OBSERVADO (verbal); no se ve en el fotograma de 09:30 (aún muestra la escena de la tele)"
+  },
+  {
+   "t": "08:16",
+   "concepto": "reservar carbón fácil de extraer para una eventual recuperación",
+   "metafora_u_objeto_cotidiano": "'civilization insurance' (seguro)",
+   "se_dibuja_literalmente": "no determinable",
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "08:15",
+   "concepto": "recomenzar la civilización tras el colapso",
+   "metafora_u_objeto_cotidiano": "pantalla de videojuego: barra 'DISASTER HAS STRUCK' y botón 'Start Again' con cursor",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "00:15",
+   "concepto": "logros tecnológicos de Roma",
+   "metafora_u_objeto_cotidiano": "iconos-objeto (caldera de ladrillo con fuego, bloques de hormigón) expuestos sobre pedestales como en un museo",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "15 %",
+  "tipos": [
+   "mapa",
+   "cifra grande",
+   "linea de tiempo",
+   "palabra clave",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "04:15",
+    "texto": "Teotihuacán / Aksumite Empire"
+   },
+   {
+    "t": "04:45",
+    "texto": "Global Population"
+   },
+   {
+    "t": "05:15",
+    "texto": "Population of Europe / Black Death 1347 - 1352 / Industrial Revolution from 1760"
+   },
+   {
+    "t": "05:30",
+    "texto": "1945 / ▶ Tomonaga, 2019 ▶ ICRC, 2022 ▶ U.S. Department of Energy, 2022"
+   },
+   {
+    "t": "05:15",
+    "texto": "▶ OWID, 2021"
+   },
+   {
+    "t": "08:15",
+    "texto": "DISASTER HAS STRUCK / Start Again"
+   },
+   {
+    "t": "09:30",
+    "texto": "PANDEMIC NEWS"
+   }
+  ],
+  "estado": "OBSERVADO (7 de 41 fotogramas tienen texto; incluye citas de fuentes en la esquina inferior derecha)"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": false,
+  "ejemplos": [],
+  "estado": "OBSERVADO en los 41 fotogramas: todo es ilustración vectorial; solo aparecen referencias bibliográficas en pantalla (p. ej. '▶ OWID, 2021' a las 05:15)"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "02:12",
+    "cita": "And with that, our greatest achievements from $1 pizza to smartphones or laser eye surgery?"
+   },
+   {
+    "t": "09:30",
+    "cita": "Humanity is like a teenager, speeding around blind corners, drunk without a seatbelt."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "08:15",
+    "que": "La civilización como partida de videojuego perdida: 'DISASTER HAS STRUCK' con un cursor a punto de pulsar 'Start Again'"
+   }
+  ],
+  "estado": "INFERIDO (humor escaso y ligero; el tono general es serio)"
+ },
+ "cierre": {
+  "desde": "08:53",
+  "tipo": [
+   "frase memorable",
+   "llamado a la accion"
+  ],
+  "cita": "Humanity is like a teenager, speeding around blind corners, drunk without a seatbelt. The good news is that it's still early enough to prepare for and to mitigate these risks. We just need to actually do it.",
+  "estado": "OBSERVADO (la transcripción repite 'We just need to actually do it.' a las 09:44, posiblemente repetición de Whisper; tras 09:44 no hay voz transcrita y el fotograma de 09:45 muestra una ciudad isométrica bajo una cúpula dorada brillante; no se observa patrocinador ni tarjeta de videos en los fotogramas)"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculina (INFERIDO; no hay audio verificado más allá de la transcripción)",
+  "ppm_estimado": 147,
+  "tono": "expositivo, sereno y algo solemne; alterna alarma ('existential catastrophe') con optimismo ('Let's start with some good news')",
+  "acotaciones_o_cambios_de_voz": [],
+  "estado": "INFERIDO (ppm = 1426 palabras / 9,72 min entre 00:01 y 09:44)"
+ },
+ "montaje": {
+  "n_cortes_estimado": 39,
+  "cortes_por_minuto": 3.9,
+  "transiciones_tipicas": [
+   "camara que se mueve sobre escenario continuo",
+   "zoom",
+   "corte seco"
+  ],
+  "estado": "OBSERVADO (39 cortes medidos en 9,9 min); transiciones INFERIDAS: escenarios isométricos continuos (ciudad con río a 01:15 y 01:45) y objetos sobre pedestales o bloques flotantes sugieren paneos y zooms entre escenas más que cortes"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "muy saturada: morados oscuros, turquesa/cian, magenta, naranja y amarillo; brillos y degradados suaves",
+  "fondo_tipico": "fondo morado oscuro liso con objetos o bloques isométricos flotando; también paisajes y ciudades isométricas a pantalla completa",
+  "personajes_dibujados": true,
+  "camara": "paneos",
+  "estado": "OBSERVADO (técnica, paleta, fondos); cámara INFERIDA"
+ },
+ "sonido_no_verificado": {
+  "sfx": [],
+  "musica": [],
+  "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "estandarte romano rojo con águila dorada",
+   "voz": "Roma albergaba ~30 % de la población mundial"
+  },
+  {
+   "t": "00:30",
+   "imagen": "ciudad romana con columnas y templos",
+   "voz": "imperio imposible de derribar... hasta que no lo fue"
+  },
+  {
+   "t": "01:00",
+   "imagen": "pantalla dividida: plantas domesticadas en cestos / Coliseo",
+   "voz": "definición de civilización: plantas, animales, ciudades, monumentos"
+  },
+  {
+   "t": "01:30",
+   "imagen": "columna rompiendo templos con explosión de fuego",
+   "voz": "el colapso destruye identidad e instituciones; se pierde conocimiento"
+  },
+  {
+   "t": "02:00",
+   "imagen": "mono en una selva",
+   "voz": "¿perderemos la tecnología industrial como Europa olvidó la fontanería?"
+  },
+  {
+   "t": "02:30",
+   "imagen": "plantas de tomate sobre bloque azul en fondo morado",
+   "voz": "agricultura industrial alimenta a miles de millones"
+  },
+  {
+   "t": "03:00",
+   "imagen": "ciudad isométrica sobre un gran bloque",
+   "voz": "civilización global, más vulnerable por estar interconectada"
+  },
+  {
+   "t": "03:30",
+   "imagen": "gran ciudad isométrica morada",
+   "voz": "¿y si no pudiéramos re-industrializarnos? catástrofe existencial"
+  },
+  {
+   "t": "04:00",
+   "imagen": "objetos (compás, cubo con globo) en fondo morado",
+   "voz": "buenas noticias: ningún colapso descarriló la civilización global"
+  },
+  {
+   "t": "04:30",
+   "imagen": "pantalla dividida: paciente con monitor / huracán sobre casas",
+   "voz": "ninguna pandemia, desastre o guerra mató mucho más del 10 %; Peste Negra"
+  },
+  {
+   "t": "05:00",
+   "imagen": "calavera morada de humo sobre ciudad medieval",
+   "voz": "la Peste Negra muestra resiliencia más que fragilidad"
+  },
+  {
+   "t": "05:30",
+   "imagen": "anillo de fuego de la bomba sobre ciudad, rótulo '1945' y fuentes",
+   "voz": "Hiroshima: 140.000 muertos y recuperación en una década"
+  },
+  {
+   "t": "06:00",
+   "imagen": "batalla de romanos contra guerreros",
+   "voz": "poder destructivo inédito: invierno nuclear"
+  },
+  {
+   "t": "06:30",
+   "imagen": "la Tierra en el espacio",
+   "voz": "¿si muriera el 99 %, colapsaría para siempre?"
+  },
+  {
+   "t": "07:00",
+   "imagen": "cuatro paneles agrícolas: terrazas, tractor, invernadero, granja vertical",
+   "voz": "cultivos de alto rendimiento: maíz y tomate"
+  },
+  {
+   "t": "07:30",
+   "imagen": "pantalla dividida: avión / buque portacontenedores",
+   "voz": "economías de escala y cadenas de suministro globales"
+  },
+  {
+   "t": "08:00",
+   "imagen": "pueblo isométrico verde con humo negro",
+   "voz": "la revolución industrial se alimentó de carbón accesible"
+  },
+  {
+   "t": "08:30",
+   "imagen": "bloque isométrico con fábricas, eólicos y casa",
+   "voz": "conservaríamos la información: 2,6 millones de bibliotecas"
+  },
+  {
+   "t": "09:00",
+   "imagen": "pantalla dividida: aula vacía / tierra agrietada",
+   "voz": "conclusión: la humanidad es resiliente"
+  },
+  {
+   "t": "09:30",
+   "imagen": "pareja viendo 'PANDEMIC NEWS' en la tele",
+   "voz": "humanidad como adolescente borracho; aún hay tiempo de prepararse"
+  }
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. Entre fotogramas hay 15 s sin ver: rótulos, personajes o chistes visuales intermedios pueden faltar. La última línea de la transcripción (09:44) está duplicada; puede ser repetición de Whisper. No se oyó el audio: género de voz inferido. No se ve qué ocurre entre 09:45 y el final (09:54).",
+ "_meta": {
+  "video_id": "W93XyXHI8Nw",
+  "canal": "kz",
+  "url": "https://www.youtube.com/watch?v=W93XyXHI8Nw",
+  "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos",
+  "model": "claude (codificación manual asistida)",
+  "fps": 0.067,
+  "usage": "",
+  "segundos": 0,
+  "fecha": "2026-10-13"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "idioma_narracion": "español (de España)",
+ "gancho": {"tipo": "error ajeno o mito",
+            "t_pregunta_titulo_dicha": "no",
+            "primeros_15s_que_pasa": "El presentador, sentado en el césped de un jardín con camisa azul, habla a cámara en tono de cotilleo: 'No sé si os habéis enterado de esto, pero por internet circula un montón de peña que piensa que la redondez de nuestro planeta es una mentira.' Sigue enumerando las creencias terraplanistas (fotos falsas, adoctrinamiento) y a los ~0:15 hay un corte a un collage sobre fondo fucsia: un monitor antiguo con la Tierra, un mapa antiguo y el rótulo rojo 'ADOCTRINAMIENTO'. Hasta 0:52 se burla de ellos ('Vaya idiota') y luego da la vuelta: 'O tal vez no.'",
+            "estado": "OBSERVADO"},
+ "esqueleto": {"tipo": "juicio o debate",
+               "secciones": [
+                 {"desde":"00:00","hasta":"00:58","titulo_o_tema":"Los terraplanistas y la burla fácil (escena en el jardín)","rotulo_en_pantalla":"ADOCTRINAMIENTO"},
+                 {"desde":"00:58","hasta":"02:02","titulo_o_tema":"Prejuicios, Galileo y el método científico: decide la naturaleza","rotulo_en_pantalla":"no"},
+                 {"desde":"02:02","hasta":"02:53","titulo_o_tema":"Cinco razones de la Tierra esférica: vueltas al mundo, zonas horarias, movimientos celestes, horizonte, Eratóstenes","rotulo_en_pantalla":"Eratóstenes"},
+                 {"desde":"02:53","hasta":"03:22","titulo_o_tema":"Observaciones frente a modelo","rotulo_en_pantalla":"no"},
+                 {"desde":"03:22","hasta":"04:35","titulo_o_tema":"El modelo de la Tierra plana explica las mismas observaciones","rotulo_en_pantalla":"TIERRA PLANA / POLO"},
+                 {"desde":"04:35","hasta":"06:34","titulo_o_tema":"Cinco argumentos terraplanistas: vuelos Madrid-Nueva York, constelaciones, estrellas por telescopio, polos, gravedad como aceleración del disco","rotulo_en_pantalla":"números en círculo 1 a 5"},
+                 {"desde":"06:34","hasta":"07:39","titulo_o_tema":"Respuesta ('claro que no') y reto/concurso para los espectadores","rotulo_en_pantalla":"¡CONCURSO! / BASES EN LOS COMENTARIOS MUY IMPORTANTE"}
+               ],
+               "estado": "OBSERVADO"},
+ "protagonista": {"existe": true, "tipo": "narrador", "descripcion": "El propio presentador conduce en cámara todo el video: primero hace de burlón, luego de científico que expone los dos modelos y por último hace de abogado de los terraplanistas antes de romper el papel ('Pues claro que no, melones') y lanzar el reto.", "estado": "INFERIDO"},
+ "personajes": [
+   {"descripcion_visual": "Presentador real: hombre joven con gafas de pasta, pelo castaño y barba corta; camisa azul clara en exteriores (jardín, calles y río de una ciudad alpina) y camiseta azul marino con una taza verde de hojas en el sofá", "rol": "presentador en cámara y narrador", "apariciones": ["00:00","00:30","00:45","01:00","01:30","01:45","02:00","03:00","03:15","04:30","04:45","05:15","05:30","05:45","06:00","06:15","06:30","06:45","07:00","07:15","07:30"], "habla": true},
+   {"descripcion_visual": "Peluche de foca blanca sentado en el sofá junto al presentador, con un cojín fucsia al otro lado", "rol": "atrezo fijo del decorado del sofá", "apariciones": ["01:00","01:30","02:00","03:00","04:30","06:45","07:00","07:30"], "habla": false},
+   {"descripcion_visual": "Figura blanca simple y redondeada con el rótulo 'Eratóstenes' y una flecha, junto a un obelisco rojo sobre fondo azul y suelo arena", "rol": "ilustra el experimento de las sombras de Eratóstenes", "apariciones": ["02:45"], "habla": false},
+   {"descripcion_visual": "Siluetas blancas recortadas de personas, sin rasgos, discutiendo ante una pantalla sobre fondo fucsia", "rol": "representan la 'batalla campal en Internet' sobre el horizonte", "apariciones": ["04:15"], "habla": false}
+ ],
+ "analogias": [
+   {"t":"03:12","concepto":"el modelo encaja con las observaciones","metafora_u_objeto_cotidiano":"la naturaleza que te dice 'vas guay'","se_dibuja_literalmente": false, "estado":"INFERIDO"},
+   {"t":"03:46","concepto":"el Sol en el modelo plano","metafora_u_objeto_cotidiano":"'una especie de foco' que proyecta luz sobre el plano","se_dibuja_literalmente": false, "estado":"INFERIDO"},
+   {"t":"06:20","concepto":"gravedad como aceleración del disco hacia arriba","metafora_u_objeto_cotidiano":"un coche que al arrancar te pega al asiento","se_dibuja_literalmente": false, "estado":"INFERIDO"}
+ ],
+ "texto_en_pantalla": {"proporcion_estimada_de_tiempo_con_texto": "40 %",
+                       "tipos": ["palabra clave","cifra grande","credito de foto","otro"],
+                       "ejemplos": [
+                         {"t":"00:15","texto":"ADOCTRINAMIENTO"},
+                         {"t":"02:45","texto":"Eratóstenes"},
+                         {"t":"03:30","texto":"TIERRA PLANA"},
+                         {"t":"05:00","texto":"01:00"},
+                         {"t":"05:15","texto":"08:20 MADRID-NY* / 07:10 NY-MADRID*"},
+                         {"t":"05:45","texto":"SIRIUS STAR THROUGH MY TELESCOPE / CRÉDITO: ANDROIDARTISAN, YOUTUBE."},
+                         {"t":"07:00","texto":"¡CONCURSO!"},
+                         {"t":"07:15","texto":"BASES EN LOS COMENTARIOS MUY IMPORTANTE"}
+                       ],
+                       "estado": "OBSERVADO"},
+ "material_real": {"usa_fotos_o_video_real": true,
+                   "ejemplos": [
+                     {"t":"00:00","que":"vídeo del presentador en un jardín (y desde 01:00 en un sofá; de 05:15 a 06:30 en exteriores urbanos y junto a un río con montañas)","credito_visible":"no"},
+                     {"t":"01:15","que":"pintura histórica del juicio a Galileo ante cardenales","credito_visible":"no"},
+                     {"t":"04:15","que":"vídeo de una cámara en la estratosfera con la marca 'dogcam' mostrado en una pantalla","credito_visible":"dogcam"},
+                     {"t":"05:45","que":"vídeo de una estrella (Sirio) a través de un telescopio, en recuadro junto al presentador","credito_visible":"CRÉDITO: ANDROIDARTISAN, YOUTUBE."}
+                   ],
+                   "estado": "OBSERVADO"},
+ "humor": {"chistes_verbales": [
+             {"t":"00:34","cita":"Ingenios de telecomunicaciones, ingenios de caminos, madre mía."},
+             {"t":"00:44","cita":"Plana. Plana, ¿qué es? Vaya idiota."},
+             {"t":"03:12","cita":"Es como si la naturaleza me estuviera diciendo, vas guay."},
+             {"t":"04:26","cita":"Lo que es un argumento muy de mierda."},
+             {"t":"06:41","cita":"Pues claro que no, melones."},
+             {"t":"07:09","cita":"Lo que quiera, siempre que no sea una locura."}
+           ],
+           "chistes_visuales": [
+             {"t":"00:30","que":"el presentador hace gestos burlones de 'OK' con ambas manos mientras ridiculiza a los terraplanistas"},
+             {"t":"00:45","que":"abre los brazos con sonrisa sarcástica ('Plana')"},
+             {"t":"04:15","que":"siluetas de cartón señalando airadas una pantalla: la 'batalla campal en Internet'"}
+           ],
+           "estado": "OBSERVADO"},
+ "cierre": {"desde":"06:41","tipo": ["pregunta abierta","llamado a la accion"],
+            "cita": "Pues claro que no, melones. Si esto no es un debate científico, es porque lleva siglos resuelto. Estos cinco argumentos hacen aguas por todas partes. Pero no voy a ser yo quien os diga por qué. Eso va a ser cosa vuestra. [...] Os desafío a que me digáis por qué estos cinco argumentos están mal. [...] Y como siempre, muchas gracias por verme.",
+            "estado": "OBSERVADO"},
+ "narracion": {"n_voces": 1, "genero_voz": "masculina", "ppm_estimado": 182, "tono": "informal, irónico y desafiante; tutea al público en plural ('vosotros'), con coloquialismos ('peña', 'guay', 'melones') e incluso un taco", "acotaciones_o_cambios_de_voz": [
+     {"t":"00:44","que":"hace de burlón ('Plana. Plana, ¿qué es? Vaya idiota.') y da la vuelta a los 00:52 con 'O tal vez no.'"},
+     {"t":"03:22","que":"'Atentos.': pausa dramática antes de presentar la Tierra plana"},
+     {"t":"04:45","que":"pasa a abogado de los terraplanistas y expone sus cinco argumentos como si los defendiera"},
+     {"t":"06:41","que":"rompe el papel: 'Pues claro que no, melones.'"}
+   ], "estado": "OBSERVADO"},
+ "montaje": {"n_cortes_estimado": 10, "cortes_por_minuto": 1.3, "transiciones_tipicas": ["corte seco"], "estado": "OBSERVADO"},
+ "estilo_visual": {"tecnica": "mixto", "paleta": "fucsia de fondo en los gráficos (y cojín fucsia en el sofá), negro espacial con globos terrestres realistas, amarillo neón en cifras y rótulos; exteriores con verdes y luz natural", "fondo_tipico": "presentador real en un sofá ante una pared blanca o en exteriores; intercalados con gráficos 3D (globo, Tierra plana bajo cúpula de estrellas), 2D plano (Eratóstenes) y collages de recortes sobre fucsia", "personajes_dibujados": true, "camara": "fija", "estado": "OBSERVADO"},
+ "sonido_no_verificado": {"sfx": [], "musica": [], "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"},
+ "linea_de_tiempo_30s": [
+   {"t":"00:00","imagen":"presentador sentado en el césped de un jardín, camisa azul","voz":"hay mucha gente en internet que cree que la Tierra es plana"},
+   {"t":"00:30","imagen":"presentador en el jardín haciendo gesto de 'OK' con ambas manos","voz":"conspiración mundial; 'ingenios de caminos, madre mía'"},
+   {"t":"01:00","imagen":"presentador en el sofá con taza y peluche de foca","voz":"es fácil reírse de quien piensa distinto"},
+   {"t":"01:30","imagen":"presentador en el sofá","voz":"estamos abiertos a ideas nuevas por locas que parezcan"},
+   {"t":"02:00","imagen":"presentador en el sofá gesticulando","voz":"discutamos como científicos; cómo sabemos que es esférica"},
+   {"t":"02:30","imagen":"sistema solar sobre fondo negro, líneas de puntos, 'REPRESENTACIÓN CONCEPTUAL'","voz":"movimientos celestes; el horizonte"},
+   {"t":"03:00","imagen":"presentador en el sofá","voz":"un modelo explica a la vez todas las observaciones"},
+   {"t":"03:30","imagen":"Tierra plana en 3D bajo cúpula de estrellas, rótulos 'POLO' y 'TIERRA PLANA'","voz":"disco con el polo norte en el centro y la Antártida como anillo de hielo"},
+   {"t":"04:00","imagen":"disco plano visto desde arriba con el Sol y órbitas de líneas discontinuas","voz":"Sol y Luna con órbitas enrevesadas; sombras de Eratóstenes"},
+   {"t":"04:30","imagen":"presentador en el sofá","voz":"dos modelos explican las mismas observaciones"},
+   {"t":"05:00","imagen":"globo 3D con avión, ruta discontinua, reloj '01:00' y número 1","voz":"argumento 1: los vuelos Madrid-Nueva York"},
+   {"t":"05:30","imagen":"presentador en un puente con montañas, número 2","voz":"argumento 2: las constelaciones no cambian"},
+   {"t":"06:00","imagen":"presentador sentado bajo un arco junto a una trattoria, número 4","voz":"argumento 4: por qué los polos son distintos"},
+   {"t":"06:30","imagen":"presentador junto a un río frente a edificios de colores, número 5","voz":"argumento 5: gravedad como aceleración del disco; ¿hemos sido manipulados?"},
+   {"t":"07:00","imagen":"presentador en el sofá, rótulo '¡CONCURSO!'","voz":"reto: el primero que responda elige tema de un vídeo"},
+   {"t":"07:30","imagen":"presentador en el sofá","voz":"muchas gracias por verme"}
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. Los cortes medidos (10) parecen quedarse cortos: los fotogramas muestran al menos jardín, collage, sofá, pintura, mapas, animaciones 3D y cinco exteriores distintos, y varios cambios (p. ej. 01:00-01:15, 02:00-02:15, 03:15-03:30) no tienen un corte medido cerca; o hay transiciones suaves o el umbral 0,3 no los detecta. Uso igualmente 10 como manda la instrucción. Whisper probablemente se equivocó en 'Ingenios' (0:34, seguramente 'Ingenieros'), 'la Tóstenes' (4:02, 'de Eratóstenes'), 'no es rota' (5:17, 'no rota') e 'hice la sección' (7:14, 'en la sección'); las citas se dejan literales. No identifico por nombre al presentador porque no lo dice en la transcripción. La pintura de Galileo (01:15) no lleva crédito visible.",
+ "_meta": {"video_id": "YxELlBMP6W4", "canal": "qf", "url": "https://www.youtube.com/watch?v=YxELlBMP6W4", "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos", "model": "claude (codificación manual asistida)", "fps": 0.067, "usage": "", "segundos": 0, "fecha": "2026-10-13"}
+}

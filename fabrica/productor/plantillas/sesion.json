@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "run_id": "ejemplo-reemplazar",
+  "episode_id": "ejemplo-sintetico",
+  "stage": "locucion",
+  "active_minutes": 0,
+  "elapsed_minutes": 0,
+  "rework_minutes": 0,
+  "category": "produccion",
+  "at": "2026-10-21T00:00:00+00:00",
+  "metadata": {
+    "synthetic": true,
+    "measurement_scope": "partial",
+    "note": "Completar tiempos observados. No importar ceros de esta plantilla como históricos."
+  }
+}

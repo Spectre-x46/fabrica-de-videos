@@ -1,0 +1,342 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "repeticiones": [
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "lata animada de bebida con polerón temblando de frío",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el dilema visual de ponerle ropa a una lata helada llama la atención al instante"
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:10",
+      "quien_esta_en_pantalla": "dos latas de bebida, una con capucha amarilla y otra sin nada",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la pregunta sobre cuál se calienta antes plantea un experimento mental directo"
+     },
+     {
+      "desde": "00:10",
+      "hasta": "00:15",
+      "quien_esta_en_pantalla": "dos latas tapadas por un mantel a cuadros de cocina",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "cubrir las latas genera intriga para ver qué pasó con la temperatura"
+     },
+     {
+      "desde": "00:15",
+      "hasta": "00:21",
+      "quien_esta_en_pantalla": "lata sudando gotas de calor y lata con polerón guiñando un ojo feliz",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "el resultado desafía la intuición común y se muestra de forma muy clara"
+     },
+     {
+      "desde": "00:21",
+      "hasta": "00:26",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "el acercamiento a las fibras textiles ilustra bien cómo funciona el aislamiento térmico"
+     },
+     {
+      "desde": "00:26",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "niño escolar tiritando de frío exhalando vaho",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "conecta la física del experimento con una experiencia cotidiana del espectador"
+     },
+     {
+      "desde": "00:30",
+      "hasta": "00:38",
+      "quien_esta_en_pantalla": "niño pensativo y luego carátula promocional del episodio",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "corta la respuesta para forzar a ver el video largo en vez de concluir aquí"
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "el video dura poco, tiene buen ritmo visual y mantiene la curiosidad hasta el final"
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un excelente ejemplo de divulgación breve que desmonta un mito cotidiano con animación atractiva y conceptos claros. Su único punto débil es dejar la respuesta final en suspenso para obligar a ver el video completo."
+   },
+   "uso": {
+    "promptTokenCount": 3909,
+    "candidatesTokenCount": 1288,
+    "totalTokenCount": 6630,
+    "cachedContentTokenCount": 2132,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 3450
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 250
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 1882
+     }
+    ],
+    "thoughtsTokenCount": 1433,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:06",
+      "quien_esta_en_pantalla": "Lata de refresco animada con polerón tiritando de frío junto a otra lata",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La animación de la lata con capucha y la pregunta inicial despiertan curiosidad al instante."
+     },
+     {
+      "desde": "00:06",
+      "hasta": "00:14",
+      "quien_esta_en_pantalla": "Lata con polerón sonriendo y tiritando al lado de la lata descubierta",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Plantea un dilema contraintuitivo que desafía la creencia popular sobre el abrigo."
+     },
+     {
+      "desde": "00:14",
+      "hasta": "00:21",
+      "quien_esta_en_pantalla": "Mantel que destapa las latas; la lata con polerón guiña un ojo y la otra transpira gotas",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Muestra el desenlace del experimento de forma gráfica y entretenida."
+     },
+     {
+      "desde": "00:21",
+      "hasta": "00:29",
+      "quien_esta_en_pantalla": "Fibras textiles en macro y luego un niño abrigado exhalando vapor en una habitación fría",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Aclara rápidamente el mecanismo físico del aire quieto como aislante térmico."
+     },
+     {
+      "desde": "00:29",
+      "hasta": "00:38",
+      "quien_esta_en_pantalla": "Niño pensativo con frío y luego tarjeta final promocional del episodio",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Remata con una nueva incógnita cotidiana que deja con ganas de ver la respuesta completa."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "El video es corto, tiene excelente ritmo y mantiene la atención de principio a fin."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Explica un concepto de termodinámica cotidiana con una estética atractiva y perfecta sincronización entre audio y animación. Funciona de manera impecable como gancho de divulgación científica breve."
+   },
+   "uso": {
+    "promptTokenCount": 3909,
+    "candidatesTokenCount": 1024,
+    "totalTokenCount": 6123,
+    "cachedContentTokenCount": 2132,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 3450
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 250
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 1882
+     }
+    ],
+    "thoughtsTokenCount": 1190,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "Lata animada con polerón amarillo temblando de frío junto a una lata normal",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La animación de la lata con polerón tiritando resulta simpática y plantea una pregunta curiosa."
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:10",
+      "quien_esta_en_pantalla": "Lata animada con capucha sonriendo tímidamente junto a la lata sin ropa",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Formula claramente el dilema contraintuitivo de cuál se va a entibiar primero."
+     },
+     {
+      "desde": "00:10",
+      "hasta": "00:15",
+      "quien_esta_en_pantalla": "Latas en la mesada cubiertas luego por un mantel a cuadros",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El recurso de tapar las latas con el paño genera expectativa sobre el resultado del experimento."
+     },
+     {
+      "desde": "00:15",
+      "hasta": "00:20",
+      "quien_esta_en_pantalla": "Lata sudada con gotas y lata con polerón guiñando un ojo feliz",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La revelación visual de la lata transpirada frente a la protegida confirma la respuesta de forma clara."
+     },
+     {
+      "desde": "00:20",
+      "hasta": "00:25",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El acercamiento microscópico a las fibras textiles explica con simpleza el concepto físico de aislamiento."
+     },
+     {
+      "desde": "00:25",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "Niño escolar tiritando y exhalando vaho",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Conecta el experimento de la lata con la experiencia cotidiana del cuerpo humano."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "00:37",
+      "quien_esta_en_pantalla": "Niño escolar pensando, seguido de placa promocional del episodio completo",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Corta la explicación en el momento clave para invitar a ver el episodio completo."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "00:34",
+     "por_que": "Aparece la placa de llamada a la acción para ver el video completo sin cerrar del todo la respuesta."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un gancho de divulgación impecable, con excelente animación y una sincronía perfecta entre lo que se explica y lo que se muestra. Su único punto débil es ser un anticipo que corta la resolución para obligarte a buscar el video largo."
+   },
+   "uso": {
+    "promptTokenCount": 3909,
+    "candidatesTokenCount": 1329,
+    "totalTokenCount": 5654,
+    "cachedContentTokenCount": 2132,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 3450
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "cacheTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 250
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 1882
+     }
+    ],
+    "thoughtsTokenCount": 416,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}

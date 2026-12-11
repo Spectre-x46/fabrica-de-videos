@@ -1,0 +1,66 @@
+[
+  {
+    "puntajes": [
+      {
+        "criterio": "gancho",
+        "valor": 4,
+        "cita": "Hoy, la marraqueta golpea el plato como una piedra.",
+        "justificacion": "Imagen concreta y sonora en la segunda frase."
+      },
+      {
+        "criterio": "tension",
+        "valor": 4,
+        "cita": "Entonces, ¿hay vuelta atrás?",
+        "justificacion": "La pregunta deja la tensión en su punto más alto antes del cierre."
+      },
+      {
+        "criterio": "giros",
+        "valor": 4,
+        "cita": "No le falta agua. Le sobra orden.",
+        "justificacion": "Invierte la explicación intuitiva en dos frases."
+      },
+      {
+        "criterio": "personajes",
+        "valor": 3,
+        "cita": "Ella, por supuesto, culpa al aire de la cocina.",
+        "justificacion": "La marraqueta tiene voz, aunque su arco es breve."
+      },
+      {
+        "criterio": "analogias",
+        "valor": 4,
+        "cita": "como una pieza que alguien ordena de golpe",
+        "justificacion": "Aclara el mecanismo; el límite queda en la biblia."
+      },
+      {
+        "criterio": "atmosfera",
+        "valor": 3,
+        "cita": "la marraqueta golpea el plato como una piedra",
+        "justificacion": "Hay sonido y textura, pero poca luz y lugar."
+      },
+      {
+        "criterio": "humor",
+        "valor": 4,
+        "cita": "La culpa era de su propio almidón.",
+        "justificacion": "Remata el chiste preparado en la primera escena."
+      },
+      {
+        "criterio": "desenlace",
+        "valor": 4,
+        "cita": "ya sabes a quién no invitar: al refrigerador.",
+        "justificacion": "Responde la promesa con una decisión práctica."
+      },
+      {
+        "criterio": "oralidad",
+        "valor": 4,
+        "cita": "Entonces, ¿se secó o no se secó?",
+        "justificacion": "Pregunta directa y fácil de decir."
+      },
+      {
+        "criterio": "originalidad",
+        "valor": 3,
+        "cita": "Y lo ordenado es rígido.",
+        "justificacion": "Idea clara, aunque el formato es conocido."
+      }
+    ]
+  }
+]

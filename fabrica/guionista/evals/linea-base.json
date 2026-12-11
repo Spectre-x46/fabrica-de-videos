@@ -1,0 +1,13 @@
+{
+ "falso": {
+  "001-arqueologos-del-futuro": {
+   "errores": {
+    "C02": 1,
+    "C07": 3,
+    "C13": 1,
+    "C14": 1
+   },
+   "puntajes": {}
+  }
+ }
+}

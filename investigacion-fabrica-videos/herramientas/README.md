@@ -1,0 +1,26 @@
+# Herramientas de observación (sesión 1)
+
+- `hoja_contacto.py <tag> [cols] [ancho]` — une `frames/<tag>_tNNN.png` en una hoja de contacto con marca de tiempo (PIL).
+- `servidor_guardado.py <dir>` — mini servidor HTTP en 127.0.0.1:8765 que recibe POST `?name=` y escribe el archivo; lo usa el navegador (vía `page.request.post`) para guardar transcripciones.
+- `gemini_video_api.py URL salida.json [--fps N] [--start S --end S] [--model M]` — análisis audiovisual con la API oficial de Gemini (lee `GEMINI_API_KEY` de `/home/neo/VideosAutomatizados/.env`; requiere `pip install google-genai`). Salida JSON con cortes, SFX, música, narración, sincronía, texto y movimiento con marcas de tiempo. Probado 2026-10-13.
+- `captura_video.playwright.js` — rutina usada con `mcp__playwright__browser_run_code_unsafe`: abre el video, salta anuncios, activa subtítulos, captura la respuesta `timedtext` del reproductor (espera reintentos hasta 20 s), guarda TSV vía el servidor, y toma fotogramas a 0/5/15/30 s y cada 30 s (15 s si dura < 200 s).
+- Inventario de catálogo: `yt-dlp --flat-playlist --skip-download --extractor-args "youtube:lang=es" -J "https://www.youtube.com/@CANAL/videos"`.
+- Metadatos por video: `yt-dlp --skip-download --ignore-no-formats-error --sleep-requests 1.5 --print-to-file "%(.{id,title,upload_date,duration,view_count,like_count,comment_count,categories,tags,language,chapters,description})j" salida.jsonl URL_CANAL`.
+- `medir_audio_1.py wav outdir` / `medir_audio_2.py wav subs.tsv outdir` — mediciones de audio con numpy/scipy (RMS, flujo espectral, bandas, transitorios, pausas, tempo). Extraer antes: `ffmpeg -i video.mp4 -vn -ac 1 -ar 44100 -c:a pcm_s16le audio.wav`; LUFS: `ffmpeg -i audio.wav -af ebur128 -f null -`; cortes: `ffmpeg -i video.mp4 -vf "select=gt(scene,0.2),showinfo" -an -f null -`.
+- `medir_stems.py <outdir> <subs.tsv> [umbral_dB]` — sobre stems de Demucs (`stem_voz_demucs.wav`, `stem_atmosfera_demucs.wav`): niveles voz/atmósfera, eventos (SFX), carácter espectral, cierre, f0, pausas, ritmo, entonación final. Demucs: `pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install demucs`; `demucs --two-stems=vocals -n htdemucs audio.wav`.
+- `analizar_musica.py <nombre> <mezcla> <stem_atmo> <stem_voz> <subs.tsv> <cortes.txt> <outdir>` — carácter musical de la cama (HPSS, croma/tonalidad/cambios armónicos, ataques/tempo, bandas, notas sostenidas, dinámica) y relación con la voz (pausas, correlación, cortes de imagen, entrada). `--comparar jsonA jsonB stemA stemB salida.png finVozA finVozB salida.json` compara dos videos (MFCC, perfiles de croma, reutilización literal por croma, misma música de cierre por DTW). Requiere librosa, scipy, matplotlib.
+- `relacion_voz_musica_fina.py <nombre> <stem_voz> <stem_atmo> <fin_voz_s> <salida.json>` — pruebas de ducking (correlación voz-música por ventanas a 50 ms y 1 s), rampa tras la última palabra, música bajo voz fuerte vs suave.
+- `gemini_audio_api.py salida.json etiqueta=archivo.mp3 ...` — sube extractos de audio locales (Files API) y pide a Gemini una descripción musical en JSON (instrumentos seguros/posibles, textura, armonía, pulso, sensación, comparación). Es escucha de modelo: inferencia, no verificación. Borra los archivos subidos al terminar.
+
+## Vía local para archivos aportados por el usuario (2026-10-13, Etapa 2)
+
+- `medir_archivo_local.sh <tag> <id> <archivo.mp4> <dir_salida> <dir_wav>` — cortes duros (escena > 0,3), loudness EBU R128, fotogramas a 0/5/15 s y cada 15 s, wav mono 44,1 kHz para Demucs. Mapa archivo → video en `03-fichas-audiovisuales/archivos-locales.csv`.
+- `hoja_contacto_local.py <dir> [cols] [ancho]` — hoja de contacto de `<dir>/frames/*.jpg`.
+- `transcribir_local.py <audio.wav 16 kHz mono> <salida.tsv> [--model large-v3-turbo] [--lang auto]` — **Whisper local** (faster-whisper 1.2.1, MIT, SYSTRAN; revisado antes de instalar; entorno estable `/home/neo/VideosAutomatizados/.venv-whisper`; ver `fabrica/herramientas/entornos/README.md`). Calibración con los subtítulos manuales de planetas: error ≈ 4,6 % de palabras (la API de Gemini 3.8-flash: 4,9 %). ≈ 1 min por video de 5 min en CPU. Pasa el audio decodificado porque PyAV 19 no es compatible con faster-whisper 1.2.1.
+- `comparar_sonido_canales.py <salida.json> etiqueta=dir_stems ...` — sistema sonoro comparable entre videos a partir de stems de Demucs (distancia voz–cama, ducking en pausas internas, correlación, presencia, bandas).
+- `gemini_codificar_video.py` y `gemini_transcribir.py` aceptan `--archivo` (sube el archivo local por Files API). Nota: el día 2026-10-13 la cuota de proyecto también bloqueó esta vía en los modelos flash; solo 3.5-flash-lite respondió, con 503 por alta demanda.
+- Codificación sin API: `99-registro/instrucciones-codificacion-local.md` (mismo libro de códigos; transcripción Whisper + fotogramas + cortes medidos) → `03-fichas-audiovisuales/codificacion-claude/`. El compilador prefiere estas codificaciones a las de la API.
+
+## Etapa 3 (currículo)
+
+- `oa_de_curso.py <salida.tsv> <ruta_curso> ...` — extrae código, URL y texto literal de los OA (y habilidades/actitudes) de páginas de curso de curriculumnacional.cl; una petición por curso con 3 s de pausa. Ejemplo de ruta: `7o-basico-2o-medio/ciencias-naturales/1-medio`. No descarga el currículo completo.

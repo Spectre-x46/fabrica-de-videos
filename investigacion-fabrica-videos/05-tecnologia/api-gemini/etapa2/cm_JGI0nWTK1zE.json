@@ -1,0 +1,476 @@
+{
+ "idioma_narracion": "espanol latinoamericano",
+ "gancho": {
+  "tipo": "error ajeno o mito",
+  "t_pregunta_titulo_dicha": "00:13",
+  "primeros_15s_que_pasa": "Una joven en un sofa mira la television donde desfilan diversos topicos historicos exagerados o falsos mientras el narrador introduce que muchas historias erradas se han difundido ampliamente creyendose ciertas; concluye con la placa de titulo '10 Mentiras Historicas que creias ciertas'.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "lista",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:20",
+    "titulo_o_tema": "Introduccion",
+    "rotulo_en_pantalla": "10 Mentiras Historicas que creias ciertas"
+   },
+   {
+    "desde": "00:20",
+    "hasta": "01:25",
+    "titulo_o_tema": "Asaltos bancarios en el Viejo Oeste",
+    "rotulo_en_pantalla": "1 ¿En el viejo Oeste eran comunes los asaltos bancarios?"
+   },
+   {
+    "desde": "01:25",
+    "hasta": "02:45",
+    "titulo_o_tema": "Invencion de la bombilla electrica",
+    "rotulo_en_pantalla": "2 ¿Edison invento la bombilla electrica?"
+   },
+   {
+    "desde": "02:45",
+    "hasta": "04:03",
+    "titulo_o_tema": "Neron y el incendio de Roma",
+    "rotulo_en_pantalla": "3 ¿Neron toco el violin mientras ardia Roma?"
+   },
+   {
+    "desde": "04:03",
+    "hasta": "05:12",
+    "titulo_o_tema": "Maria Antonieta y la frase del pastel",
+    "rotulo_en_pantalla": "4 ¿Maria Antonieta dijo 'Que coman pastel'?"
+   },
+   {
+    "desde": "05:12",
+    "hasta": "06:11",
+    "titulo_o_tema": "Creencia medieval de la Tierra plana",
+    "rotulo_en_pantalla": "5 ¿La gente de la Edad Media pensaba que la Tierra era plana?"
+   },
+   {
+    "desde": "06:11",
+    "hasta": "06:57",
+    "titulo_o_tema": "Cascos con cuernos y craneos vikingos",
+    "rotulo_en_pantalla": "6 ¿Los vikingos tenian cuernos en los cascos?"
+   },
+   {
+    "desde": "06:57",
+    "hasta": "07:55",
+    "titulo_o_tema": "Blancura de las estatuas clasicas",
+    "rotulo_en_pantalla": "7 ¿Las estatuas griegas y romanas eran blancas?"
+   },
+   {
+    "desde": "07:55",
+    "hasta": "09:02",
+    "titulo_o_tema": "Victoria estadounidense exclusiva en la Segunda Guerra Mundial",
+    "rotulo_en_pantalla": "8 ¿Estados Unidos vencio al Eje durante la Segunda Guerra Mundial?"
+   },
+   {
+    "desde": "09:02",
+    "hasta": "09:48",
+    "titulo_o_tema": "Construccion de piramides egipcias por esclavos",
+    "rotulo_en_pantalla": "9 ¿Las piramides de Egipto fueron construidas por esclavos?"
+   },
+   {
+    "desde": "09:48",
+    "hasta": "10:42",
+    "titulo_o_tema": "Henry Ford y la invencion del automovil",
+    "rotulo_en_pantalla": "10 ¿Ford invento los automoviles?"
+   },
+   {
+    "desde": "10:42",
+    "hasta": "11:11",
+    "titulo_o_tema": "Estatura de Napoleon Bonaparte",
+    "rotulo_en_pantalla": "11 ¿Napoleon era chaparrito?"
+   },
+   {
+    "desde": "11:11",
+    "hasta": "11:40",
+    "titulo_o_tema": "Despedida y peticion de apoyo en redes/Patreon",
+    "rotulo_en_pantalla": "CuriosaMente"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "No hay un protagonista narrativo unico; se estructura como una presentacion capitulada con narrador omnipresente y personajes ilustrados de soporte episodico.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Chica joven animada con coletas castanas, camiseta blanca y pantalones de mezclilla azul sentada en un sillon morado.",
+   "rol": "Espectadora que abre el video y viaja en la intro animada.",
+   "apariciones": [
+    "00:02",
+    "00:12",
+    "00:17"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Emperador romano animado, corpulento, con toga blanca, corona de laurel y lira.",
+   "rol": "Representacion comica del emperador Neron.",
+   "apariciones": [
+    "00:06",
+    "02:49",
+    "03:03",
+    "03:41",
+    "11:12"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Guerrero vikingo de barba roja, tunica marron, casco metalico y jarra/craneo.",
+   "rol": "Representacion comica del estereotipo vikingo.",
+   "apariciones": [
+    "00:10",
+    "06:15",
+    "06:35",
+    "11:13"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Figura caricaturesca de Napoleon con uniforme militar azul marino, bicornio negro con escarapela y guantes blancos.",
+   "rol": "Representacion de Napoleon Bonaparte.",
+   "apariciones": [
+    "00:11",
+    "10:44",
+    "11:00",
+    "11:27"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "01:31",
+   "concepto": "Tener una idea repentina o inspiracion inventiva.",
+   "metafora_u_objeto_cotidiano": "Prenderse un foco sobre la mesa / bombilla encendiendose.",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "07:27",
+   "concepto": "El problema de Tiffany (percepcion anacronica de hechos historicos genuinos).",
+   "metafora_u_objeto_cotidiano": "Comparacion entre el nombre medieval 'Tiffany' que suena hipermoderno y las estatuas coloreadas que suenan falsas pero son reales.",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "65 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "mapa",
+   "cita",
+   "credito de foto"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:14",
+    "texto": "10 Mentiras Historicas que creias ciertas"
+   },
+   {
+    "t": "00:37",
+    "texto": "Larry Schweikart (2001) The Non-Existent Frontier Bank Robbery"
+   },
+   {
+    "t": "01:14",
+    "texto": "William Quantrill"
+   },
+   {
+    "t": "02:21",
+    "texto": "Filamento de tungsteno"
+   },
+   {
+    "t": "07:27",
+    "texto": "El problema de Tiffany"
+   },
+   {
+    "t": "08:22",
+    "texto": "Desembarco de Normandia"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "01:14",
+    "que": "Fotografia de epoca de William Quantrill",
+    "credito_visible": "William Quantrill"
+   },
+   {
+    "t": "01:17",
+    "que": "Fotografia de epoca de Jesse James",
+    "credito_visible": "Jesse James"
+   },
+   {
+    "t": "02:09",
+    "que": "Grabacion de archivo en blanco y negro de Thomas Edison examinando una bombilla",
+    "credito_visible": "no"
+   },
+   {
+    "t": "06:18",
+    "que": "Fotografias de cascos vikingos arqueologicos autenticos sin cuernos",
+    "credito_visible": "no"
+   },
+   {
+    "t": "07:14",
+    "que": "Fotografias de estatuas romanas y sus reconstrucciones policromadas modernas",
+    "credito_visible": "no"
+   },
+   {
+    "t": "08:01",
+    "que": "Secuencia de pelicula de accion belica de desembarco en Normandia",
+    "credito_visible": "Dreamworks (1998) 'Salvando al soldado Ryan', Dir. Steven Spielberg"
+   },
+   {
+    "t": "08:46",
+    "que": "Fotografia historica del soldado sovietico alzando la bandera roja sobre el Reichstag de Berlin",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "01:31",
+    "cita": "Edison no fue el primero al que se le 'prendio el foco'."
+   },
+   {
+    "t": "04:37",
+    "cita": "...y a ella la llevo a... perder la cabeza."
+   },
+   {
+    "t": "10:43",
+    "cita": "Una de pilon: ¿Napoleon era chaparrito?"
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "01:04",
+    "que": "Ladron asaltando a un borracho desmayado en la cantina en lugar del banco."
+   },
+   {
+    "t": "02:05",
+    "que": "Edison parado con megofono sobre una barandilla gritandole a sus cientificos: '¡Inventen mas rapido!'."
+   },
+   {
+    "t": "03:03",
+    "que": "Neron bailando en calzoncillos y tocando alegremente mientras Roma esta en llamas."
+   },
+   {
+    "t": "04:37",
+    "que": "Maria Antonieta en la guillotina con su cabeza saliendo disparada con una expresion comica."
+   },
+   {
+    "t": "09:16",
+    "que": "Trabajadores egipcios fingiendo trabajar con martillo y plomada cuando pasa el capataz."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "11:11",
+  "tipo": [
+   "llamado a la accion",
+   "patrocinador",
+   "tarjeta de videos"
+  ],
+  "cita": "¿Te gusto el video? Haznoslo saber con el boton me gusta o en los comentarios... y recuerda que puedes apoyarnos para producir mas videos con una pequena contribucion mensual haciendo uso del boton unirse o en patreon.com/curiosamente",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculino",
+  "ppm_estimado": 140,
+  "tono": "educativo, dinamico, ameno e ironico/comico",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "04:18",
+    "que": "Imita voz de sirviente pomposo diciendo 'Su majestad, ¡el pueblo no tiene pan para comer!' y tono amanerado de Maria Antonieta diciendo '¡Que coman pasteles!'."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 165,
+  "cortes_por_minuto": 14.2,
+  "transiciones_tipicas": [
+   "corte seco",
+   "barrido",
+   "zoom"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "variada y saturada con estilo cartoon (tonos calidos, ocres y primarios) combinada con grabados e imagenes historicas filtradas como pantalla de tubo CRT",
+  "fondo_tipico": "marcos de pantalla de television curva retro (monitor CRT con vineta oscura) e ilustraciones vectoriales con degradados",
+  "personajes_dibujados": true,
+  "camara": "paneos y zooms dinamicos sobre ilustraciones digitales",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:17",
+    "que": "Sonido de destello / zoom caricaturesco",
+    "con_que_imagen": "Lupa sobre el ojo del personaje animado"
+   },
+   {
+    "t": "00:20",
+    "que": "Efecto de estatica de television antigua",
+    "con_que_imagen": "Transicion a placa numerada con marco CRT"
+   },
+   {
+    "t": "00:55",
+    "que": "Sonidos de alerta / signos de exclamacion",
+    "con_que_imagen": "Pueblo alertado al ver al forastero armado"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "11:40",
+    "caracter": "musica orquestal ligera, ritmica y pizzicato de tono divulgativo y curioso",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Chica en sillon mirando TV con diversas escenas comicas historicas.",
+   "voz": "Planteamiento de historias falsas arraigadas en la cultura popular."
+  },
+  {
+   "t": "00:30",
+   "imagen": "Asalto animado a un banco en el Viejo Oeste y mapa de Estados Unidos.",
+   "voz": "Explicacion de la bajisima frecuencia real de robos bancarios en la frontera."
+  },
+  {
+   "t": "01:00",
+   "imagen": "Sospechosos en calles desiertas y retratos de William Quantrill y Jesse James.",
+   "voz": "Origen de la leyenda y su magnificación por el cine de vaqueros."
+  },
+  {
+   "t": "01:30",
+   "imagen": "Caricatura de inventor con bombilla y retrato de Humphry Davy.",
+   "voz": "Precursores reales del desarrollo del foco electrico."
+  },
+  {
+   "t": "02:00",
+   "imagen": "Taller de Edison y retratos de Swan, Just, Hanaman y Coolidge.",
+   "voz": "Aportaciones reales de Edison y la evolucion del filamento de tungsteno."
+  },
+  {
+   "t": "02:30",
+   "imagen": "Pintura del Gran Incendio de Roma y Neron caricaturizado tocando en el balcon.",
+   "voz": "Mito de Neron tocando el violin mientras se incendiaba Roma."
+  },
+  {
+   "t": "03:00",
+   "imagen": "Neron en carruaje volviendo a Roma y representacion de su crueldad y canciones.",
+   "voz": "Hechos historicos documentados por Tacito y la falsedad del instrumento inexistente."
+  },
+  {
+   "t": "03:30",
+   "imagen": "Maria Antonieta animada con abanico y palacio de Versalles con multitud revolucionaria.",
+   "voz": "La supuesta frase 'que coman pastel' atribuida a Maria Antonieta."
+  },
+  {
+   "t": "04:00",
+   "imagen": "Rousseau escribiendo con pluma y retrato de Maria Teresa de Austria.",
+   "voz": "Origen literario de la cita y anacronismo temporal de la reina."
+  },
+  {
+   "t": "04:30",
+   "imagen": "Cosmologia sumeria plana y Eratostenes midiendo la esfera terrestre.",
+   "voz": "Mito de la creencia medieval de que la Tierra era plana."
+  },
+  {
+   "t": "05:00",
+   "imagen": "Grabados medievales con la Tierra esferica y retrato de Washington Irving.",
+   "voz": "Como Washington Irving popularizo la mentira sobre Cristobal Colon."
+  },
+  {
+   "t": "05:30",
+   "imagen": "Vikingo caricaturizado con cerveza y fotos de yelmos historicos sin cuernos.",
+   "voz": "Desmitificacion de los cuernos en los cascos vikingos y su origen teatral con Wagner."
+  },
+  {
+   "t": "06:00",
+   "imagen": "Vikingo comiendo en banquete y traduccion de 'ramas del craneo'.",
+   "voz": "El error de traduccion sobre beber en craneos de enemigos."
+  },
+  {
+   "t": "06:30",
+   "imagen": "Estatua griega blanca que se transforma con colores brillantes y fotos arqueologicas policromadas.",
+   "voz": "Policromia original de las estatuas greco-romanas."
+  },
+  {
+   "t": "07:00",
+   "imagen": "Escena de comedia de epoca y concepto 'El problema de Tiffany'.",
+   "voz": "Explicacion psicologica de anacronismos reales percibidos como falsos."
+  },
+  {
+   "t": "07:30",
+   "imagen": "Escena de guerra belica y mapa del frente occidental de Normandia.",
+   "voz": "El papel multinacional en el desembarco del Dia D."
+  },
+  {
+   "t": "08:00",
+   "imagen": "Mapas con flechas de avance de la URSS y foto de la bandera sovietica sobre Berlin.",
+   "voz": "El peso determinante del Ejercito Rojo en la derrota nazi."
+  },
+  {
+   "t": "08:30",
+   "imagen": "Obreros egipcios jalando bloques de piedra con capataz comico.",
+   "voz": "Evidencia arqueologica de trabajadores libres asalariados en las piramides."
+  },
+  {
+   "t": "09:00",
+   "imagen": "Herodoto escribiendo y clips de peliculas con supuestos esclavos hebreos.",
+   "voz": "Invencion del mito por Herodoto y confusion con textos biblicos."
+  },
+  {
+   "t": "09:30",
+   "imagen": "Caricatura de Henry Ford junto al Modelo T y foto del triciclo de Karl Benz.",
+   "voz": "Karl Benz como pionero del automovil a gasolina y Niepce en motores."
+  },
+  {
+   "t": "10:00",
+   "imagen": "Linea de ensamblaje en blanco y negro en la fabrica Ford.",
+   "voz": "La verdadera aportacion de Ford: optimizacion de la linea de ensamblaje."
+  },
+  {
+   "t": "10:30",
+   "imagen": "Caricatura de Napoleon con regla marcando 1.67 metros junto a soldados.",
+   "voz": "La estatura promedio real de Napoleon y el origen de la propaganda britanica."
+  },
+  {
+   "t": "11:00",
+   "imagen": "Pantalla final con personajes del video, botones de redes sociales y llamada a suscripcion/Patreon.",
+   "voz": "Despedida y solicitud de apoyo de la comunidad de CuriosaMente."
+  }
+ ],
+ "no_procesado": "ninguno; audio e imagen procesados en su totalidad",
+ "_meta": {
+  "video_id": "JGI0nWTK1zE",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=JGI0nWTK1zE",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=63623), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=64645 total_output_tokens=4289 total_thought_tokens=0 total_tokens=68934 total_tool_use_tokens=0",
+  "segundos": 95.8,
+  "fecha": "2026-10-13 04:53"
+ }
+}

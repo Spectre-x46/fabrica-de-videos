@@ -1,0 +1,297 @@
+[
+ {
+  "plan": {
+   "creencia": "Se secó: el aire de la cocina le sacó el agua.",
+   "respuesta": "El aire era inocente: la culpa es de su propio almidón, que se reordena al enfriarse.",
+   "terminos_respuesta": [
+    "su propio almidón"
+   ],
+   "escena_respuesta": "S04",
+   "escalera": [
+    {
+     "explicacion": "Se secó",
+     "hecho": "A01",
+     "escena": "S02"
+    },
+    {
+     "explicacion": "Fue el aire de la cocina",
+     "hecho": "A02",
+     "escena": "S03"
+    }
+   ],
+   "preguntas": [
+    {
+     "id": "P1",
+     "texto": "¿Se secó o no se secó?",
+     "abre": "S01",
+     "cierra": "S02"
+    },
+    {
+     "id": "P2",
+     "texto": "¿Qué acelera ese orden?",
+     "abre": "S02",
+     "cierra": "S03"
+    },
+    {
+     "id": "P3",
+     "texto": "¿Hay vuelta atrás?",
+     "abre": "S03",
+     "cierra": "S04"
+    }
+   ],
+   "enlaces": [
+    {
+     "hacia": "S02",
+     "tipo": "pero",
+     "hecho": "A01"
+    },
+    {
+     "hacia": "S03",
+     "tipo": "por_eso",
+     "hecho": "A02"
+    },
+    {
+     "hacia": "S04",
+     "tipo": "por_eso",
+     "hecho": "A03"
+    }
+   ]
+  },
+  "guion": {
+   "titulo": "x",
+   "pregunta": "¿Por qué se pone dura la marraqueta?",
+   "promesa": "p",
+   "antes": "a",
+   "despues": "d",
+   "transferencia": "t",
+   "forma": "Error intuitivo",
+   "escenas": [
+    {
+     "id": "S01",
+     "titulo": "La marraqueta de ayer",
+     "bloques": [
+      {
+       "intenciones": [
+        "apertura"
+       ],
+       "texto": "Ayer era la reina de la mesa. Hoy, la marraqueta golpea el plato como una piedra.",
+       "afirmaciones": [],
+       "pausa": 0.6
+      },
+      {
+       "intenciones": [
+        "pregunta"
+       ],
+       "texto": "Lo raro es que por dentro sigue húmeda. Entonces, ¿se secó o no se secó?",
+       "afirmaciones": [],
+       "pausa": 1.0
+      },
+      {
+       "intenciones": [
+        "aparte"
+       ],
+       "texto": "Ella, por supuesto, culpa al aire de la cocina.",
+       "afirmaciones": [],
+       "pausa": null
+      }
+     ],
+     "intencion": "Instalar el error del secado con complicidad.",
+     "accion_visible": [
+      "Una marraqueta cae sobre un plato con un golpe seco.",
+      "Primer plano de la miga todavía húmeda."
+     ],
+     "recursos": [
+      "Generar: marraqueta y cocina de mañana."
+     ],
+     "sonido": [
+      "Golpe seco de corteza; silencio antes de la pregunta."
+     ],
+     "anclas": [
+      [
+       "piedra",
+       "golpe seco sobre el plato"
+      ],
+      [
+       "húmeda",
+       "la miga se abre en primer plano"
+      ]
+     ],
+     "enlace": "Si no es el agua, ¿qué cambió adentro?"
+    },
+    {
+     "id": "S02",
+     "titulo": "Lo que pasa adentro",
+     "bloques": [
+      {
+       "intenciones": [
+        "informa"
+       ],
+       "texto": "Dentro del pan hay almidón: largas cadenas que el horno dejó desordenadas y blandas.",
+       "afirmaciones": [
+        "A01"
+       ],
+       "pausa": null
+      },
+      {
+       "intenciones": [
+        "informa",
+        "giro"
+       ],
+       "texto": "Al enfriarse, esas cadenas se vuelven a ordenar en filas apretadas, como una pieza que alguien ordena de golpe. Y lo ordenado es rígido.",
+       "afirmaciones": [
+        "A01"
+       ],
+       "pausa": 1.2
+      },
+      {
+       "intenciones": [
+        "reflexion"
+       ],
+       "texto": "No le falta agua. Le sobra orden.",
+       "afirmaciones": [
+        "A01"
+       ],
+       "pausa": 0.8
+      }
+     ],
+     "intencion": "Revelar el mecanismo con una analogía que declara su límite.",
+     "accion_visible": [
+      "Cadenas de almidón dibujadas, sueltas y onduladas.",
+      "Las cadenas se alinean en filas apretadas."
+     ],
+     "recursos": [
+      "Código: animación de cadenas de almidón."
+     ],
+     "sonido": [
+      "Clics suaves mientras las cadenas se alinean."
+     ],
+     "anclas": [
+      [
+       "almidón",
+       "cadenas de almidón dibujadas"
+      ],
+      [
+       "filas",
+       "las cadenas se alinean"
+      ]
+     ],
+     "enlace": "Y hay un lugar de la casa que acelera ese orden."
+    },
+    {
+     "id": "S03",
+     "titulo": "El refrigerador traidor",
+     "bloques": [
+      {
+       "intenciones": [
+        "sorpresa"
+       ],
+       "texto": "Y aquí viene lo injusto: en el refrigerador, ese orden llega más rápido.",
+       "afirmaciones": [
+        "A02"
+       ],
+       "pausa": 0.7
+      },
+      {
+       "intenciones": [
+        "informa"
+       ],
+       "texto": "Un pan guardado en el frío se endurece antes que uno guardado en la cocina.",
+       "afirmaciones": [
+        "A02"
+       ],
+       "pausa": null
+      },
+      {
+       "intenciones": [
+        "pregunta"
+       ],
+       "texto": "Entonces, ¿hay vuelta atrás?",
+       "afirmaciones": [],
+       "pausa": 1.0
+      }
+     ],
+     "intencion": "Volcar la costumbre de guardar el pan en el frío.",
+     "accion_visible": [
+      "La puerta del refrigerador se abre y deja ver la bolsa del pan con escarcha.",
+      "Dos panes envejecen a distinto ritmo."
+     ],
+     "recursos": [
+      "Generar: refrigerador abierto con bolsa de pan."
+     ],
+     "sonido": [
+      "Zumbido del refrigerador; la puerta se cierra seca."
+     ],
+     "anclas": [
+      [
+       "refrigerador",
+       "puerta del refrigerador que se abre"
+      ],
+      [
+       "frío",
+       "escarcha en la bolsa del pan"
+      ]
+     ],
+     "enlace": "¿Hay vuelta atrás?"
+    },
+    {
+     "id": "S04",
+     "titulo": "El rescate del horno",
+     "bloques": [
+      {
+       "intenciones": [
+        "giro"
+       ],
+       "texto": "La hay, pero dura poco: unos minutos de calor desordenan otra vez el almidón y la marraqueta vuelve a ceder.",
+       "afirmaciones": [
+        "A03"
+       ],
+       "pausa": 0.8
+      },
+      {
+       "intenciones": [
+        "remate"
+       ],
+       "texto": "Así que el aire de la cocina era inocente. La culpa era de su propio almidón.",
+       "afirmaciones": [
+        "A01"
+       ],
+       "pausa": 0.7
+      },
+      {
+       "intenciones": [
+        "cierre"
+       ],
+       "texto": "Mañana, antes de guardar el pan, ya sabes a quién no invitar: al refrigerador.",
+       "afirmaciones": [
+        "A02"
+       ],
+       "pausa": 1.2
+      }
+     ],
+     "intencion": "Rescatar el pan, cerrar el chiste del aire y dejar la decisión en manos del espectador.",
+     "accion_visible": [
+      "El horno se enciende y la marraqueta vuelve a crujir.",
+      "Una panera en la cocina; el refrigerador queda en sombra."
+     ],
+     "recursos": [
+      "Generar: horno encendido y panera."
+     ],
+     "sonido": [
+      "Crujido de corteza recién calentada; remate musical breve."
+     ],
+     "anclas": [
+      [
+       "calor",
+       "el horno se enciende"
+      ],
+      [
+       "inocente",
+       "el aire de la cocina se encoge de hombros"
+      ]
+     ],
+     "enlace": "Fin del episodio."
+    }
+   ]
+  }
+ }
+]

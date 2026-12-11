@@ -1,0 +1,101 @@
+{
+ "umbral_voz_db": -61.8,
+ "pausas_voz_>=0.7s": [
+  {
+   "desde": "2:32.53",
+   "hasta": "2:35.62",
+   "dur_s": 3.09
+  }
+ ],
+ "cama_en_pausas": {
+  "n_pausas": 0,
+  "nivel_medio_db_fullband": NaN,
+  "centroide_espectral_Hz_medio": NaN
+ },
+ "voz_nivel_medio_db_banda_voz": -54.2,
+ "ventanas_sfx": {
+  "0:08-0:10 cubo/tetraedro": {
+   "graves_z": 0.8,
+   "graves_+dB": 8.9,
+   "agudos_z": 1.6,
+   "agudos_+dB": 19.9,
+   "full_z": 1.3,
+   "full_+dB": 12.3
+  },
+  "0:12-0:16 rocas": {
+   "graves_z": 1.1,
+   "graves_+dB": 12.9,
+   "agudos_z": 1.7,
+   "agudos_+dB": 19.3,
+   "full_z": 1.4,
+   "full_+dB": 13.8
+  },
+  "0:22 destello": {
+   "graves_z": 0.5,
+   "graves_+dB": 4.6,
+   "agudos_z": 1.5,
+   "agudos_+dB": 16.5,
+   "full_z": 1.1,
+   "full_+dB": 9.8
+  },
+  "0:27-0:30 agua NASA": {
+   "graves_z": 0.8,
+   "graves_+dB": 6.6,
+   "agudos_z": 2.0,
+   "agudos_+dB": 19.8,
+   "full_z": 1.2,
+   "full_+dB": 10.7
+  },
+  "0:46-0:49": {
+   "graves_z": 1.0,
+   "graves_+dB": 8.7,
+   "agudos_z": 1.9,
+   "agudos_+dB": 18.5,
+   "full_z": 1.5,
+   "full_+dB": 13.1
+  },
+  "0:51 piedra rodando": {
+   "graves_z": 0.9,
+   "graves_+dB": 8.3,
+   "agudos_z": 2.1,
+   "agudos_+dB": 19.6,
+   "full_z": 1.3,
+   "full_+dB": 11.4
+  },
+  "1:03 pepino": {
+   "graves_z": 0.8,
+   "graves_+dB": 8.1,
+   "agudos_z": 2.6,
+   "agudos_+dB": 23.3,
+   "full_z": 1.3,
+   "full_+dB": 11.8
+  },
+  "1:27 patinador": {
+   "graves_z": 1.3,
+   "graves_+dB": 11.1,
+   "agudos_z": 1.9,
+   "agudos_+dB": 18.0,
+   "full_z": 1.6,
+   "full_+dB": 14.2
+  },
+  "2:06 guamazos": {
+   "graves_z": 2.0,
+   "graves_+dB": 23.7,
+   "agudos_z": 1.4,
+   "agudos_+dB": 20.2,
+   "full_z": 1.4,
+   "full_+dB": 16.1
+  },
+  "2:17 cierre": {
+   "graves_z": 1.0,
+   "graves_+dB": 12.3,
+   "agudos_z": 1.3,
+   "agudos_+dB": 18.6,
+   "full_z": 1.0,
+   "full_+dB": 11.9
+  }
+ },
+ "eventos_graves_z>3.5": [],
+ "eventos_agudos_z>3.5": [],
+ "cierre_2:22-2:32_tempo_bpm_estimado": 120.0
+}

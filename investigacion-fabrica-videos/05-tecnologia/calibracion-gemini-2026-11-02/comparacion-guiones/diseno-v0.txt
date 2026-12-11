@@ -1,0 +1,36 @@
+Necesito que destruyas este diseño. No quiero elogios: busca qué está mal, qué sobra, qué falta y qué no va a funcionar. Si algo está bien, dilo en una línea y sigue.
+
+CONTEXTO
+Tenemos una fábrica automatizada de videos de divulgación en español de 5 a 10 minutos: animación con ilustraciones, voz clonada, un canal nuevo y chico. El guion lo escribe un motor con modelos de lenguaje, por etapas (biblia, hitos, escaleta, escritura por escena, chequeos, jueces). La meta es automatizar: no queremos paneles de personas en el ciclo. El dueño del canal lee el guion y oye la voz, y decide publicar.
+
+QUÉ NOS PASÓ
+- Producimos un video completo que pasó todos los chequeos y puntuó bien. El dueño no lo entendió y no le enganchó. La pregunta («¿de dónde saca un árbol todo lo que pesa?») no le importaba a nadie, y además la escena central le pareció normal.
+- Le dimos a un modelo multimodal videos para puntuar «engancha» de 1 a 5. Le puso 4 o 5 a casi todos, incluido el rechazado. No distingue. El juez de guion con LLM también puntuó alto al guion rechazado.
+- Sobre el guion, el dueño dijo: es una clase, no una historia; no me des órdenes («guarda esa respuesta»); no pierdas tiempo con nombres propios; lo que me engancha es que lo que oigo le está pasando a alguien que estoy viendo, y que la voz me hable a mí.
+- En CuriosaMente, un canal de referencia, los títulos más vistos son del tipo «¿De dónde viene tu acento?» o «¿Por qué nos salen costras?». Una pregunta nueva, «cuando bajas de peso, ¿por dónde se va la grasa?», sí le despertó curiosidad.
+- Datos de nuestros clips: se pierde cerca del 60-70 % antes de los 3 segundos; cada clip recibe un solo lote de vistas en unas horas y se frena; más de 4.000 vistas en clips llevaron casi nadie al video largo.
+
+EL DISEÑO: «MOTOR DE CURIOSIDAD»
+Teoría de base: la curiosidad nace cuando alguien nota un hueco entre lo que sabe y lo que quiere saber (Loewenstein, 1994), y es máxima con una confianza intermedia (Kang, 2009): si cree saberlo todo o no sabe nada, baja.
+
+1. Datos antes de investigar (herramienta sin LLM). Para cada pregunta candidata: autocompletado de YouTube y Google en español, vistas y antigüedad de los videos que ya la responden, vistas frente a suscriptores del canal. Entrega señales, no un puntaje total. Rechaza si nadie la busca y nada adyacente rinde.
+
+2. Contrato de curiosidad (etapa LLM previa a la biblia, se guarda como archivo): la pregunta como la diría el espectador en menos de 12 palabras; dónde le toca (cuerpo, casa, día); la respuesta que ya cree tener; por qué esa respuesta no le basta; lo que cambia en su vida cuando lo sabe; quién vive la historia (el espectador como protagonista, una persona real como guía que aporta autoridad); una escalera de preguntas: cada respuesta abre la siguiente, y la respuesta principal llega en el primer tercio.
+
+3. Reglas de escritura en los prompts: relato continuo con causas a la vista, una persona a quien seguir, pocas cifras, sin órdenes, sin nombres propios desconocidos, sin anuncios («volvamos», «leamos»), sin aclaraciones de producción.
+
+4. Chequeos sin LLM sobre el guion: órdenes al espectador; anuncios; nombres propios desconocidos; cifras seguidas; exceso de frases sueltas de pocas palabras; la pregunta del espectador en los primeros 15 segundos; respuesta principal en el primer tercio; que el cierre responda.
+
+5. Jueces LLM solo para señalar frases concretas con cita literal, nunca para aprobar. No se usa ningún puntaje de «engancha» para decidir.
+
+6. Revisión multimodal de borrador con video: solo describe, por tramo, quién está en pantalla, qué le pasa y si calza con la voz.
+
+7. Bucle con datos reales: retención por escena de la API de YouTube, comparada con videos de duración similar; la caída se asocia a la escena; el motor propone cambios de reglas y el dueño aprueba. Además, pruebas A/B de título y miniatura en la plataforma.
+
+RESPONDE
+1. Los 5 defectos más graves de este diseño, en orden, y por qué fallaría en la práctica.
+2. Qué de todo esto es teatro: parece riguroso pero no cambiaría ningún resultado.
+3. ¿Se puede construir de verdad un «motor de curiosidad» o es una mala idea? ¿Qué es lo más cercano que sí funciona? ¿Qué hacen los que lo logran? Si tienes fuentes, cítalas, y di qué es evidencia y qué es opinión.
+4. Con pocos videos y un canal chico, ¿qué señales sirven y cuáles son ruido? ¿Cómo aprender sin engañarse con muestras tan pequeñas?
+5. La objeción más fuerte contra usar un héroe, un guía y un espectador protagonista en estos videos.
+6. Reescribe el diseño en su mínima versión que sí cambiaría resultados: máximo 10 líneas.

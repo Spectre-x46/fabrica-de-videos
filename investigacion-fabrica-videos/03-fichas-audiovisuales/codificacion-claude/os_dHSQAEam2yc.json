@@ -1,0 +1,451 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "otro",
+  "t_pregunta_titulo_dicha": "no",
+  "primeros_15s_que_pasa": "Negro (00:00), luego foto real en blanco y negro de un hombre trajeado con aparatos de telegrafía/radio (00:05) mientras la voz dice 'The world of 1914, a time of modern technology, culture, and fashion. Truly the height of civilization.' Remate irónico a las 00:10: 'Let's have a war.' A las 00:15 ya hay mapa con 'Alsace-Lorraine' y la voz explica rivalidades ('France wanted some stuff back that Germany had taken from it'). Gancho = contraste irónico (elogio solemne + chiste seco).",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "relato lineal",
+  "secciones": [
+   {
+    "desde": "00:02",
+    "hasta": "00:40",
+    "titulo_o_tema": "Europa en 1914: rivalidades, imperios y tecnología militar",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:41",
+    "hasta": "01:24",
+    "titulo_o_tema": "Asesinato de Francisco Fernando en Sarajevo",
+    "rotulo_en_pantalla": "no (solo 'Sarajevo' como etiqueta de mapa)"
+   },
+   {
+    "desde": "01:24",
+    "hasta": "02:00",
+    "titulo_o_tema": "Ultimátum a Serbia y efecto dominó de alianzas",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:01",
+    "hasta": "03:03",
+    "titulo_o_tema": "El plan alemán: atacar Francia rodeando sus fuertes a través de Bélgica; Bélgica resiste y Gran Bretaña entra",
+    "rotulo_en_pantalla": "no ('Battle of Liège' como etiqueta de mapa a las 02:45)"
+   },
+   {
+    "desde": "03:04",
+    "hasta": "03:25",
+    "titulo_o_tema": "Propaganda aliada y efecto en EE. UU. (Woodrow Wilson)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:26",
+    "hasta": "03:59",
+    "titulo_o_tema": "'Spot the French Soldier': uniformes y tácticas anticuadas",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "04:00",
+    "hasta": "04:34",
+    "titulo_o_tema": "Frente oriental: Rusia se moviliza antes, Austria-Hungría fracasa ante Serbia",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "04:35",
+    "hasta": "05:16",
+    "titulo_o_tema": "Frente occidental: avance hasta París, contraataque, carrera al mar y estancamiento",
+    "rotulo_en_pantalla": "no ('Paris' como etiqueta de mapa)"
+   },
+   {
+    "desde": "05:17",
+    "hasta": "06:03",
+    "titulo_o_tema": "'Here's how trench warfare works': guerra de trincheras y vida en ellas",
+    "rotulo_en_pantalla": "no"
+   }
+  ],
+  "estado": "INFERIDO (orden y temas OBSERVADOS en la transcripción; límites inferidos)"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "Relato coral de países personificados (mapas con patas, banderas y caras) y figuras históricas; Alemania y su plan son el hilo más seguido, pero no hay un protagonista único.",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Países como manchas del mapa con colores planos, caras enfadadas o patas y bandera (Francia verde con bandera francesa, Rusia azul, Alemania azul oscuro, Bélgica roja)",
+   "rol": "actores principales; dialogan entre sí en la narración ('Hey Germany...', 'Hey Britain, you got my back?' 'Maybe.')",
+   "apariciones": [
+    "00:30",
+    "01:30",
+    "03:15"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Muñecos de cabeza blanca redonda con ojos de punto (multitud genérica)",
+   "rol": "público/figurantes en la escena del atentado",
+   "apariciones": [
+    "01:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Archiduque: muñeco con sombrero y abrigo marrones entre la multitud",
+   "rol": "víctima del atentado de Sarajevo",
+   "apariciones": [
+    "01:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Woodrow Wilson: cuerpo de palitos negro con cabeza fotográfica real y ojos de dibujo, globo 'Group Huddle?'",
+   "rol": "presidente de EE. UU. que quiere que todos 'just hug it out'",
+   "apariciones": [
+    "03:15"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Soldado francés dibujado con kepis azul, guerrera azul y pantalón rojo",
+   "rol": "objeto del juego 'Spot the French Soldier'",
+   "apariciones": [
+    "03:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Soldados alemanes dibujados en gris con casco",
+   "rol": "ejército alemán avanzando",
+   "apariciones": [
+    "05:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Retrato fotográfico con sombrero de copa y ojos de dibujo pegados",
+   "rol": "'this guy' a cargo del plan alemán (no nombrado en la transcripción)",
+   "apariciones": [
+    "02:00"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "01:42",
+   "concepto": "alianzas militares",
+   "metafora_u_objeto_cotidiano": "amistades entre países ('Austria-Hungary and Germany are friends'; 'friends with France')",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO (flecha azul con 'FRIENDS', parcialmente legible, y flecha roja 'WAR' en el mapa de 01:45)"
+  },
+  {
+   "t": "03:13",
+   "concepto": "diplomacia de Wilson para frenar la guerra",
+   "metafora_u_objeto_cotidiano": "'hug it out' / abrazo de grupo deportivo",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO (03:15: Wilson con globo 'Group Huddle?' rodeado de países con patas)"
+  },
+  {
+   "t": "03:26",
+   "concepto": "uniformes llamativos y anticuados del ejército francés",
+   "metafora_u_objeto_cotidiano": "juego infantil de buscar al personaje ('Let's play Spot the French Soldier')",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO (03:30)"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "35 %",
+  "tipos": [
+   "mapa",
+   "palabra clave",
+   "cita",
+   "credito de foto",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:15",
+    "texto": "Alsace-Lorraine"
+   },
+   {
+    "t": "00:45",
+    "texto": "Sarajevo / this sucks!!"
+   },
+   {
+    "t": "01:15",
+    "texto": "piss!"
+   },
+   {
+    "t": "01:45",
+    "texto": "FRIENDS / WAR"
+   },
+   {
+    "t": "02:45",
+    "texto": "Battle of Liège"
+   },
+   {
+    "t": "03:15",
+    "texto": "Group Huddle?"
+   },
+   {
+    "t": "04:15",
+    "texto": "Conrad von Hotzendorff"
+   },
+   {
+    "t": "04:45",
+    "texto": "Paris"
+   },
+   {
+    "t": "06:15",
+    "texto": "Part 2: / click here!"
+   }
+  ],
+  "estado": "OBSERVADO (9 de 27 fotogramas con texto; sobre todo etiquetas de mapa y globos de diálogo; 'credito de foto' = nombre bajo retrato, no autoría)"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:05",
+    "que": "foto en blanco y negro de un hombre con aparatos de telegrafía/radio (ilustra 'modern technology')",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:00",
+    "que": "retrato fotográfico con sombrero de copa intervenido con ojos de dibujo",
+    "credito_visible": "no"
+   },
+   {
+    "t": "03:00",
+    "que": "foto de dos soldados con flechas blancas señalando las insignias de sus gorras (ligado a 'spikes and sometimes skulls on their uniform')",
+    "credito_visible": "no"
+   },
+   {
+    "t": "03:15",
+    "que": "cara fotográfica de Woodrow Wilson sobre cuerpo de palitos",
+    "credito_visible": "no"
+   },
+   {
+    "t": "03:45",
+    "que": "foto de una gran pieza de artillería con soldados ('giant guns')",
+    "credito_visible": "no"
+   },
+   {
+    "t": "04:15",
+    "que": "retrato pintado de un militar con uniforme",
+    "credito_visible": "Conrad von Hotzendorff (nombre, no autoría)"
+   },
+   {
+    "t": "05:30",
+    "que": "foto en blanco y negro de soldados heridos atendidos (shell-shock)",
+    "credito_visible": "no"
+   },
+   {
+    "t": "06:00",
+    "que": "pintura de un campo de batalla embarrado con cadáveres, señalados con flechas blancas",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "00:10",
+    "cita": "Let's have a war."
+   },
+   {
+    "t": "00:18",
+    "cita": "And they were building a big, sexy navy that was making the British uncomfortable."
+   },
+   {
+    "t": "01:03",
+    "cita": "So the Archduke goes into hiding, leaves Sarajevo, and the whole war never happened."
+   },
+   {
+    "t": "01:54",
+    "cita": "Hey Britain, you got my back? Britain is like, Maybe."
+   },
+   {
+    "t": "02:17",
+    "cita": "And then we all speak German and eat pfeffer potas every day."
+   },
+   {
+    "t": "03:00",
+    "cita": "So if you're trying to not look like the bad guys, good job."
+   },
+   {
+    "t": "04:04",
+    "cita": "Hey Austria-Hungary, can you get on top of that? Oh yeah, sure, we've got this. Nope."
+   },
+   {
+    "t": "04:15",
+    "cita": "And although he is handsome, he turns out not to be the best military strategist."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:30",
+    "que": "Austria-Hungría y el Imperio otomano con caritas enfadadas sobre el mapa"
+   },
+   {
+    "t": "00:45",
+    "que": "la región de Sarajevo con globo 'this sucks!!'"
+   },
+   {
+    "t": "01:15",
+    "que": "recorte fotográfico borroso junto a la palabra 'piss!' en escena dibujada de líneas"
+   },
+   {
+    "t": "02:00",
+    "que": "retrato fotográfico con ojos saltones de dibujo pegados"
+   },
+   {
+    "t": "03:15",
+    "que": "Wilson con cuerpo de palitos pidiendo 'Group Huddle?' a países con patas"
+   },
+   {
+    "t": "03:30",
+    "que": "soldado francés con uniforme chillón, imposible de no ver"
+   }
+  ],
+  "estado": "OBSERVADO (humor constante, irónico e irreverente; nota: 'pfeffer potas' es probablemente error de Whisper)"
+ },
+ "cierre": {
+  "desde": "05:55",
+  "tipo": [
+   "frase memorable",
+   "tarjeta de videos"
+  ],
+  "cita": "Corpses, mud that could swallow you whole, pools of poisonous water, rats, disease, the smell. It's insane that millions of soldiers put up with these conditions and commanders ordered them to do so for years.",
+  "estado": "OBSERVADO (última voz a las 06:03; a las 06:15 tarjeta 'Part 2:' con miniatura de mapa y 'click here!'; termina en suspenso, sin conclusión, porque continúa en la parte 2)"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculina (INFERIDO; no se verificó el audio)",
+  "ppm_estimado": 205,
+  "tono": "sarcástico, irreverente y muy rápido; resume con chistes secos y se vuelve más sobrio al describir las trincheras",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "01:30",
+    "que": "diálogo de Austria-Hungría a Alemania ('Hey Germany, we're going to declare war in Serbia.')"
+   },
+   {
+    "t": "01:54",
+    "que": "diálogo Francia-Gran Bretaña ('Hey Britain, you got my back?' / 'Maybe.')"
+   },
+   {
+    "t": "04:04",
+    "que": "diálogo Alemania-Austria-Hungría ('Oh yeah, sure, we've got this.' / 'Nope.')"
+   },
+   {
+    "t": "03:20",
+    "que": "voz de los germano-estadounidenses ('yay Germany')"
+   }
+  ],
+  "estado": "INFERIDO (n.º de voces y si hay cambio de voz en los diálogos no verificable sin audio; ppm = 1238 palabras / 6,03 min entre 00:02 y 06:03)"
+ },
+ "montaje": {
+  "n_cortes_estimado": 76,
+  "cortes_por_minuto": 11.9,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom"
+  ],
+  "estado": "OBSERVADO (76 cortes medidos en 6,4 min); transiciones INFERIDAS: alterna mapas, escenas de muñecos y fotos con cortes secos; zoom probable sobre mapas (Europa a 00:30, Bélgica a 02:45, París a 04:45)"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "mapas sobre imagen satelital oscura con países en rojo, azul y verde planos; escenas de muñecos sobre blanco o cielo azul y pasto verde claro; fotos en blanco y negro",
+  "fondo_tipico": "mapa satelital de Europa con fronteras blancas; también fondo blanco liso",
+  "personajes_dibujados": true,
+  "camara": "zooms",
+  "estado": "OBSERVADO (técnica, paleta, fondos); cámara INFERIDA"
+ },
+ "sonido_no_verificado": {
+  "sfx": [],
+  "musica": [],
+  "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "negro; a las 00:05 foto real de hombre con aparatos de radio/telegrafía",
+   "voz": "1914, cumbre de la civilización... 'Let's have a war.'"
+  },
+  {
+   "t": "00:30",
+   "imagen": "mapa de Europa con caras enfadadas en dos imperios",
+   "voz": "todos hablaban a espaldas de los otros; tecnología militar nueva"
+  },
+  {
+   "t": "01:00",
+   "imagen": "multitud de muñecos blancos y archiduque con sombrero; bomba en la calle",
+   "voz": "atentado fallido contra el archiduque"
+  },
+  {
+   "t": "01:30",
+   "imagen": "siluetas de Alemania (gris) y Austria-Hungría (roja)",
+   "voz": "Austria-Hungría pide apoyo a Alemania contra Serbia"
+  },
+  {
+   "t": "02:00",
+   "imagen": "mapa de Europa con retrato fotográfico de ojos saltones",
+   "voz": "el plan alemán: Francia rápido y luego Rusia"
+  },
+  {
+   "t": "02:30",
+   "imagen": "pantalla blanca",
+   "voz": "atravesar Bélgica neutral con 750.000 soldados"
+  },
+  {
+   "t": "03:00",
+   "imagen": "foto de soldados con flechas a sus insignias",
+   "voz": "atrocidades, calaveras en el uniforme, propaganda aliada"
+  },
+  {
+   "t": "03:30",
+   "imagen": "soldado francés azul y rojo en colinas verdes",
+   "voz": "'Spot the French Soldier': uniformes anticuados"
+  },
+  {
+   "t": "04:00",
+   "imagen": "mapa de Francia, Bélgica y Alemania con banderas",
+   "voz": "Rusia lista antes de lo previsto; Austria-Hungría falla"
+  },
+  {
+   "t": "04:30",
+   "imagen": "mapa de los Balcanes con banderas austrohúngaras y serbias",
+   "voz": "la pequeña Serbia repele a Austria-Hungría; derrota rusa en el norte"
+  },
+  {
+   "t": "05:00",
+   "imagen": "soldados alemanes dibujados en un prado",
+   "voz": "contraataque aliado, ambos cavan trincheras"
+  },
+  {
+   "t": "05:30",
+   "imagen": "foto de soldados heridos",
+   "voz": "artillería y shell-shock; asalto a la tierra de nadie"
+  },
+  {
+   "t": "06:00",
+   "imagen": "pintura de campo de batalla con flechas a cadáveres",
+   "voz": "condiciones de las trincheras; cierre"
+  }
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. El archivo local dura 6:24 y la narración termina a las 06:03 seguida de la tarjeta 'Part 2'. Entre fotogramas hay 15 s sin ver. No se oyó el audio: género de voz y posibles cambios de voz en los diálogos son inferidos. La persona del retrato de 02:00 no se identifica en la transcripción. 'pfeffer potas' (02:17) parece mal transcrito por Whisper; se cita tal cual.",
+ "_meta": {
+  "video_id": "dHSQAEam2yc",
+  "canal": "os",
+  "url": "https://www.youtube.com/watch?v=dHSQAEam2yc",
+  "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos",
+  "model": "claude (codificación manual asistida)",
+  "fps": 0.067,
+  "usage": "",
+  "segundos": 0,
+  "fecha": "2026-10-13"
+ }
+}

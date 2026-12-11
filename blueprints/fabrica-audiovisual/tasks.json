@@ -1,0 +1,469 @@
+[
+  {
+    "id": "E1-T1",
+    "title": "Arrancar productor y registrar procedencia",
+    "epic": "01-fundamentos",
+    "dependencies": [],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN un inventario válido se procesa THE SYSTEM SHALL escribir un informe schema_version=1 con hashes SHA256 de sus entradas y ok=true.",
+      "WHEN falta una entrada declarada THE SYSTEM SHALL devolver código 3 y conservar cualquier informe final anterior.",
+      "WHEN una entrada apunta a .env o sale de la raíz THE SYSTEM SHALL devolver código 2 sin leerla."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_01_base.py -v",
+      ".venv-productor/bin/python -I -m productor --help",
+      ".venv-productor/bin/python -I -m productor preflight fabrica/productor/fixtures/base.json --salida .cache-productor/preflight-smoke.json"
+    ],
+    "checkpoint": "av-step-01-base",
+    "files": [
+      "fabrica/productor/productor/__init__.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/productor/base.py",
+      "fabrica/productor/tests/test_01_base.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T2",
+    "title": "Agregar diagnóstico y contrato CLI",
+    "epic": "01-fundamentos",
+    "dependencies": [
+      "E1-T1"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN diagnostico corre sin credenciales THE SYSTEM SHALL emitir JSON válido con capacidad disponible/no_disponible por etapa.",
+      "WHEN producción carece de entrada obligatoria THE SYSTEM SHALL devolver 3 con ruta y etapa que bloquea.",
+      "WHEN un argumento desconocido llega al CLI THE SYSTEM SHALL devolver exactamente 2 y no escribir salidas."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_02_preflight.py -v"
+    ],
+    "checkpoint": "av-step-02-preflight",
+    "files": [
+      "fabrica/productor/productor/preflight.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_02_preflight.py",
+      "fabrica/productor/CONTRATO.md"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T3",
+    "title": "Rechazar recursos ausentes y obsoletos",
+    "epic": "01-fundamentos",
+    "dependencies": [
+      "E1-T2"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN una escena con todos sus recursos se arma THE SYSTEM SHALL publicar HTML y manifiesto de copias con hashes concordantes.",
+      "WHEN falta un recurso requerido THE SYSTEM SHALL devolver 3 antes de modificar el destino anterior.",
+      "WHEN el destino contiene recursos de otra versión THE SYSTEM SHALL publicar solo el inventario actual y conservar respaldo identificable."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_03_recursos.py -v"
+    ],
+    "checkpoint": "av-step-03-recursos",
+    "files": [
+      "fabrica/herramientas/armar_escena.py",
+      "fabrica/productor/productor/recursos.py",
+      "fabrica/productor/tests/test_03_recursos.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T4",
+    "title": "Separar anclas medidas y preview",
+    "epic": "01-fundamentos",
+    "dependencies": [
+      "E1-T3"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN anclas medidas delimitan una escena THE SYSTEM SHALL conservar tiempos y armar producción sin estimaciones.",
+      "WHEN queda un ancla interpolada sin excepción vigente THE SYSTEM SHALL devolver 3 y no publicar un proyecto final.",
+      "WHEN las palabras están vacías o tienen tiempos invertidos THE SYSTEM SHALL devolver 2 con diagnóstico estructurado."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_04_anclas.py -v"
+    ],
+    "checkpoint": "av-step-04-anclas",
+    "files": [
+      "fabrica/herramientas/anclas.py",
+      "fabrica/herramientas/armar_escena.py",
+      "fabrica/productor/productor/anclas.py",
+      "fabrica/productor/tests/test_04_anclas.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T5",
+    "title": "Validar ensamblado antes de publicar",
+    "epic": "01-fundamentos",
+    "dependencies": [
+      "E1-T4"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN escenas y mezcla sintéticas compatibles se ensamblan THE SYSTEM SHALL emitir máster H264/AAC de duración dentro de dos cuadros al fps declarado.",
+      "WHEN la mezcla es más corta que el video THE SYSTEM SHALL devolver 3 y conservar el máster anterior sin truncarlo.",
+      "WHEN una escena tiene otro fps o codec incompatible THE SYSTEM SHALL devolver 3 antes de ejecutar concatenación."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_05_ensamblado.py -v"
+    ],
+    "checkpoint": "av-step-05-ensamblado",
+    "files": [
+      "fabrica/herramientas/ensamblar_episodio.py",
+      "fabrica/productor/productor/media.py",
+      "fabrica/productor/tests/test_05_ensamblado.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E1-T6",
+    "title": "Versionar petición efectiva de voz",
+    "epic": "01-fundamentos",
+    "dependencies": [
+      "E1-T5"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN se repite una petición efectiva idéntica THE SYSTEM SHALL reutilizar exactamente la toma v2 sin llamada al proveedor falso.",
+      "WHEN cambia texto vecino o parámetro efectivo THE SYSTEM SHALL cambiar la clave y enumerar solo los vecinos afectados en estimación.",
+      "WHEN existe una toma legacy sin procedencia THE SYSTEM SHALL marcarla legacy_no_verificado y no sobrescribirla ni certificarla como v2."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_06_cache.py -v"
+    ],
+    "checkpoint": "av-step-06-cache",
+    "files": [
+      "fabrica/herramientas/voz_dirigida.py",
+      "fabrica/productor/productor/voz_peticion.py",
+      "fabrica/productor/tests/test_06_cache.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T1",
+    "title": "Persistir intentos y límites de crédito",
+    "epic": "02-control",
+    "dependencies": [
+      "E1-T6"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN el proveedor falso completa un bloque y falla en el siguiente THE SYSTEM SHALL conservar diario del bloque completado y del fallido al reiniciar.",
+      "WHEN la siguiente petición supera el límite por corrida THE SYSTEM SHALL rechazarla con 3 sin enviarla.",
+      "WHEN hay intento enviado sin resultado confirmado THE SYSTEM SHALL marcar incierto y bloquear repetición pagada hasta reconciliación explícita."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_07_creditos.py -v"
+    ],
+    "checkpoint": "av-step-07-creditos",
+    "files": [
+      "fabrica/herramientas/voz_dirigida.py",
+      "fabrica/productor/productor/creditos.py",
+      "fabrica/productor/tests/test_07_creditos.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T2",
+    "title": "Modelar manifiesto e invalidación selectiva",
+    "epic": "02-control",
+    "dependencies": [
+      "E2-T1"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN cambia audio de una escena THE SYSTEM SHALL invalidar sus tiempos y derivados descendientes sin invalidar una escena independiente.",
+      "WHEN un manifiesto contiene ciclo o ruta externa no permitida THE SYSTEM SHALL devolver 2 antes de escribir estado.",
+      "WHEN una revisión corresponde a hash anterior THE SYSTEM SHALL mostrar revision_obsoleta sin promover estado editorial."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_08_manifiesto.py -v"
+    ],
+    "checkpoint": "av-step-08-manifiesto",
+    "files": [
+      "fabrica/productor/productor/manifiesto.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_08_manifiesto.py",
+      "fabrica/productor/tests/test_02_preflight.py",
+      "fabrica/productor/productor/esquemas.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T3",
+    "title": "Reproducir rutas y diagnosticar herramientas",
+    "epic": "02-control",
+    "dependencies": [
+      "E2-T2"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN se mueve una fixture del repositorio a ruta con espacios THE SYSTEM SHALL resolver herramientas y datos desde la nueva raíz sin /home fijo.",
+      "WHEN no existe browser o Whisper opcional THE SYSTEM SHALL informar no_disponible y bloquear solo la etapa que lo requiere.",
+      "WHEN se ejecuta diagnóstico con secreto señuelo en el entorno THE SYSTEM SHALL no incluir valor ni volcado de entorno en stdout/stderr."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_09_entornos.py -v"
+    ],
+    "checkpoint": "av-step-09-entornos",
+    "files": [
+      "fabrica/herramientas/entornos/instalar_whisper.sh",
+      "fabrica/productor/productor/entornos.py",
+      "fabrica/productor/tests/test_09_entornos.py",
+      "fabrica/herramientas/entornos/README.md",
+      "fabrica/productor/productor/preflight.py",
+      ".claude/skills/revision-audiovisual/scripts/revisar_textos.cjs",
+      ".claude/skills/revision-audiovisual/scripts/revisar_camara.cjs",
+      "fabrica/herramientas/capturar_html.cjs"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T4",
+    "title": "Robustecer mezcla y medir entrega final",
+    "epic": "02-control",
+    "dependencies": [
+      "E2-T3"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN una cama dura menos de dos segundos THE SYSTEM SHALL mezclar una escena sintética sin excepción ni bucle infinito y con longitud prevista.",
+      "WHEN el archivo musical está vacío o no se decodifica THE SYSTEM SHALL devolver 3 conservando salida previa.",
+      "WHEN el AAC final supera los límites configurados o es silencio total THE SYSTEM SHALL emitir error de nivel o estado no_medible sin afirmar calidad emocional."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_10_mezcla.py -v"
+    ],
+    "checkpoint": "av-step-10-mezcla",
+    "files": [
+      "fabrica/herramientas/mezclar_escena.py",
+      "fabrica/productor/productor/mezcla.py",
+      "fabrica/productor/tests/test_10_mezcla.py",
+      "fabrica/productor/productor/media.py",
+      "fabrica/productor/tests/test_05_ensamblado.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T5",
+    "title": "Planear y reanudar etapas por escena",
+    "epic": "02-control",
+    "dependencies": [
+      "E2-T4"
+    ],
+    "priority": "p0",
+    "acceptance": [
+      "WHEN se interrumpe una corrida offline tras una escena completa THE SYSTEM SHALL reanudar solo nodos pendientes conservando hashes y llamadas ya realizadas.",
+      "WHEN otro proceso tiene lock activo THE SYSTEM SHALL devolver 4 y no ejecutar ninguna etapa.",
+      "WHEN un lote browser termina 0 con trabajo faltante THE SYSTEM SHALL marcar etapa fallida y no completar el nodo."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_11_reanudacion.py -v"
+    ],
+    "checkpoint": "av-step-11-reanudacion",
+    "files": [
+      "fabrica/productor/productor/ejecucion.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_11_reanudacion.py",
+      "fabrica/productor/productor/bloqueos.py",
+      "fabrica/productor/productor/adaptadores.py",
+      "fabrica/productor/productor/manifiesto.py",
+      "fabrica/productor/productor/creditos.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E2-T6",
+    "title": "Unificar QA visual con evidencia",
+    "epic": "02-control",
+    "dependencies": [
+      "E2-T5"
+    ],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN se importa informe de texto/cámara/quietud vigente THE SYSTEM SHALL emitir resumen por escena con timecodes y hashes de evidencia.",
+      "WHEN el informe carece de evidencia o usa render anterior THE SYSTEM SHALL rechazarlo con 3 en modo producción.",
+      "WHEN una quietud tiene excepción motivada ligada a hash THE SYSTEM SHALL registrar la excepción sin afirmar aprobación creativa."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_12_visual.py -v"
+    ],
+    "checkpoint": "av-step-12-visual",
+    "files": [
+      "fabrica/productor/productor/visual.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_12_visual.py",
+      ".claude/skills/revision-audiovisual/SKILL.md",
+      "fabrica/productor/productor/hallazgos.py",
+      ".claude/skills/revision-audiovisual/scripts/quietud.py",
+      ".claude/skills/revision-audiovisual/scripts/revisar_textos.cjs",
+      ".claude/skills/revision-audiovisual/scripts/revisar_camara.cjs"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E3-T1",
+    "title": "Preparar dirección y A/B de voz sin red",
+    "epic": "03-operacion",
+    "dependencies": [
+      "E2-T6"
+    ],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN se prepara A/B con tiempos válidos y texto trazable THE SYSTEM SHALL emitir kit con pasaje 30–45s, hashes A/B, configuración efectiva y estimación sin llamadas.",
+      "WHEN faltan tiempos o referencia aprobada THE SYSTEM SHALL emitir pendiente_de_recorte o referencia_faltante sin inventar audio ni duración.",
+      "WHEN B modifica tokens narrados, cifras o IDs de fuentes respecto de A THE SYSTEM SHALL rechazar preparación con 3 y conservar A; puntuación, agrupación y pausas son las únicas ediciones permitidas offline."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_13_direccion.py -v"
+    ],
+    "checkpoint": "av-step-13-direccion",
+    "files": [
+      "fabrica/productor/productor/direccion.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_13_direccion.py",
+      ".claude/skills/direccion-locucion/SKILL.md",
+      "fabrica/productor/productor/pasajes.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E3-T2",
+    "title": "Preparar pilotos y comparación 001/002",
+    "epic": "03-operacion",
+    "dependencies": [
+      "E3-T1"
+    ],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN se prepara comparación desde fixtures de 001 y 002 THE SYSTEM SHALL emitir métricas con procedencia, incertidumbre y fichas S01/S03 sin alterar episodios.",
+      "WHEN no existen horas históricas o una métrica creativa THE SYSTEM SHALL mantener null y no inferir mejora ni cadencia.",
+      "WHEN una ficha declara hecho sin fuente o recurso requerido falta THE SYSTEM SHALL marcar bloqueo de preparación con 3."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_14_comparacion.py -v"
+    ],
+    "checkpoint": "av-step-14-comparacion",
+    "files": [
+      "fabrica/productor/productor/comparacion.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_14_comparacion.py",
+      "fabrica/productor/plantillas/piloto.json"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E3-T3",
+    "title": "Inventariar medios y ensayar recuperación",
+    "epic": "03-operacion",
+    "dependencies": [
+      "E3-T2"
+    ],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN se respalda y recupera un medio sintético en destino vacío THE SYSTEM SHALL comprobar SHA256 idéntico y preservar fuente.",
+      "WHEN se detecta copia corrupta o destino ocupado THE SYSTEM SHALL devolver 3 sin sobrescribir aprobado.",
+      "WHEN la selección incluye .env o muestra privada del clon no autorizada THE SYSTEM SHALL rechazarla con 2 sin leer ni copiar su contenido."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_15_backup.py -v"
+    ],
+    "checkpoint": "av-step-15-backup",
+    "files": [
+      "fabrica/productor/productor/respaldo.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_15_backup.py"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E3-T4",
+    "title": "Registrar operación, costo y capacidad",
+    "epic": "03-operacion",
+    "dependencies": [
+      "E3-T3"
+    ],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN se agregan sesiones y aprobaciones vigentes de fixtures THE SYSTEM SHALL calcular minutos/retrabajo/costo y contar solo entregas completas.",
+      "WHEN faltan horas disponibles o reposición observada THE SYSTEM SHALL mostrar capacidad no_estimable sin prometer una entrega semanal.",
+      "WHEN una sesión tiene duración negativa o hash de aprobación obsoleto THE SYSTEM SHALL rechazar entrada o excluir entrega del banco con motivo."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_16_operacion.py -v"
+    ],
+    "checkpoint": "av-step-16-operacion",
+    "files": [
+      "fabrica/productor/productor/operacion.py",
+      "fabrica/productor/productor/__main__.py",
+      "fabrica/productor/tests/test_16_operacion.py",
+      "fabrica/productor/plantillas/sesion.json"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E3-T5",
+    "title": "Actualizar entrada operativa y ejemplos probados",
+    "epic": "03-operacion",
+    "dependencies": [
+      "E3-T4"
+    ],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN se ejecutan ejemplos documentados con fixtures THE SYSTEM SHALL obtener JSON y códigos documentados sin red ni medios reales.",
+      "WHEN un ejemplo apunta a ruta antigua o cambia un comando CLI THE SYSTEM SHALL fallar el test con ubicación del ejemplo.",
+      "WHEN documentación afirma video2 listo por aprobar tests THE SYSTEM SHALL fallar comprobación documental de separación build/lanzamiento."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_17_documentacion.py -v"
+    ],
+    "checkpoint": "av-step-17-documentacion",
+    "files": [
+      "README.md",
+      "fabrica/README.md",
+      "fabrica/productor/README.md",
+      "fabrica/productor/tests/test_17_documentacion.py",
+      ".claude/skills/produccion-audiovisual/SKILL.md"
+    ],
+    "status": "done"
+  },
+  {
+    "id": "E3-T6",
+    "title": "Cerrar integración y recuperación de fallos",
+    "epic": "03-operacion",
+    "dependencies": [
+      "E3-T5"
+    ],
+    "priority": "p1",
+    "acceptance": [
+      "WHEN la integración offline completa y reanuda una escena THE SYSTEM SHALL producir máster sintético verificable con manifiesto vigente y cero llamadas de red.",
+      "WHEN un recurso cambia o una revisión queda obsoleta THE SYSTEM SHALL bloquear entrega hasta rehacer solo descendientes afectados.",
+      "WHEN cualquier suite falla o tiene cero pruebas o skips THE SYSTEM SHALL devolver no cero y no marcar build_ready."
+    ],
+    "verify": [
+      ".venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_18_integracion.py -v",
+      ".venv-productor/bin/python -I fabrica/productor/aceptar.py --sin-checkpoints"
+    ],
+    "checkpoint": "av-step-18-integracion",
+    "files": [
+      "fabrica/productor/tests/test_18_integracion.py",
+      "fabrica/productor/aceptar.py",
+      "fabrica/productor/README.md",
+      "fabrica/productor/tests/soporte_integracion.py",
+      "fabrica/productor/productor/ejecucion.py",
+      "fabrica/productor/productor/esquemas.py",
+      "fabrica/productor/productor/manifiesto.py",
+      "fabrica/productor/productor/mezcla.py",
+      "fabrica/productor/productor/base.py",
+      "fabrica/productor/productor/visual.py"
+    ],
+    "status": "done"
+  }
+]

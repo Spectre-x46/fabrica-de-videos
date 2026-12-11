@@ -1,0 +1,269 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "repeticiones": [
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La animación de la Tierra transformándose en cubo y tetraedro ilustra muy bien la premisa inicial."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:05",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El contraste visual entre los planetas y los asteroides alargados como 'Oumuamua' resulta muy claro y didáctico."
+     },
+     {
+      "desde": "01:05",
+      "hasta": "01:35",
+      "quien_esta_en_pantalla": "dibujo esquemático de una patinadora sobre hielo girando",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La analogía de la patinadora que encoge los brazos ayuda a visualizar intuitivamente el aumento de velocidad."
+     },
+     {
+      "desde": "01:35",
+      "hasta": "02:16",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El esquema de rotación de todos los planetas alineados y las excepciones de Venus y Urano mantienen el interés."
+     },
+     {
+      "desde": "02:16",
+      "hasta": "02:36",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "no",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 2,
+      "por_que": "Es la pantalla final típica de cierre invitando a suscribirse y ver otros videos."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "02:16",
+     "por_que": "El contenido divulgativo concluye y empieza la pantalla de créditos y despedida."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 2,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 3
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es una pieza de divulgación ejemplar, concisa y con un soporte visual que ilustra con precisión cada concepto físico explicado. Responde de forma amena y sin relleno las dos preguntas que plantea en el título."
+   },
+   "uso": {
+    "promptTokenCount": 14647,
+    "candidatesTokenCount": 980,
+    "totalTokenCount": 15871,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 14187
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 460
+     }
+    ],
+    "thoughtsTokenCount": 244,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La animación de la Tierra transformándose en cubo y tetraedro ilustra de inmediato la premisa inicial."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:05",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El video real de la gota de agua flotando y el contraste con la forma irregular de los asteroides explican bien el concepto."
+     },
+     {
+      "desde": "01:05",
+      "hasta": "01:35",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "La analogía de la patinadora ayuda a visualizar la aceleración de la nube de gas al colapsar."
+     },
+     {
+      "desde": "01:35",
+      "hasta": "02:05",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Muestra los planetas formándose y girando, señalando con claridad las excepciones como Venus y Urano."
+     },
+     {
+      "desde": "02:05",
+      "hasta": "02:36",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "parcial",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "no",
+      "me_quedaria": 2,
+      "por_que": "A partir del minuto 02:16 concluye la explicación y pasa a la pantalla final con peticiones de suscripción y música."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "02:16",
+     "por_que": "Termina la respuesta a la pregunta y comienza la despedida institucional del canal."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 1,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 4,
+     "engancha": 3,
+     "la_pregunta_me_toca": 3
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es una animación divulgativa muy pedagógica y con un ritmo claro que sincroniza perfectamente la narración con los gráficos. Carece de un presentador en cámara, pero la claridad de las analogías compensa la falta de un personaje visible."
+   },
+   "uso": {
+    "promptTokenCount": 14647,
+    "candidatesTokenCount": 984,
+    "totalTokenCount": 15893,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 460
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 14187
+     }
+    ],
+    "thoughtsTokenCount": 262,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La animación de la Tierra transformándose en cubo y pirámide ilustra de inmediato la pregunta central con ingenio."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El concepto de ajuste isostático queda muy claro al contrastar planetas con asteroides alargados como Oumuamua."
+     },
+     {
+      "desde": "01:00",
+      "hasta": "01:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La analogía de la patinadora sobre hielo que encoge los brazos ayuda a entender por qué la nube giraba más rápido."
+     },
+     {
+      "desde": "01:30",
+      "hasta": "02:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El gráfico comparativo de los planetas girando en fila hace muy entretenido notar las excepciones de Venus y Urano."
+     },
+     {
+      "desde": "02:00",
+      "hasta": "02:36",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Concluye rápido la hipótesis de los impactos cósmicos y da paso a los créditos finales del canal."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "02:17",
+     "por_que": "Termina la explicación científica y comienza la pantalla fija de despedida invitando a suscribirse."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 1,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 3
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es una pieza de divulgación impecable, con ritmo ágil y analogías cotidianas que resuelven dos dudas complejas en poco más de dos minutos. Aunque carece de un presentador en cámara, la animación coordinada sostiene el interés de principio a fin."
+   },
+   "uso": {
+    "promptTokenCount": 14647,
+    "candidatesTokenCount": 992,
+    "totalTokenCount": 16785,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 14187
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 460
+     }
+    ],
+    "thoughtsTokenCount": 1146,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}

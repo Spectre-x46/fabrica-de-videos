@@ -1,0 +1,316 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "epigrafe o cita",
+  "t_pregunta_titulo_dicha": "no",
+  "primeros_15s_que_pasa": "Aparece la cortinilla de TED-Ed, seguida de una cita textual de Dith Pran ('Here, only the silent survive') y la bandera del régimen ondeando sobre fondo blanco mientras la narradora introduce el genocidio camboyano.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "cronologia",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:42",
+    "titulo_o_tema": "Magnitud del genocidio y minorías perseguidas",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:43",
+    "hasta": "01:43",
+    "titulo_o_tema": "Antecedentes históricos: independencia y Guerra de Vietnam",
+    "rotulo_en_pantalla": "WW2 Cambodia is occupied by Japan / Cambodia becomes Kingdom of Cambodia"
+   },
+   {
+    "desde": "01:44",
+    "hasta": "02:55",
+    "titulo_o_tema": "Ascenso de los Jemeres Rojos y toma de Nom Pen",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:56",
+    "hasta": "03:50",
+    "titulo_o_tema": "Utopía agraria forzada, hambruna y purgas paranoicas",
+    "rotulo_en_pantalla": "S-21"
+   },
+   {
+    "desde": "03:51",
+    "hasta": "04:06",
+    "titulo_o_tema": "Invasión vietnamita y caída del régimen",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "04:07",
+    "hasta": "05:40",
+    "titulo_o_tema": "Justicia transicional, tribunal mixto de la ONU y testimonios",
+    "rotulo_en_pantalla": "ECCC * CETC / CONVICTED / CASE nº 1"
+   },
+   {
+    "desde": "05:41",
+    "hasta": "06:14",
+    "titulo_o_tema": "La difusa frontera entre víctimas y perpetradores en la memoria colectiva",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "06:15",
+    "hasta": "06:33",
+    "titulo_o_tema": "Conclusión, recomendación temática y créditos",
+    "rotulo_en_pantalla": "literal"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "El relato es un documental histórico coral; no sigue a un protagonista ficticio individual, sino al pueblo camboyano en su conjunto y figuras clave históricas.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Monarca camboyano con uniforme militar ceremonial dorado con charreteras y banda roja.",
+   "rol": "Príncipe Norodom Sihanouk",
+   "apariciones": [
+    "00:48",
+    "00:59",
+    "01:24",
+    "01:47",
+    "02:41"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Combatientes y líderes con camisas y pantalones negros de trabajo, bufandas krama a cuadros rojos y blancos, y gorras verdes.",
+   "rol": "Miembros y líderes de los Jemeres Rojos",
+   "apariciones": [
+    "01:49",
+    "02:16",
+    "02:30",
+    "02:57",
+    "03:28",
+    "04:47"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Hombres y mujeres vestidos con ropa tradicional campesina, trajes negros idénticos o túnicas de minorías étnicas.",
+   "rol": "Civiles y víctimas camboyanas",
+   "apariciones": [
+    "00:16",
+    "00:28",
+    "02:46",
+    "03:00",
+    "03:17",
+    "05:13"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Anciano con camisa verde clara que luego se divide simbólicamente en ropa de Jemer Rojo y ropa civil.",
+   "rol": "Exguardia o miembro raso que testifica (figura de perpetrador-víctima)",
+   "apariciones": [
+    "04:26",
+    "04:36",
+    "05:54",
+    "06:10"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "00:24",
+   "concepto": "Aniquilación y desaparición de la población por el régimen",
+   "metafora_u_objeto_cotidiano": "Sombras negras y densas que se expanden por el suelo engullendo a los ciudadanos",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "06:10",
+   "concepto": "Dualidad indivisible entre perpetrador y víctima en miembros rasos",
+   "metafora_u_objeto_cotidiano": "Un mismo individuo vestido mitad con uniforme de Jemer Rojo y mitad con ropa de civil",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "25 %",
+  "tipos": [
+   "cita",
+   "mapa",
+   "rotulo de seccion",
+   "credito de foto",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:01",
+    "texto": "Here, only the silent survive. - Dith Pran, The Killing Fields"
+   },
+   {
+    "t": "00:53",
+    "texto": "FRENCH INDO-CHINA / GENEVA AGREEMENTS"
+   },
+   {
+    "t": "04:12",
+    "texto": "United Nations / Kingdom of Cambodia / ECCC * CETC"
+   },
+   {
+    "t": "04:16",
+    "texto": "CONVICTED / KAING GUEK EAV, 'DUCH' / CASE nº 1"
+   },
+   {
+    "t": "05:34",
+    "texto": "Justice and Reconciliation for the Victims of the Khmer Rouge?"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": false,
+  "ejemplos": [],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [],
+  "chistes_visuales": [],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "06:15",
+  "tipo": [
+   "frase memorable",
+   "llamado a la accion",
+   "creditos"
+  ],
+  "cita": "Bearing witness to our ugly history is important for understanding how atrocities can happen and how they can be prevented. But violence alone doesn't define a nation's heritage.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "femenino",
+  "ppm_estimado": 135,
+  "tono": "grave, solemne, reflexivo y educativo",
+  "acotaciones_o_cambios_de_voz": [],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 45,
+  "cortes_por_minuto": 7,
+  "transiciones_tipicas": [
+   "camara que se mueve sobre escenario continuo",
+   "fundido",
+   "corte seco"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D con texturas",
+  "paleta": "tonos tierra, verde oliva, rojo apagado, negro carbón y blanco marfil",
+  "fondo_tipico": "fondos planos blancos en mapas/aislamientos y campos rurales texturizados",
+  "personajes_dibujados": true,
+  "camara": "paneos horizontales y zooms lentos",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:12",
+    "que": "Bramido de viento y tela",
+    "con_que_imagen": "Bandera roja ondeando"
+   },
+   {
+    "t": "01:34",
+    "que": "Zumbido de motores de avión y explosiones tenues",
+    "con_que_imagen": "Aviones sobrevolando el mapa de Camboya y fuego"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "06:33",
+    "caracter": "Banda sonora ambiental melancólica con cuerdas orientales y sintetizadores graves",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Logo y cita de apertura seguida de la bandera de Kampuchea Democrática.",
+   "voz": "Introducción temporal (1975-1979) y alcance del genocidio en Camboya."
+  },
+  {
+   "t": "00:30",
+   "imagen": "Retratos de las minorías étnicas perseguidas y figuras consumidas por la sombra.",
+   "voz": "Víctimas por etnias, hambruna, enfermedad y agotamiento forzado."
+  },
+  {
+   "t": "01:00",
+   "imagen": "El príncipe Norodom Sihanouk frente al pueblo y mapa del sudeste asiático.",
+   "voz": "Fin del régimen colonial francés y descontento político interno."
+  },
+  {
+   "t": "01:30",
+   "imagen": "Guerra de Vietnam, bombardeos estadounidenses y golpe militar de 1970.",
+   "voz": "La expansión del conflicto de Vietnam hacia territorio camboyano."
+  },
+  {
+   "t": "02:00",
+   "imagen": "Campesinos trabajando y templos tradicionales reflejados en el agua.",
+   "voz": "Ideología agraria radical y rechazo del imperialismo capitalista."
+  },
+  {
+   "t": "02:30",
+   "imagen": "Guerrilleros entrando a Nom Pen entre tanques y multitudes.",
+   "voz": "Guerra civil y toma del poder por los Jemeres Rojos en abril de 1975."
+  },
+  {
+   "t": "03:00",
+   "imagen": "Corte de cabello forzado y despojo de pertenencias a los ciudadanos.",
+   "voz": "Abolición de propiedad privada, moneda, religión y reubicación rural."
+  },
+  {
+   "t": "03:30",
+   "imagen": "Arrozales infinitos, campesinos vigilados y prisión de tortura S-21.",
+   "voz": "Paranoia interna ante cuotas incumplidas, ejecuciones masivas y purgas."
+  },
+  {
+   "t": "04:00",
+   "imagen": "Tropas vietnamitas entrando en blindados por la ciudad.",
+   "voz": "Invasión vietnamita de 1979 y prolongación del conflicto civil armado."
+  },
+  {
+   "t": "04:30",
+   "imagen": "Sala del tribunal respaldado por la ONU y testigos declarando en estrado.",
+   "voz": "Creación del tribunal especial en 2003 y juicio a los altos mandos."
+  },
+  {
+   "t": "05:00",
+   "imagen": "Castigo y ejecución dentro de las propias filas de los Jemeres Rojos.",
+   "voz": "Los miembros de bajo rango como víctimas del terror interno y órdenes bajo coerción."
+  },
+  {
+   "t": "05:30",
+   "imagen": "Montañas de calaveras frente al palacio y memorial de víctimas.",
+   "voz": "Magnitud total del trauma y balance de condenas alcanzadas."
+  },
+  {
+   "t": "06:00",
+   "imagen": "Figura dividida mitad jemer mitad civil caminando hacia el futuro.",
+   "voz": "Reflexión sobre la reconstrucción social, memoria histórica y justicia colectiva."
+  }
+ ],
+ "no_procesado": "no determinable",
+ "_meta": {
+  "video_id": "8_TYFfkc_1U",
+  "canal": "ted",
+  "url": "https://www.youtube.com/watch?v=8_TYFfkc_1U",
+  "model": "gemini-3.7-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=35759), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=36781 total_output_tokens=2897 total_thought_tokens=603 total_tokens=40281 total_tool_use_tokens=0",
+  "segundos": 315.4,
+  "fecha": "2026-10-13 11:12"
+ }
+}

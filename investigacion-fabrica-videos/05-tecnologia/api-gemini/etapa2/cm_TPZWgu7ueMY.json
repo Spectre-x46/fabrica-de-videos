@@ -1,0 +1,471 @@
+{
+ "idioma_narracion": "español",
+ "gancho": {
+  "tipo": "escena narrativa",
+  "t_pregunta_titulo_dicha": "00:11",
+  "primeros_15s_que_pasa": "Parodia en plastilina/claymation de Donald Trump amenazando con imponer aranceles 'hermosos', seguida de una chica asustada que plantea la pregunta del video.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "experimento mental",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:20",
+    "titulo_o_tema": "Introducción y pregunta del video",
+    "rotulo_en_pantalla": "¿Qué son los aranceles y qué efectos tienen?"
+   },
+   {
+    "desde": "00:20",
+    "hasta": "02:00",
+    "titulo_o_tema": "Patrocinio comercial",
+    "rotulo_en_pantalla": "CyberGhost VPN"
+   },
+   {
+    "desde": "02:00",
+    "hasta": "02:15",
+    "titulo_o_tema": "Mecenas y membresía",
+    "rotulo_en_pantalla": "Brian García"
+   },
+   {
+    "desde": "02:15",
+    "hasta": "03:22",
+    "titulo_o_tema": "El modelo de Pelotitlán y Silla-Huen: intercambio comercial y aranceles",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:22",
+    "hasta": "04:02",
+    "titulo_o_tema": "Etimología e historia del término arancel",
+    "rotulo_en_pantalla": "Arancel / Al inzal / Ta'rifah"
+   },
+   {
+    "desde": "04:02",
+    "hasta": "05:20",
+    "titulo_o_tema": "Historia de aranceles en Grecia, EE.UU. y México",
+    "rotulo_en_pantalla": "GATT / Tratado de Libre Comercio"
+   },
+   {
+    "desde": "05:20",
+    "hasta": "07:28",
+    "titulo_o_tema": "Tratado de libre comercio entre Pelotitlán y Silla-Huen y dumping",
+    "rotulo_en_pantalla": "Dumping"
+   },
+   {
+    "desde": "07:28",
+    "hasta": "09:17",
+    "titulo_o_tema": "Efectos directos e indirectos de los aranceles en el consumidor",
+    "rotulo_en_pantalla": "Aduana"
+   },
+   {
+    "desde": "09:17",
+    "hasta": "10:00",
+    "titulo_o_tema": "Guerra arancelaria, subsidios y diversificación",
+    "rotulo_en_pantalla": "VS"
+   },
+   {
+    "desde": "10:00",
+    "hasta": "11:17",
+    "titulo_o_tema": "Protección de industrias nacientes e interdependencia global",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "11:17",
+    "hasta": "11:32",
+    "titulo_o_tema": "Gag final con Trump",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "11:32",
+    "hasta": "12:39",
+    "titulo_o_tema": "Cierre publicitario y créditos a patrocinadores",
+    "rotulo_en_pantalla": "Curiosamente"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "personaje inventado",
+  "descripcion": "El alcalde de Pelotitlán (figura de plastilina con sombrero de copa y bigote morado) y el alcalde de Silla-Huen (figura con monóculo y sombrero de copa naranja).",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Parodia de Donald Trump en plastilina con copete rubio y traje azul con corbata roja",
+   "rol": "Antagonista / Parodia introductoria y de remate",
+   "apariciones": [
+    "00:00",
+    "11:17"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Chica de plastilina morada con cola de caballo y playera lila",
+   "rol": "Conductora / Receptora de la pregunta",
+   "apariciones": [
+    "00:09",
+    "03:19",
+    "05:20",
+    "11:23"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Alcalde de Pelotitlán con sombrero de copa morado, bigote rizado y traje elegante",
+   "rol": "Protagonista del experimento mental",
+   "apariciones": [
+    "02:16",
+    "05:44",
+    "07:42",
+    "09:18",
+    "09:35"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Alcalde de Silla-Huen, delgado, monóculo, traje naranja y sombrero de copa alto naranja",
+   "rol": "Líder de la ciudad vecina",
+   "apariciones": [
+    "02:30",
+    "02:51",
+    "05:46",
+    "07:29",
+    "09:18"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Aduanero con uniforme verde militar y gorra",
+   "rol": "Inspector fronterizo",
+   "apariciones": [
+    "07:40"
+   ],
+   "habla": true
+  }
+ ],
+ "analogias": [
+  {
+   "t": "02:20",
+   "concepto": "Comercio internacional y especialización de economías",
+   "metafora_u_objeto_cotidiano": "Pelotitlán que solo hace pelotas y Silla-Huen que solo hace sillas de madera",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "06:22",
+   "concepto": "Dumping comercial",
+   "metafora_u_objeto_cotidiano": "Vender sillas de madera por debajo del costo real inundando el pueblo vecino",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "10:31",
+   "concepto": "Cadenas de suministro globales interdependientes",
+   "metafora_u_objeto_cotidiano": "Un carrito de juguete cuyas piezas vienen de cuatro pueblos distintos",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "35 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "linea de tiempo",
+   "tabla",
+   "credito de foto"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:11",
+    "texto": "¿Qué son los aranceles y qué efectos tienen?"
+   },
+   {
+    "t": "03:23",
+    "texto": "Arancel / Al inzal / Alojamiento"
+   },
+   {
+    "t": "03:56",
+    "texto": "Tariffs / Ta'rifah / Declaración"
+   },
+   {
+    "t": "05:02",
+    "texto": "1986 Acuerdo General de Aranceles y Comercio GATT"
+   },
+   {
+    "t": "06:23",
+    "texto": "Dumping"
+   },
+   {
+    "t": "07:40",
+    "texto": "ADUANA"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "01:07",
+    "que": "Secuencia de video con personas reales usando celulares y viendo televisión para el patrocinador",
+    "credito_visible": "no"
+   },
+   {
+    "t": "05:11",
+    "que": "Fotografía histórica de la firma del Tratado de Libre Comercio de América del Norte (1992)",
+    "credito_visible": "no"
+   },
+   {
+    "t": "05:15",
+    "que": "Fotografía de recorte de prensa de El Informador",
+    "credito_visible": "EL INFORMADOR"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "00:04",
+    "cita": "...unos aranceles hermosos, muy buenos aranceles, quizá los mejores aranceles del mundo."
+   },
+   {
+    "t": "06:59",
+    "cita": "Ni los veo, ni los oigo."
+   },
+   {
+    "t": "11:23",
+    "cita": "Nadie sabe más de aranceles que yo... eres un experto en aranceles."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "04:48",
+    "cita": "Caricatura de Carlos Salinas de Gortari como un perro atado al mapa de México"
+   },
+   {
+    "t": "06:58",
+    "cita": "Figura de plastilina de Carlos Salinas tapándose las orejas con la frase 'Ni los veo, ni los oigo'"
+   },
+   {
+    "t": "09:00",
+    "cita": "Músico cuya guitarra se despedaza en sus manos por mala calidad al no haber competencia extranjera"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "11:17",
+  "tipo": [
+   "chiste",
+   "patrocinador",
+   "creditos",
+   "llamado a la accion"
+  ],
+  "cita": "¡Intensamente Curiosamente!",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 3,
+  "genero_voz": "masculina principal con intervenciones de personajes (voz de Trump y voz femenina de plastilina)",
+  "ppm_estimado": 160,
+  "tono": "educativo, dinámico, pedagógico y satírico",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "00:00",
+    "que": "Imitación cómica en español de Donald Trump"
+   },
+   {
+    "t": "00:09",
+    "que": "Voz femenina exclamativa: '¡Ay nanita!'"
+   },
+   {
+    "t": "07:48",
+    "que": "Doblaje actuado para los personajes del comprador y el guardia de aduana"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 75,
+  "cortes_por_minuto": 6,
+  "transiciones_tipicas": [
+   "corte seco",
+   "barrido",
+   "zoom"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "colores saturados, arcilla modelada en tonos vivos (púrpura, naranja, verde, azul)",
+  "fondo_tipico": "maquetas y escenarios de plastilina con colinas verdes y cielo celeste",
+  "personajes_dibujados": false,
+  "camara": "paneos",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "02:26",
+    "que": "Efecto de rebote o brillo",
+    "con_que_imagen": "Aparición de la pelota morada"
+   },
+   {
+    "t": "07:53",
+    "que": "Sonido de alerta/frenazo",
+    "con_que_imagen": "Aparición del guardia aduanal"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "12:39",
+    "caracter": "melodía acústica juguetona y ligera característica de Curiosamente",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Claymation de Trump amenazando con aranceles",
+   "voz": "Introducción satírica de Trump"
+  },
+  {
+   "t": "00:30",
+   "imagen": "CyberGhost VPN y gráficos explicativos de ciberseguridad",
+   "voz": "Mención del patrocinador CyberGhost VPN"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Demostración de cambio de región en app y streaming",
+   "voz": "Explicación de ventajas del VPN para catálogos extranjeros"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Promoción y oferta de CyberGhost",
+   "voz": "Descuento y garantía del servicio"
+  },
+  {
+   "t": "02:00",
+   "imagen": "Agradecimiento a Brian García y botones de suscripción",
+   "voz": "Crédito a la pregunta del mecenas y miembros"
+  },
+  {
+   "t": "02:30",
+   "imagen": "Presentación de Pelotitlán y Silla-Huen en plastilina",
+   "voz": "Experimento mental de dos pueblos con producción especializada"
+  },
+  {
+   "t": "03:00",
+   "imagen": "Alcalde de Silla-Huen pensando en gravar las pelotas",
+   "voz": "Decisión de imponer impuestos a la importación"
+  },
+  {
+   "t": "03:30",
+   "imagen": "Soldados medievales y etimología de Al Inzál",
+   "voz": "Origen del término arancel en España e historia"
+  },
+  {
+   "t": "04:00",
+   "imagen": "Atenas antigua, puerto de El Pireo",
+   "voz": "Aranceles históricos en la Grecia clásica"
+  },
+  {
+   "t": "04:30",
+   "imagen": "Padres fundadores de EE.UU. recaudando aranceles",
+   "voz": "Importancia de los aranceles en los inicios de EE.UU."
+  },
+  {
+   "t": "05:00",
+   "imagen": "México, tratado GATT y firma del TLCAN 1992",
+   "voz": "Apertura comercial y libre comercio en México"
+  },
+  {
+   "t": "05:30",
+   "imagen": "Alcaldes de ambos pueblos acordando eliminar barreras",
+   "voz": "Pacto de libre comercio entre Pelotitlán y Silla-Huen"
+  },
+  {
+   "t": "06:00",
+   "imagen": "Discusión sobre competencia y beneficios comerciales",
+   "voz": "Promesa de productos mejores y más baratos"
+  },
+  {
+   "t": "06:30",
+   "imagen": "Sillas vendidas debajo del costo (dumping)",
+   "voz": "Explicación de la práctica de dumping y quiebra local"
+  },
+  {
+   "t": "07:00",
+   "imagen": "Carpinterías locales cerrando y zapaterías Canadá",
+   "voz": "Efectos en la industria local y subida de precios posterior"
+  },
+  {
+   "t": "07:30",
+   "imagen": "Monedas acumulándose y recaudación del gobierno",
+   "voz": "El arancel como fuente directa de ingreso estatal"
+  },
+  {
+   "t": "08:00",
+   "imagen": "Aduana con pelota gravada al 25%",
+   "voz": "Cálculo del sobreprecio en la frontera"
+  },
+  {
+   "t": "08:30",
+   "imagen": "Consumidor asustado ante el montón de pelotas caras",
+   "voz": "Consecuencia del encarecimiento en bienes de primera necesidad"
+  },
+  {
+   "t": "09:00",
+   "imagen": "Productos de baja calidad por falta de competencia",
+   "voz": "Riesgo de monopolio o desmejora en productos nacionales protegidos"
+  },
+  {
+   "t": "09:30",
+   "imagen": "Alcaldes enfrentados y subsidios a artesanos locales",
+   "voz": "Guerra arancelaria versus medidas no arancelarias"
+  },
+  {
+   "t": "10:00",
+   "imagen": "Rey de Inglaterra y lana / Tío Sam industrial",
+   "voz": "Aranceles como protección histórica a industrias nacientes"
+  },
+  {
+   "t": "10:30",
+   "imagen": "Carrito de juguete desensamblándose con partes de varias ciudades",
+   "voz": "Cadenas de valor complejas en la economía globalizada actual"
+  },
+  {
+   "t": "11:00",
+   "imagen": "Globo terráqueo con cajas circulando entre continentes",
+   "voz": "Conclusión sobre la incertidumbre y debate entre economistas"
+  },
+  {
+   "t": "11:30",
+   "imagen": "Trump jactándose y chica mirándolo con escepticismo",
+   "voz": "Remate cómico con Trump posponiendo los aranceles"
+  },
+  {
+   "t": "12:00",
+   "imagen": "Créditos de patrocinadores y mecenas de Patreon",
+   "voz": "Agradecimientos y llamado a suscribirse"
+  }
+ ],
+ "no_procesado": "none",
+ "_meta": {
+  "video_id": "TPZWgu7ueMY",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=TPZWgu7ueMY",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=1022), ModalityTokens(modality='video', tokens=69065)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=70087 total_output_tokens=3970 total_thought_tokens=0 total_tokens=74057 total_tool_use_tokens=0",
+  "segundos": 68.5,
+  "fecha": "2026-10-13 04:55"
+ }
+}

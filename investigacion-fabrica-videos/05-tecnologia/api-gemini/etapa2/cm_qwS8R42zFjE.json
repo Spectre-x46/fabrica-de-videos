@@ -1,0 +1,396 @@
+{
+ "idioma_narracion": "es",
+ "gancho": {
+  "tipo": "pregunta personal al espectador",
+  "t_pregunta_titulo_dicha": "00:09",
+  "primeros_15s_que_pasa": "Se muestra un árbol genealógico animado mientras el narrador reflexiona sobre indagar de dónde venimos, culminando en el título de la pregunta y la entrada de una niña con lupa que cae al vacío hacia la cortinilla del canal.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "preguntas encadenadas",
+  "secciones": [
+   {
+    "desde": "00:15",
+    "hasta": "00:51",
+    "titulo_o_tema": "Registros históricos y apellidos",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:52",
+    "hasta": "02:13",
+    "titulo_o_tema": "Tests genéticos de ADN nuclear y dilución de ancestros",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:14",
+    "hasta": "03:37",
+    "titulo_o_tema": "ADN mitocondrial y linaje materno",
+    "rotulo_en_pantalla": "Haplogrupos de ADN mitocondrial"
+   },
+   {
+    "desde": "03:38",
+    "hasta": "04:35",
+    "titulo_o_tema": "Cromosoma Y y linaje paterno",
+    "rotulo_en_pantalla": "Haplogrupos del cromosoma Y"
+   },
+   {
+    "desde": "04:36",
+    "hasta": "05:03",
+    "titulo_o_tema": "Búsqueda de aventura y comidas nuevas (Gen DRD4)",
+    "rotulo_en_pantalla": "¿Te gusta probar nuevas comidas, viajar a lugares extraños y siempre estás en busca de una aventura?"
+   },
+   {
+    "desde": "05:04",
+    "hasta": "06:07",
+    "titulo_o_tema": "Tipo de cerumen y olor corporal (Gen ABCC11)",
+    "rotulo_en_pantalla": "¿Cómo es la cerilla o cerumen de tu oído? ¿Húmeda o seca?"
+   },
+   {
+    "desde": "06:08",
+    "hasta": "06:55",
+    "titulo_o_tema": "Tolerancia a la lactosa en la adultez",
+    "rotulo_en_pantalla": "¿Eres adulto y puedes tomar leche sin problema?"
+   },
+   {
+    "desde": "06:56",
+    "hasta": "07:22",
+    "titulo_o_tema": "Ausencia de muelas del juicio",
+    "rotulo_en_pantalla": "¿Te faltan muelas del juicio?"
+   },
+   {
+    "desde": "07:23",
+    "hasta": "07:47",
+    "titulo_o_tema": "Tipos y texturas de cabello en el mundo",
+    "rotulo_en_pantalla": "¿Cómo es tu cabello?"
+   },
+   {
+    "desde": "07:48",
+    "hasta": "07:54",
+    "titulo_o_tema": "Asma y riesgo de cáncer de mama en latinos",
+    "rotulo_en_pantalla": "¿Eres latino y tienes asma o riesgo de cáncer de mama?"
+   },
+   {
+    "desde": "07:55",
+    "hasta": "08:23",
+    "titulo_o_tema": "Enrojecimiento facial al consumir alcohol",
+    "rotulo_en_pantalla": "¿Si tomas alcohol te salen chapitas?"
+   },
+   {
+    "desde": "08:24",
+    "hasta": "08:35",
+    "titulo_o_tema": "Reflejo de estornudo por luz solar",
+    "rotulo_en_pantalla": "¿El Sol te hace estornudar?"
+   },
+   {
+    "desde": "08:36",
+    "hasta": "10:53",
+    "titulo_o_tema": "Limitaciones científicas, ambiente y el mito de las razas",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "10:54",
+    "hasta": "11:28",
+    "titulo_o_tema": "Conclusión y llamados a la acción",
+    "rotulo_en_pantalla": "literal"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "El video no cuenta con un único protagonista; emplea diversos personajes episódicos ilustrados representativos de cada rasgo o concepto.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Hombre amarillo con camisa blanca y pantalón azul (parodia de Homero Simpson)",
+   "rol": "cameo cómico sobre el padre ausente",
+   "apariciones": [
+    "01:14"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Conquistador español con armadura de pecho y casco morrión",
+   "rol": "representación de la imposición de apellidos en América",
+   "apariciones": [
+    "00:39"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Científico con bata blanca y anteojos",
+   "rol": "investigador analizando correlaciones genéticas",
+   "apariciones": [
+    "09:23",
+    "09:42"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "00:57",
+   "concepto": "Pruebas comerciales de ADN predictivas",
+   "metafora_u_objeto_cotidiano": "Bola de cristal de adivino",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "45 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "mapa",
+   "cifra grande",
+   "credito de foto"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:10",
+    "texto": "Cuál es tu origen Genético"
+   },
+   {
+    "t": "02:38",
+    "texto": "Haplogrupos de ADN mitocondrial"
+   },
+   {
+    "t": "05:08",
+    "texto": "Cerilla: Húmeda / Seca"
+   },
+   {
+    "t": "09:41",
+    "texto": "Correlación NO es causalidad."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:16",
+    "que": "Fotografía escaneada de registros parroquiales/civiles manuscritos antiguos de Guadalajara",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "01:13",
+    "cita": "A ese padre que se fue a la tienda hace 20 años..."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "01:15",
+    "que": "Homero Simpson retrocediendo hacia los arbustos al mencionar al padre ausente."
+   },
+   {
+    "t": "08:57",
+    "que": "Un fumador con sobrepeso le confirma con indiferencia a otro que se va a morir."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "10:54",
+  "tipo": [
+   "frase memorable",
+   "llamado a la accion",
+   "tarjeta de videos"
+  ],
+  "cita": "Al final, como lo dijimos en nuestro primer video, todos somos primos. Curiosamente.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculino",
+  "ppm_estimado": 145,
+  "tono": "didáctico, dinámico y ameno",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "00:40",
+    "que": "Imitación enfática y autoritaria del conquistador"
+   },
+   {
+    "t": "02:13",
+    "que": "Tono agudo y presumido simulando hebra de ADN noble"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 65,
+  "cortes_por_minuto": 5.7,
+  "transiciones_tipicas": [
+   "corte seco",
+   "barrido",
+   "zoom"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "variada con predominio de tonos fríos, cian, azul marino y acentos amarillos/naranjas",
+  "fondo_tipico": "patrón hexagonal claro y pantallas digitales de laboratorio",
+  "personajes_dibujados": true,
+  "camara": "fija",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:12",
+    "que": "efecto de quién o deslizamiento rápido",
+    "con_que_imagen": "caída de la niña con lupa"
+   },
+   {
+    "t": "01:21",
+    "que": "graznido o sonido cómico",
+    "con_que_imagen": "pájaro saliendo del arbusto tras Homero"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "11:28",
+    "caracter": "acústica alegre y rítmica educativa con ukelele/guitarra",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Presentación de árboles genealógicos y título",
+   "voz": "¿De dónde venimos y cuál es tu origen genético?"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Mapas de España y conquista en América",
+   "voz": "La dificultad de rastrear antepasados mediante registros y apellidos"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Bola de cristal de ADN y rasgos de salud",
+   "voz": "Qué información proporcionan los tests comerciales de ADN"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Célula, núcleo y mitocondrias",
+   "voz": "Cómo se extrae el genoma a partir de la saliva"
+  },
+  {
+   "t": "02:00",
+   "imagen": "Árbol genealógico con porcentajes de dilución genética",
+   "voz": "Pérdida del porcentaje de ADN con las generaciones sucesivas"
+  },
+  {
+   "t": "02:30",
+   "imagen": "Esquema de mitocondria y mapa de haplogrupos maternos",
+   "voz": "Transmisión matrilineal del ADN mitocondrial y la Eva mitocondrial"
+  },
+  {
+   "t": "03:00",
+   "imagen": "Copias de ADN dentro de la mitocondria y mutaciones",
+   "voz": "Alta tasa de mutación en las mitocondrias"
+  },
+  {
+   "t": "03:30",
+   "imagen": "Mapa de rutas migratorias del cromosoma Y",
+   "voz": "Rastreo del linaje paterno mediante el cromosoma Y"
+  },
+  {
+   "t": "04:00",
+   "imagen": "Comparación cariotipo XX vs XY",
+   "voz": "Opciones para analizar el linaje paterno en personas de sexo biológico femenino"
+  },
+  {
+   "t": "04:30",
+   "imagen": "Pregunta sobre gusto por la aventura y nómadas",
+   "voz": "Asociación del gen DRD4 con búsqueda de novedades"
+  },
+  {
+   "t": "05:00",
+   "imagen": "Pregunta de cerilla de oído y mapa mundial",
+   "voz": "Distribución geográfica de cerumen seco versus húmedo"
+  },
+  {
+   "t": "05:30",
+   "imagen": "Gen ABCC11 y glándulas sudoríparas",
+   "voz": "Vínculo genético entre el tipo de cerilla y el olor corporal"
+  },
+  {
+   "t": "06:00",
+   "imagen": "Turistas y desodorantes en Asia",
+   "voz": "Diferencias culturales y genéticas sobre el sudor"
+  },
+  {
+   "t": "06:30",
+   "imagen": "Consumo de leche en el pasado y mapa de tolerancia",
+   "voz": "Evolución y selección natural de la tolerancia a la lactosa"
+  },
+  {
+   "t": "07:00",
+   "imagen": "Mapa migratorio y porcentajes de muelas del juicio",
+   "voz": "Fósiles antiguos y poblaciones sin terceros molares"
+  },
+  {
+   "t": "07:30",
+   "imagen": "Evolución de texturas y colores de cabello",
+   "voz": "Adaptación del cabello según regiones geográficas y climas"
+  },
+  {
+   "t": "08:00",
+   "imagen": "Hombre enrojecido bebiendo cerveza",
+   "voz": "Deficiencia enzimática para metabolizar el acetaldehído"
+  },
+  {
+   "t": "08:30",
+   "imagen": "Mujer estornudando frente al sol",
+   "voz": "Herencia del reflejo de estornudo fótico"
+  },
+  {
+   "t": "09:00",
+   "imagen": "Hombre alarmado leyendo resultados clínicos",
+   "voz": "Importancia del ambiente frente a la sola predisposición genética"
+  },
+  {
+   "t": "09:30",
+   "imagen": "Científico comparando sujetos con olores fuertes",
+   "voz": "Diferencia entre correlación estadística y causalidad genética"
+  },
+  {
+   "t": "10:00",
+   "imagen": "Bases de datos informáticas y mapas genéticos",
+   "voz": "Sesgo en bases de datos comerciales según poblaciones analizadas"
+  },
+  {
+   "t": "10:30",
+   "imagen": "Sujeto leyendo informe que desmonta el concepto de razas",
+   "voz": "La genética no sustenta divisiones raciales biológicas"
+  },
+  {
+   "t": "11:00",
+   "imagen": "Grupo multicultural unido y pantalla final con suscripción",
+   "voz": "Todos compartimos un origen común: todos somos primos"
+  }
+ ],
+ "no_procesado": "ninguno",
+ "_meta": {
+  "video_id": "qwS8R42zFjE",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=qwS8R42zFjE",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=62621), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=63643 total_output_tokens=3376 total_thought_tokens=913 total_tokens=67932 total_tool_use_tokens=0",
+  "segundos": 175.5,
+  "fecha": "2026-10-13 04:52"
+ }
+}

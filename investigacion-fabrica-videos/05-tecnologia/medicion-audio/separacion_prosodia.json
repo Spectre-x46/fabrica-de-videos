@@ -1,0 +1,307 @@
+{
+ "nivel_medio_db": {
+  "voz(stem)": -34.8,
+  "atmosfera(stem)": -30.3
+ },
+ "umbral_pausa_db": -48.7,
+ "pausas_voz_stem_>=0.6s": [],
+ "eventos_en_stem_atmosfera_>8dB": [
+  {
+   "t": "0:11.40",
+   "+dB": 8.3
+  },
+  {
+   "t": "0:23.80",
+   "+dB": 9.1
+  },
+  {
+   "t": "0:36.10",
+   "+dB": 9.4
+  },
+  {
+   "t": "2:00.60",
+   "+dB": 8.0
+  },
+  {
+   "t": "2:14.70",
+   "+dB": 8.8
+  },
+  {
+   "t": "2:28.10",
+   "+dB": 8.1
+  },
+  {
+   "t": "2:28.80",
+   "+dB": 10.2
+  },
+  {
+   "t": "2:29.80",
+   "+dB": 10.1
+  }
+ ],
+ "atmo_1:04-1:06": {
+  "max_db": -22.1,
+  "mediana_contexto_db": -28.9
+ },
+ "atmo_1:17-1:19": {
+  "max_db": -22.9,
+  "mediana_contexto_db": -28.7
+ },
+ "atmo_2:06-2:07": {
+  "max_db": -23.2,
+  "mediana_contexto_db": -28.4
+ },
+ "atmo_2:09-2:10": {
+  "max_db": -20.9,
+  "mediana_contexto_db": -28.1
+ },
+ "f0_Hz": {
+  "mediana": 168.7,
+  "p10": 127.9,
+  "p90": 263.2,
+  "rango_p10_p90_semitonos": 12.5,
+  "fraccion_sonora": 0.58
+ },
+ "prosodia_por_linea": [
+  {
+   "t": "0:00.10",
+   "media_st": -0.1,
+   "pend_final_st": 10.7,
+   "rango_st": 18.9,
+   "texto": "¿Por que los planeas son redondos y giran?"
+  },
+  {
+   "t": "0:03.20",
+   "media_st": 1.7,
+   "pend_final_st": -6.7,
+   "rango_st": 20.3,
+   "texto": "La Tierra, al igual que todos los planetas que conocemos, ti"
+  },
+  {
+   "t": "0:08.60",
+   "media_st": -3.0,
+   "pend_final_st": 12.0,
+   "rango_st": 18.4,
+   "texto": "ninguno es un cubo o un tetraedro."
+  },
+  {
+   "t": "0:11.50",
+   "media_st": 2.0,
+   "pend_final_st": -3.9,
+   "rango_st": 19.4,
+   "texto": "Esto sucede porque la gravedad tiende a jalar todo el materi"
+  },
+  {
+   "t": "0:17.70",
+   "media_st": -0.8,
+   "pend_final_st": 6.1,
+   "rango_st": 20.7,
+   "texto": "modo de que toda la masa esté lo más cerca posible del centr"
+  },
+  {
+   "t": "0:24.20",
+   "media_st": -1.8,
+   "pend_final_st": 3.5,
+   "rango_st": 9.8,
+   "texto": "Un efecto similar se puede ver en la manera en la que el agu"
+  },
+  {
+   "t": "0:28.10",
+   "media_st": -1.9,
+   "pend_final_st": -2.4,
+   "rango_st": 15.4,
+   "texto": "encuentra en el espacio exterior, o cuando haces burbujas de"
+  },
+  {
+   "t": "0:32.60",
+   "media_st": -2.2,
+   "pend_final_st": 8.3,
+   "rango_st": 14.7,
+   "texto": "lo que las atrae hacia el centro no es la gravedad, sino otr"
+  },
+  {
+   "t": "0:39.00",
+   "media_st": 0.5,
+   "pend_final_st": 0.6,
+   "rango_st": 22.2,
+   "texto": "En el caso de los planetas, como la Tierra, este proceso se "
+  },
+  {
+   "t": "0:44.90",
+   "media_st": -0.7,
+   "pend_final_st": 0.1,
+   "rango_st": 22.6,
+   "texto": "y es el que hace que las montañas tengan un límite de altura"
+  },
+  {
+   "t": "0:49.60",
+   "media_st": -3.9,
+   "pend_final_st": -1.6,
+   "rango_st": 23.7,
+   "texto": "demasiado altos o se caen o empujan a los demás."
+  },
+  {
+   "t": "0:53.20",
+   "media_st": 1.8,
+   "pend_final_st": 6.1,
+   "rango_st": 21.5,
+   "texto": "En el caso de los asteroides, mucho más pequeños, la fuerza "
+  },
+  {
+   "t": "0:58.50",
+   "media_st": 1.5,
+   "pend_final_st": -12.5,
+   "rango_st": 24.7,
+   "texto": "hay ajuste y pueden tener la forma que se les antoje (Mira, "
+  },
+  {
+   "t": "1:03.10",
+   "media_st": 4.1,
+   "pend_final_st": 14.8,
+   "rango_st": 15.7,
+   "texto": "Como este que tiene forma de pepino."
+  },
+  {
+   "t": "1:05.00",
+   "media_st": 3.7,
+   "pend_final_st": -12.6,
+   "rango_st": 17.6,
+   "texto": "Y ¿por qué todos los planetas giran?"
+  },
+  {
+   "t": "1:07.80",
+   "media_st": 0.7,
+   "pend_final_st": 5.8,
+   "rango_st": 15.5,
+   "texto": "Hace unos 4 mil quinientos millones de años no existía el Si"
+  },
+  {
+   "t": "1:13.30",
+   "media_st": 1.8,
+   "pend_final_st": -0.1,
+   "rango_st": 16.6,
+   "texto": "de gas y polvo, con algunas partes más densas que otras."
+  },
+  {
+   "t": "1:17.30",
+   "media_st": -3.7,
+   "pend_final_st": 8.7,
+   "rango_st": 14.1,
+   "texto": "Por efecto de la gravedad, los fragmentos empezaron a agrupa"
+  },
+  {
+   "t": "1:21.90",
+   "media_st": 0.8,
+   "pend_final_st": 10.2,
+   "rango_st": 13.8,
+   "texto": "siguiendo trayectorias geodésicas."
+  },
+  {
+   "t": "1:24.00",
+   "media_st": 0.4,
+   "pend_final_st": -3.4,
+   "rango_st": 21.2,
+   "texto": "Así, la nube empezó a girar cada vez más rápido (como cuando"
+  },
+  {
+   "t": "1:29.00",
+   "media_st": -2.5,
+   "pend_final_st": 2.8,
+   "rango_st": 12.9,
+   "texto": "encoge los brazos y aumenta su velocidad)."
+  },
+  {
+   "t": "1:31.70",
+   "media_st": 1.0,
+   "pend_final_st": 5.9,
+   "rango_st": 21.5,
+   "texto": "La velocidad aumentó tanto que la nube formó un disco ¡Como "
+  },
+  {
+   "t": "1:37.00",
+   "media_st": 2.0,
+   "pend_final_st": -3.4,
+   "rango_st": 15.3,
+   "texto": "Poco a poco, las partes más densas comenzaron a concentrarse"
+  },
+  {
+   "t": "1:43.30",
+   "media_st": -0.0,
+   "pend_final_st": -8.8,
+   "rango_st": 13.0,
+   "texto": "rotando debido a un fenómeno llamado “conservación del momen"
+  },
+  {
+   "t": "1:47.30",
+   "media_st": 2.3,
+   "pend_final_st": -2.7,
+   "rango_st": 9.5,
+   "texto": "A nosotros nos recuerda la manera en que se forman los hurac"
+  },
+  {
+   "t": "1:48.30",
+   "media_st": -1.8,
+   "pend_final_st": 13.3,
+   "rango_st": 21.6,
+   "texto": "Por eso todos los planetas del Sistema Solar giran en la mis"
+  },
+  {
+   "t": "1:53.40",
+   "media_st": -2.7,
+   "pend_final_st": -1.0,
+   "rango_st": 14.7,
+   "texto": "de las manecillas del reloj si se ve desde el norte."
+  },
+  {
+   "t": "1:56.60",
+   "media_st": 4.2,
+   "pend_final_st": -11.5,
+   "rango_st": 17.9,
+   "texto": "Excepto Venus, que gira en sentido contrario, y Urano, que s"
+  },
+  {
+   "t": "2:02.40",
+   "media_st": -1.1,
+   "pend_final_st": -12.1,
+   "rango_st": 24.0,
+   "texto": "perpendicular a la eclíptica, probablemente porque recibiero"
+  },
+  {
+   "t": "2:07.30",
+   "media_st": -0.0,
+   "pend_final_st": -4.5,
+   "rango_st": 10.3,
+   "texto": "voltearon de cabeza y de lado, respectivamente."
+  },
+  {
+   "t": "2:10.60",
+   "media_st": -1.3,
+   "pend_final_st": -0.7,
+   "rango_st": 14.4,
+   "texto": "En el caso de Venus podría ser un planeta que venía de paso "
+  },
+  {
+   "t": "2:14.40",
+   "media_st": 4.0,
+   "pend_final_st": 8.3,
+   "rango_st": 12.7,
+   "texto": "al Sol, decidió quedarse ¡Curiosamente!"
+  },
+  {
+   "t": "2:17.10",
+   "media_st": 1.1,
+   "pend_final_st": 6.3,
+   "rango_st": 20.4,
+   "texto": "Te invitamos a ver nuestros videos sobre la gravedad y sobre"
+  },
+  {
+   "t": "2:22.70",
+   "media_st": 11.1,
+   "pend_final_st": -1.1,
+   "rango_st": 22.0,
+   "texto": "¡Y a suscribirte a nuestro canal!"
+  }
+ ],
+ "silabas_aprox": 793,
+ "silabas_por_s_sobre_voz_sonora": 8.83
+}

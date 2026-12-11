@@ -1,0 +1,132 @@
+# Configuración del motor (la lee guionista/config.py con tomllib).
+# Rutas relativas a la raíz del repo. Cambiar el modelo o el backend de una etapa no toca código.
+# Modelos: siempre ALIAS de Claude Code (opus, sonnet), nunca IDs completos.
+
+[cache]
+dir = ".cache-guionista"
+
+[reintentos]
+# Reintentos ante ErrorReintentable, además del primer intento; espera = espera_inicial_s * 2**n.
+intentos = 2
+espera_inicial_s = 2.0
+
+[backends.falso]
+# Respuestas deterministas para pruebas y Verify: <dir>/<etapa>.json (un arreglo JSON).
+dir = "fabrica/guionista/tests/fixtures/respuestas"
+
+[backends.claude-code]
+comando = ["claude"]
+timeout_s = 900
+
+[backends.openai-compatible]
+# Ollama local por defecto. Para OpenAI, Gemini u OpenRouter cambia base_url y exporta la clave
+# en la variable que nombra api_key_env. Este backend exige --modelo (o la clave modelo aquí).
+base_url = "http://localhost:11434/v1"
+api_key_env = "GUIONISTA_API_KEY"
+timeout_s = 900
+
+[etapas.biblia]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 8000
+
+[etapas.hitos]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 4000
+
+[etapas.escaleta]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 12000
+
+[etapas.aperturas]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 4000
+
+[etapas.variantes]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 6000
+
+[etapas.juez_seleccion]
+backend = "claude-code"
+modelo = "sonnet"
+max_tokens = 4000
+
+[etapas.escena]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 6000
+
+[etapas.juez_rubrica]
+backend = "claude-code"
+modelo = "sonnet"
+max_tokens = 4000
+
+[etapas.juez_hechos]
+backend = "claude-code"
+modelo = "sonnet"
+max_tokens = 4000
+
+[etapas.reparar_escaleta]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 12000
+
+[etapas.reparar_ficha]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 4000
+
+[etapas.reparar_escena]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 6000
+
+[etapas.reparar_bloque]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 2000
+
+[etapas.relato]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 8000
+
+[etapas.esqueleto]
+# La forma de un video de referencia (relato --referencia); mismo modelo que el relato.
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 4000
+
+[etapas.reparar_relato]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 8000
+
+[etapas.cortos]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 8000
+
+[etapas.reparar_cortos]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 8000
+
+[etapas.premisas]
+backend = "claude-code"
+modelo = "opus"
+max_tokens = 8000
+
+[etapas.diagnostico]
+backend = "claude-code"
+modelo = "sonnet"
+max_tokens = 256
+
+[evaluacion]
+tolerancia = 0.3
+casos = "fabrica/guionista/evals/casos.toml"
+linea_base = "fabrica/guionista/evals/linea-base.json"

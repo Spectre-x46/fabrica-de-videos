@@ -1,0 +1,269 @@
+{
+  "cortes": [
+    {
+      "t": "00:02.8",
+      "descripcion": "Corte entre el título introductorio con Tierra dibujada y la Tierra rotando en el centro",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:05.0",
+      "descripcion": "Corte/transición de la Tierra dibujada a modelo esférico 3D con textura realista",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:11.2",
+      "descripcion": "Corte de la Tierra geométrica a fondo negro con fragmentos rocosos dispersos",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:23.2",
+      "descripcion": "Aparición del recuadro con metraje real de la NASA mostrando gotas de agua flotando",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:38.5",
+      "descripcion": "Cierre del recuadro de video y regreso a animación de agregación rocosa",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:44.8",
+      "descripcion": "Corte a esquema de sección montañosa para explicar el ajuste isostático",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:52.5",
+      "descripcion": "Corte a fondo negro con asteroides irregulares en el espacio",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:58.8",
+      "descripcion": "Aparición del asteroide alargado Oumuamua en el espacio",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:02.0",
+      "descripcion": "Corte a imagen detallada de asteroide con forma irregular (Itokawa)",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:04.8",
+      "descripcion": "Corte a la ilustración de la Tierra dibujada rotando sobre fondo negro",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "transiciones": [
+    {
+      "t": "00:02.8",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:05.0",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:11.2",
+      "tipo": "fundido",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:23.2",
+      "tipo": "zoom",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:38.5",
+      "tipo": "zoom",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:44.8",
+      "tipo": "fundido",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:52.5",
+      "tipo": "fundido",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:02.0",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:04.8",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:07.2",
+      "tipo": "otro",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "sfx": [
+    {
+      "t": "00:08.0",
+      "sonido": "Efecto cómico de deformación elástica / 'boing'",
+      "imagen": "La Tierra esférica se deforma repentinamente en un cubo",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:09.6",
+      "sonido": "Whoosh metálico / chasquido rápido",
+      "imagen": "El cubo se transforma en un tetraedro",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:11.8",
+      "sonido": "Ruidos de impactos rocosos y deslizamiento de escombros",
+      "imagen": "Fragmentos y rocas se agrupan en el espacio por gravedad",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:48.8",
+      "sonido": "Deslizamiento de piedras rodando",
+      "imagen": "Rocas caen por la ladera de la montaña empinada",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "musica": [
+    {
+      "desde": "00:00",
+      "hasta": "01:10",
+      "caracter": "Tempo medio, sintetizadores lúdicos, percusión electrónica suave, carácter divulgativo y curioso",
+      "volumen": "bajo narración",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "narracion": {
+    "voz": "Masculina, tono didáctico, entusiasta y amigable en español latinoamericano neutro",
+    "wpm_estimado": 140,
+    "pausas_mayores_1s": [
+      {
+        "desde": "00:02.0",
+        "hasta": "00:03.2"
+      },
+      {
+        "desde": "01:04.2",
+        "hasta": "01:05.4"
+      }
+    ],
+    "cambios_entonacion": [
+      {
+        "t": "00:00.0",
+        "tipo": "pregunta",
+        "cita": "¿Por qué los planetas son redondos y giran?"
+      },
+      {
+        "t": "01:00.8",
+        "tipo": "chiste",
+        "cita": "¡Mira qué a gusto!"
+      },
+      {
+        "t": "01:02.5",
+        "tipo": "acotación",
+        "cita": "...como este, que tiene forma de pepino."
+      },
+      {
+        "t": "01:04.8",
+        "tipo": "pregunta",
+        "cita": "¿Y por qué todos los planetas giran?"
+      }
+    ]
+  },
+  "sincronizacion": [
+    {
+      "t": "00:08.0",
+      "palabra": "cubo",
+      "evento_visual_o_sonoro": "La esfera terrestre se convierte en un cubo 3D",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:09.8",
+      "palabra": "tetraedro",
+      "evento_visual_o_sonoro": "El cubo se transforma en una pirámide tetraédrica",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:22.0",
+      "palabra": "esfera",
+      "evento_visual_o_sonoro": "El cúmulo de rocas se compacta en una esfera",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:36.5",
+      "palabra": "superficial",
+      "evento_visual_o_sonoro": "Aparece el rótulo de texto 'Tensión superficial'",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:42.5",
+      "palabra": "ajuste",
+      "evento_visual_o_sonoro": "Aparece el rótulo de texto 'Ajuste isostático'",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "texto_en_pantalla": [
+    {
+      "t": "00:00.5",
+      "texto": "¿Por qué los planetas son redondos y giran?",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:24.0",
+      "texto": "Video: Nasa https://archive.org/details/NASA-Ultra-High-Definition",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:36.0",
+      "texto": "Tensión superficial",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:42.0",
+      "texto": "Ajuste isostático",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:58.8",
+      "texto": "Asteroide interestelar Oumuamua / Representación artística / NASA",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "movimiento": [
+    {
+      "t": "00:03.0",
+      "tipo": "rotación axial continua",
+      "ejemplo": "La esfera de la Tierra gira sobre su propio eje",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:12.0",
+      "tipo": "atracción centrípeta",
+      "ejemplo": "Rocas y asteroides convergen hacia el punto gravitatorio central",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:24.0",
+      "tipo": "flotación y oscilación",
+      "ejemplo": "Gota de agua líquida oscilando libremente en microgravedad",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:49.0",
+      "tipo": "desprendimiento por gravedad",
+      "ejemplo": "Piedra rueda hacia abajo por la pendiente empinada",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "no_procesado": "ninguno",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "fps": 2.0,
+    "url": "https://www.youtube.com/watch?v=cO7FrGZed5w",
+    "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=383), ModalityTokens(modality='video', tokens=10991)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=11374 total_output_tokens=1800 total_thought_tokens=1101 total_tokens=14275 total_tool_use_tokens=0"
+  }
+}

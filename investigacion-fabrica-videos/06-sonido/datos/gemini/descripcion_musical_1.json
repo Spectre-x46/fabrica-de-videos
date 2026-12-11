@@ -1,0 +1,263 @@
+{
+  "extractos": {
+    "planetas_atmo_0030-0130": {
+      "instrumentos_seguros": [
+        "cuerdas pizzicato",
+        "guitarra acústica",
+        "percusión ligera (reloj/clicks)",
+        "bajo acústico"
+      ],
+      "instrumentos_posibles": [
+        "glockenspiel",
+        "sintetizador pluck"
+      ],
+      "textura": "mixta (arpegios y patrones rítmicos en staccato con acentos)",
+      "armonia": "progresión activa; modo mayor; consonante; tono ligero y pedagógico",
+      "movimiento_melodico": "motivo breve; figuras staccato en registro medio y agudo",
+      "dinamica": "plana (con fluctuaciones artificiales por ducking vocal)",
+      "pulso": "pulso claro, ~118 bpm",
+      "espacio": "reverb corta; estéreo percibido",
+      "sensacion": [
+        "curioso",
+        "didáctico",
+        "lúdico",
+        "ágil",
+        "liviano"
+      ],
+      "artefactos_separacion": "burbujeo espectral (phasing), caídas de volumen sincronizadas con la locución y restos de formantes vocales",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 25,
+          "que": "acentuación rítmica y transición a siguiente compás"
+        },
+        {
+          "t_aprox_s": 42,
+          "que": "reiteración temática en cuerdas staccato"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "planetas_atmo_cierre": {
+      "instrumentos_seguros": [
+        "sección de metales (brass)",
+        "bajo eléctrico",
+        "batería acústica",
+        "guitarra eléctrica"
+      ],
+      "instrumentos_posibles": [
+        "teclado/sintetizador"
+      ],
+      "textura": "mixta (lecho residual tenue los primeros 10s, seguido de tema funk/rock completo con metales y ritmo)",
+      "armonia": "progresión activa; modo mayor; consonante; brillante y resolutiva",
+      "movimiento_melodico": "melodía clara; fanfarria y riffs enérgicos de viento en registro medio-agudo desde 00:11",
+      "dinamica": "cambios por bloques; fondo residual bajo y entrada contundente en 00:11",
+      "pulso": "pulso claro, ~115 bpm (a partir de 00:11)",
+      "espacio": "reverb corta a media; estéreo amplio y definido",
+      "sensacion": [
+        "enérgico",
+        "resolutivo",
+        "festivo",
+        "conclusivo",
+        "brillante"
+      ],
+      "artefactos_separacion": "restos de voz filtrada y huecos en los primeros 10 segundos antes del jingle",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 11,
+          "que": "golpe de inicio del jingle de cierre institucional"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "cristiada_atmo_0100-0200": {
+      "instrumentos_seguros": [
+        "guitarra acústica (fingerpicking)",
+        "violonchelo/cuerdas frotadas"
+      ],
+      "instrumentos_posibles": [
+        "viola",
+        "contrabajo"
+      ],
+      "textura": "melodía con acompañamiento (arpegios fluidos de guitarra y línea expresiva de cuerdas graves)",
+      "armonia": "progresión lenta; modo menor; consonante; melancólica y solemne",
+      "movimiento_melodico": "melodía clara; línea lírica y pausada en el violonchelo en registro tenor/grave",
+      "dinamica": "swells (oleadas expresivas en el arco del violonchelo)",
+      "pulso": "pulso claro, ~72 bpm (métrica ternaria/subdividida fluida)",
+      "espacio": "reverb media a larga; estéreo percibido amplio",
+      "sensacion": [
+        "melancólico",
+        "solemne",
+        "reflexivo",
+        "histórico",
+        "sobrio",
+        "dramático"
+      ],
+      "artefactos_separacion": "modulación de fase en la resonancia de la guitarra y atenuaciones espectrales en momentos de voz fuerte",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 15,
+          "que": "entrada melódica de frase en violonchelo"
+        },
+        {
+          "t_aprox_s": 45,
+          "que": "intensificación del fraseo de cuerdas"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "cristiada_atmo_1140-1240": {
+      "instrumentos_seguros": [
+        "guitarra acústica (fingerpicking)",
+        "violonchelo/cuerdas frotadas"
+      ],
+      "instrumentos_posibles": [
+        "piano sutil",
+        "contrabajo"
+      ],
+      "textura": "arpegios con colchón sostenido",
+      "armonia": "progresión lenta; modo menor; consonante; meditativa y luctuosa",
+      "movimiento_melodico": "motivo breve; notas largas descendentes y pedal armónico",
+      "dinamica": "plana con leves swells",
+      "pulso": "pulso claro, ~70-72 bpm",
+      "espacio": "reverb media a larga; estéreo percibido",
+      "sensacion": [
+        "íntimo",
+        "triste",
+        "nostálgico",
+        "pesumbroso",
+        "austero"
+      ],
+      "artefactos_separacion": "leves oscilaciones tímbricas en las cuerdas y pérdida momentánea de transitorios de guitarra",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 25,
+          "que": "resolución armónica sutil en registro grave"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "cristiada_atmo_cierre": {
+      "instrumentos_seguros": [
+        "campanas tubulares/iglesia",
+        "sección de metales",
+        "bajo eléctrico",
+        "batería acústica",
+        "guitarra eléctrica"
+      ],
+      "instrumentos_posibles": [
+        "órgano",
+        "teclado"
+      ],
+      "textura": "mixta (toques aislados de campanas y fondo tenue, seguidos del jingle enérgico de cierre en 00:11)",
+      "armonia": "cambio radical; inicio sombrío/disonante que transiciona a mayor funcional y enérgico en 00:11",
+      "movimiento_melodico": "melodía clara de metales en el jingle a partir de 00:11",
+      "dinamica": "cambios por bloques; comienzo suspendido y salto abrupto de nivel en 00:11",
+      "pulso": "sin pulso claro inicial; pulso claro en ~115 bpm desde 00:11",
+      "espacio": "reverb larga en campanas; reverb corta y directa en el jingle final",
+      "sensacion": [
+        "conclusivo",
+        "contrastante",
+        "solemne al inicio",
+        "enérgico al final"
+      ],
+      "artefactos_separacion": "siseos y residuos espectrales de voz en los primeros 10 segundos",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 1,
+          "que": "toque resonante de campana de iglesia"
+        },
+        {
+          "t_aprox_s": 11,
+          "que": "entrada del tema/jingle instrumental de cierre"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "planetas_mix_0030-0130": {
+      "instrumentos_seguros": [
+        "voz en off",
+        "cuerdas pizzicato",
+        "guitarra acústica",
+        "percusión ligera (reloj/clicks)",
+        "bajo acústico"
+      ],
+      "instrumentos_posibles": [
+        "glockenspiel"
+      ],
+      "textura": "mixta (narración en primer plano sobre base rítmica de pizzicatos y percusión staccato)",
+      "armonia": "progresión activa; modo mayor; consonante; luminosa y pedagógica",
+      "movimiento_melodico": "motivo breve staccato en la música de fondo",
+      "dinamica": "plana (mezcla masterizada para divulgación con locución dominante)",
+      "pulso": "pulso claro, ~118 bpm",
+      "espacio": "locución seca y central; música en estéreo con reverb corta",
+      "sensacion": [
+        "didáctico",
+        "accesible",
+        "curioso",
+        "dinámico",
+        "científico"
+      ],
+      "artefactos_separacion": "ninguno (mezcla original)",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 0,
+          "que": "narración constante de divulgación sobre astrofísica y gravedad"
+        }
+      ],
+      "certeza_global": "alta"
+    },
+    "cristiada_mix_0100-0200": {
+      "instrumentos_seguros": [
+        "voz en off",
+        "guitarra acústica (fingerpicking)",
+        "violonchelo/cuerdas frotadas"
+      ],
+      "instrumentos_posibles": [
+        "contrabajo"
+      ],
+      "textura": "melodía con acompañamiento (locución histórica sobre arpegios y colchón de cuerdas)",
+      "armonia": "progresión lenta; modo menor; consonante con tensión emocional",
+      "movimiento_melodico": "melodía lírica secundaria en violonchelo por debajo del relato",
+      "dinamica": "plana con respiraciones naturales (compresión broadcast estándar)",
+      "pulso": "pulso claro, ~72 bpm",
+      "espacio": "locución frontal seca; música con reverberación ambiental media",
+      "sensacion": [
+        "histórico",
+        "dramático",
+        "narrativo",
+        "serio",
+        "reflexivo"
+      ],
+      "artefactos_separacion": "ninguno (mezcla original)",
+      "sfx_o_eventos": [
+        {
+          "t_aprox_s": 0,
+          "que": "narración histórica sobre el conflicto religioso y estatal en México"
+        }
+      ],
+      "certeza_global": "alta"
+    }
+  },
+  "comparacion": {
+    "misma_pieza_musical": "no (salvo el jingle de cierre). Se identifican dos bandas sonoras completamente distintas para cada documental: 'planetas' usa un tema staccato y juguetón, mientras que los extractos de 'cristiada' (0100-0200 y 1140-1240) corresponden a una misma composición melancólica de cámara. Ambos videos terminan con el mismo jingle funk/rock en 'cierre'.",
+    "misma_instrumentacion": "Diferente en el fondo documental: 'planetas' utiliza pizzicatos, percusión tipo reloj y glockenspiel; 'cristiada' emplea arpegios de guitarra acústica y violonchelo con arco. Idéntica en los compases finales del jingle de cierre (metales, bajo, guitarra eléctrica y batería).",
+    "misma_estetica": "Completamente divergente: 'planetas' encarna la estética de divulgación científica ligera, lúdica y ágil; 'cristiada' representa el documental histórico solemne, trágico e intimista.",
+    "diferencias_principales": "Tempo (~118 bpm vs ~72 bpm), modo armónico (mayor/brillante vs menor/nostálgico) y articulación (staccato percusivo vs legato y arpegios sostenidos).",
+    "parecido_con_neoclasico_ambient": "'cristiada' encaja con gran fidelidad en la estética 'neoclassical/folk ambient underscore' gracias a sus arpegios introspectivos de guitarra acústica y notas sostenidas y expresivas de violonchelo con amplia reverberación. Por el contrario, 'planetas' se aleja radicalmente al tratarse de un 'pizzicato explainer track' rítmico y luminoso."
+  },
+  "descripcion_para_buscar_o_generar": "An introspective and somber neoclassical documentary bed led by delicate acoustic guitar fingerpicking and warm, expressive cello swells. Slow-paced, melancholic, and deeply reflective, providing subtle emotional gravitas and cinematic space for historical storytelling.",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "extractos": [
+      "planetas_atmo_0030-0130=planetas_atmo_0030-0130.mp3",
+      "planetas_atmo_cierre=planetas_atmo_cierre.mp3",
+      "cristiada_atmo_0100-0200=cristiada_atmo_0100-0200.mp3",
+      "cristiada_atmo_1140-1240=cristiada_atmo_1140-1240.mp3",
+      "cristiada_atmo_cierre=cristiada_atmo_cierre.mp3",
+      "planetas_mix_0030-0130=planetas_mix_0030-0130.mp3",
+      "cristiada_mix_0100-0200=cristiada_mix_0100-0200.mp3"
+    ],
+    "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=829), ModalityTokens(modality='audio', tokens=8647)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=9476 total_output_tokens=2942 total_thought_tokens=4700 total_tokens=17118 total_tool_use_tokens=0",
+    "fecha": "2026-10-13 04:10"
+  }
+}

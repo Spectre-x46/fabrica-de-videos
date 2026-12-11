@@ -1,0 +1,104 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "escena narrativa",
+  "t_pregunta_titulo_dicha": "no (el título no es pregunta; el tema, la hija de Edipo, se nombra en 00:06)",
+  "primeros_15s_que_pasa": "00:00 logo TED-Ed; 00:05 epígrafe en texto gris sobre blanco: \"What things I suffer, and at what men's hands, Because I would not transgress the laws of heaven.\" - Sophocles, Antigone. Desde 00:06 la voz abre in medias res: \"The gods watched as Oedipus' daughter, Antigone, stole out of the palace in Thebes the morning after a devastating battle.\" El fotograma 00:15 muestra la fachada nocturna del palacio con columnas, antorchas y la puerta entreabierta, con una figura roja asomando a la izquierda.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "relato lineal",
+  "secciones": [
+   {"desde": "00:00", "hasta": "00:06", "titulo_o_tema": "Logo y epígrafe de Sófocles", "rotulo_en_pantalla": "\"What things I suffer, and at what men's hands, Because I would not transgress the laws of heaven.\""},
+   {"desde": "00:06", "hasta": "00:25", "titulo_o_tema": "In medias res: Antígona sale del palacio en una misión peligrosa", "rotulo_en_pantalla": "no"},
+   {"desde": "00:25", "hasta": "01:13", "titulo_o_tema": "Antecedentes: exilio de Edipo, guerra entre Eteocles y Polinices, edicto de Creonte que prohíbe enterrar a Polinices", "rotulo_en_pantalla": "no"},
+   {"desde": "01:13", "hasta": "01:50", "titulo_o_tema": "Antígona revela su plan a Ismene, que se niega; ley divina frente a ley de Creonte", "rotulo_en_pantalla": "no"},
+   {"desde": "01:50", "hasta": "02:39", "titulo_o_tema": "Dos entierros; tormenta de polvo; los guardias descubren que la culpable es la princesa", "rotulo_en_pantalla": "no"},
+   {"desde": "02:39", "hasta": "03:38", "titulo_o_tema": "Juicio ante Creonte: Ismene se autoinculpa, Hemón suplica, condena a la cueva subterránea", "rotulo_en_pantalla": "no"},
+   {"desde": "03:38", "hasta": "04:06", "titulo_o_tema": "Profecía de Tiresias; Creonte cede demasiado tarde", "rotulo_en_pantalla": "no"},
+   {"desde": "04:06", "hasta": "05:12", "titulo_o_tema": "Catástrofe: muerte de Antígona, suicidio de Hemón y de la reina; Creonte devastado", "rotulo_en_pantalla": "no"},
+   {"desde": "05:19", "hasta": "05:41", "titulo_o_tema": "Moraleja sobre las historias transmitidas, llamado a suscribirse y tarjeta final de la serie de mitos", "rotulo_en_pantalla": "no determinable"}
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "personaje mitico",
+  "descripcion": "Antígona, hija de Edipo, que desafía a su tío Creonte para enterrar a su hermano Polinices; Creonte funciona como antagonista y figura trágica final.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {"descripcion_visual": "Mujer joven de pelo largo ondulado castaño rojizo, vestido burdeos y collar de cuentas blancas; en 03:15 con las manos atadas", "rol": "protagonista: Antígona", "apariciones": ["01:15", "01:30", "01:45", "02:45", "03:15", "04:45"], "habla": false},
+  {"descripcion_visual": "Mujer joven de pelo rosa recogido en moño, vestido blanco con tonos rosados", "rol": "hermana: Ismene", "apariciones": ["01:15", "01:30", "01:45", "02:45", "03:30"], "habla": false},
+  {"descripcion_visual": "Hombre barbudo de piel morena con corona de laurel dorada, túnica blanca y manto rojo; al final con las manos ensangrentadas y llorando", "rol": "antagonista y figura trágica: Creonte", "apariciones": ["02:00", "02:45", "03:00", "04:30", "05:00", "05:15"], "habla": false},
+  {"descripcion_visual": "Guardias con casco corintio dorado de cresta roja, coraza dorada, falda blanca, lanza y escudo redondo", "rol": "guardias de Creonte", "apariciones": ["02:00", "03:15", "03:30", "04:00"], "habla": false},
+  {"descripcion_visual": "Hombre joven de pelo castaño rizado con diadema dorada y manto rojo, sostiene una antorcha", "rol": "prometido de Antígona e hijo de Creonte: Hemón", "apariciones": ["04:15", "04:45"], "habla": false},
+  {"descripcion_visual": "Anciano de larga barba y pelo gris, túnica blanca, ojos cerrados", "rol": "profeta ciego Tiresias", "apariciones": ["03:45"], "habla": false},
+  {"descripcion_visual": "Dos guerreros con armadura dorada y túnica roja tendidos en el suelo ante las puertas de la ciudad", "rol": "los hermanos Eteocles y Polinices muertos", "apariciones": ["00:45", "01:00"], "habla": false},
+  {"descripcion_visual": "Mujer de pelo oscuro tendida (rostro en primer plano) con Creonte de pie al fondo", "rol": "la reina, esposa de Creonte, muerta", "apariciones": ["05:00"], "habla": false}
+ ],
+ "analogias": [],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "≈5 % (solo el epígrafe inicial; 1 de 23 fotogramas con texto, más el logo)",
+  "tipos": ["cita"],
+  "ejemplos": [
+   {"t": "00:05", "texto": "“What things I suffer, and at what men's hands, Because I would not transgress the laws of heaven.” - Sophocles, Antigone"}
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": false,
+  "ejemplos": [],
+  "estado": "OBSERVADO (en los 23 fotogramas solo hay dibujo; lo que pasa entre fotogramas no se ve)"
+ },
+ "humor": {
+  "chistes_verbales": [],
+  "chistes_visuales": [],
+  "estado": "OBSERVADO (no hay humor en la transcripción ni en los fotogramas; tono trágico de principio a fin)"
+ },
+ "cierre": {
+  "desde": "05:19",
+  "tipo": ["frase memorable", "llamado a la accion", "tarjeta de videos"],
+  "cita": "The stories that we pass down help us better understand the past, and sometimes even the present. [05:28] Subscribe to this channel and never miss a myth.",
+  "estado": "OBSERVADO (voz); tarjeta de videos INFERIDA del fotograma 05:30: friso griego rojo y blanco con siluetas de vasija, perro, minotauro y casco"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "no determinable (solo transcripción, sin escucha)",
+  "ppm_estimado": 126,
+  "tono": "narrativo, grave y dramático, en tercera persona; sin diálogos directos (todo es estilo indirecto)",
+  "acotaciones_o_cambios_de_voz": [],
+  "estado": "INFERIDO (674 palabras entre 00:06 y 05:28; una sola voz deducida de la transcripción continua)"
+ },
+ "montaje": {
+  "n_cortes_estimado": 93,
+  "cortes_por_minuto": 16.4,
+  "transiciones_tipicas": ["corte seco", "zoom", "otro: nube de polvo que llena toda la pantalla (02:15-02:30), posible transición por cobertura"],
+  "estado": "OBSERVADO (conteo medido: 93 líneas / 5,68 min; incluye ráfagas de detecciones casi consecutivas, p. ej. 00:09, 01:01-01:02, 02:22); tipo de transición INFERIDO por encuadres que alternan plano general y primer plano"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "azules y celestes dominantes (arquitectura y fondos), burdeos/rojo, dorado de armaduras y laureles, rosa, amarillo-naranja del fuego; sin contorno negro grueso",
+  "fondo_tipico": "interiores y fachadas de palacio griego con columnas, a menudo con un cono de luz cenital tipo foco teatral sobre los personajes",
+  "personajes_dibujados": true,
+  "camara": "encuadres variados de plano general a primer plano de rostro (02:45 perfil en primer término, 03:00 y 04:30 primer plano de Creonte); movimiento no determinable",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {"sfx": [], "musica": [], "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"},
+ "linea_de_tiempo_30s": [
+  {"t": "00:00", "imagen": "logo TED-Ed sobre blanco", "voz": "sin voz"},
+  {"t": "00:30", "imagen": "puños alzados de varios tonos de piel ante un fondo de llamas", "voz": "la ciudad cae en el caos; Eteocles toma el poder"},
+  {"t": "01:00", "imagen": "guerrero de armadura dorada tendido muerto en el suelo, pies de guardias", "voz": "Creonte deja el cuerpo de Polinices sin sepultura"},
+  {"t": "01:30", "imagen": "Antígona susurra a Ismene bajo un cono de luz", "voz": "desafiar a Creonte pero cumplir la ley divina"},
+  {"t": "02:00", "imagen": "Creonte señala con el brazo extendido a un guardia de casco dorado", "voz": "Creonte ordena encontrar al culpable"},
+  {"t": "02:30", "imagen": "nubes de polvo llenan la pantalla", "voz": "al disiparse la tormenta descubren que la culpable es la princesa"},
+  {"t": "03:00", "imagen": "primer plano de Creonte con laurel, gesto severo", "voz": "Hemón pide clemencia; Creonte teme mostrar debilidad"},
+  {"t": "03:30", "imagen": "guardia arrastra a Ismene, que extiende los brazos llorando", "voz": "Ismene arrepentida; Tebas en duelo"},
+  {"t": "04:00", "imagen": "dos guardias con lanza y escudo redondo", "voz": "Creonte ordena liberar a Antígona, demasiado tarde"},
+  {"t": "04:30", "imagen": "primer plano de Creonte con una lágrima/escupitajo en la mejilla", "voz": "Hemón escupe a su padre y ataca"},
+  {"t": "05:00", "imagen": "rostro de la reina tendida; Creonte de pie al fondo entre cipreses", "voz": "la reina se quita la vida maldiciendo a su esposo"},
+  {"t": "05:30", "imagen": "friso griego rojo y blanco con siluetas de vasija, perro, minotauro y casco", "voz": "'Subscribe to this channel and never miss a myth.'"}
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. Género y tono de voz no audibles. Whisper transcribe los nombres de forma inconsistente (Ismene como 'Asmene', 'Esmene', 'Izmini', 'Meany'; Hemón como 'Hymon'/'Haemon'; Tiresias como 'Teresius'): las citas se dejaron literales. Entre fotogramas hay 15 s sin ver: no se puede confirmar si aparecen los dioses mencionados en 00:06, rótulos o la escena del ahorcamiento. Contenido exacto de la tarjeta final no determinable.",
+ "_meta": {"video_id": "BGqkY-i0ZHU", "canal": "ted", "url": "https://www.youtube.com/watch?v=BGqkY-i0ZHU", "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos", "model": "claude (codificación manual asistida)", "fps": 0.067, "usage": "", "segundos": 0, "fecha": "2026-10-13"}
+}

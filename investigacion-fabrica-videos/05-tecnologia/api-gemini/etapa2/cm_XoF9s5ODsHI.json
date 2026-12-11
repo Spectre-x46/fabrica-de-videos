@@ -1,0 +1,428 @@
+{
+ "idioma_narracion": "español",
+ "gancho": {
+  "tipo": "afirmacion cotidiana",
+  "t_pregunta_titulo_dicha": "00:00",
+  "primeros_15s_que_pasa": "El narrador pregunta qué es más pesado entre una moneda y un barco transatlántico, mostrando ambos en el agua y cuestionando por qué el barco flota mientras la moneda se hunde.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "problema con protagonista",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:27",
+    "titulo_o_tema": "Introducción: ¿Por qué flotan los barcos?",
+    "rotulo_en_pantalla": "El principio de Arquímedes (o ¿por qué flotan los barcos?)"
+   },
+   {
+    "desde": "00:28",
+    "hasta": "00:58",
+    "titulo_o_tema": "Mención de patrocinador (Platzi)",
+    "rotulo_en_pantalla": "Platzi"
+   },
+   {
+    "desde": "00:59",
+    "hasta": "03:50",
+    "titulo_o_tema": "La historia de Arquímedes y la corona del rey Hierón",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:51",
+    "hasta": "05:06",
+    "titulo_o_tema": "Enunciado del Principio de Arquímedes y concepto de densidad",
+    "rotulo_en_pantalla": "Sobre los cuerpos flotantes / Densidad"
+   },
+   {
+    "desde": "05:07",
+    "hasta": "07:56",
+    "titulo_o_tema": "Fórmula matemática y ejemplo práctico con Math2Me",
+    "rotulo_en_pantalla": "E = PeV = ρf g V"
+   },
+   {
+    "desde": "07:57",
+    "hasta": "09:46",
+    "titulo_o_tema": "Experimento con plastilina y explicación de los barcos",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "09:47",
+    "hasta": "10:13",
+    "titulo_o_tema": "Aplicaciones prácticas (hidrostática, submarinos, densímetro)",
+    "rotulo_en_pantalla": "Hidrostática / Densímetro"
+   },
+   {
+    "desde": "10:14",
+    "hasta": "10:47",
+    "titulo_o_tema": "Despedida, créditos y llamado a la acción",
+    "rotulo_en_pantalla": "Curiosamente"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "persona real",
+  "descripcion": "Arquímedes, sabio griego anciano con barba gris, túnica verde/blanca y gorro de baño en escenas humorísticas.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Arquímedes: barba y pelo gris rizado, túnica oscura o ropa interior antigua.",
+   "rol": "Sabio y protagonista histórico",
+   "apariciones": [
+    "00:21",
+    "00:59",
+    "01:30",
+    "02:00",
+    "02:18",
+    "03:22",
+    "03:51",
+    "09:46"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Rey Hierón II: anciano de barba blanca, corona de laurel de tela, túnica griega blanca y capa dorada.",
+   "rol": "Monarca que encarga la tarea a Arquímedes",
+   "apariciones": [
+    "01:00",
+    "01:11",
+    "02:01",
+    "03:22",
+    "03:28"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Orfebre: joven con túnica corta gris que suplica clemencia.",
+   "rol": "Acusado de alterar la corona",
+   "apariciones": [
+    "01:00",
+    "03:22"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Kukis González: mujer de cabello oscuro, presentadora invitada de Math2Me en recuadro real.",
+   "rol": "Expositora invitada de matemáticas/física",
+   "apariciones": [
+    "05:10",
+    "05:18",
+    "05:50",
+    "06:46",
+    "07:10"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "José Andalón: hombre joven con barba corta, camisa de mezclilla, presentador invitado de Math2Me en recuadro real.",
+   "rol": "Expositor invitado de matemáticas/física",
+   "apariciones": [
+    "05:13",
+    "05:36",
+    "06:19",
+    "06:55",
+    "07:30"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Chica animada: cabello rizado oscuro, blusa blanca, pantalón gris, realiza experimentos de flotación y plastilina.",
+   "rol": "Personaje demostrativo contemporáneo",
+   "apariciones": [
+    "04:00",
+    "08:28"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "04:00",
+   "concepto": "Fuerza de empuje hacia arriba",
+   "metafora_u_objeto_cotidiano": "Sensación de sentirse más ligero dentro de una alberca",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "08:08",
+   "concepto": "Cómo la forma y el aire reducen la densidad promedio para flotar",
+   "metafora_u_objeto_cotidiano": "Bolita de plastilina que se hunde versus plastilina moldeada en forma de cuenco que flota",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "40-50 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "cita",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:23",
+    "texto": "El principio de Arquímedes (o ¿por qué flotan los barcos?)"
+   },
+   {
+    "t": "02:34",
+    "texto": "¡EUREKA!"
+   },
+   {
+    "t": "04:14",
+    "texto": "Flotabilidad"
+   },
+   {
+    "t": "04:35",
+    "texto": "Densidad"
+   },
+   {
+    "t": "05:06",
+    "texto": "E = PeV = ρf g V"
+   },
+   {
+    "t": "06:36",
+    "texto": "78.48 newtons"
+   },
+   {
+    "t": "09:52",
+    "texto": "Hidrostática"
+   },
+   {
+    "t": "10:03",
+    "texto": "Densímetro"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:34",
+    "que": "Clips de video de profesores y estudiantes de Platzi",
+    "credito_visible": "Platzi"
+   },
+   {
+    "t": "05:18",
+    "que": "Videos de acción real con Kukis González y José Andalón hablando frente a cámara",
+    "credito_visible": "Math2Me"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "01:58",
+    "cita": "¿Su Majestad, me permite convertir la corona en un cubo? -¿Eh? ¡Pero por supuesto que no!"
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:21",
+    "que": "Arquímedes flotando en el fondo del mar dentro de una bañera jugando con un barquito de juguete."
+   },
+   {
+    "t": "02:29",
+    "que": "Arquímedes corriendo desnudo por las calles de Siracusa gritando Eureka mientras una madre le tapa los ojos a su hijo."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "10:14",
+  "tipo": [
+   "llamado a la accion",
+   "tarjeta de videos",
+   "patrocinador",
+   "creditos"
+  ],
+  "cita": "Muchas gracias a Álex Andalón del canal Math2Me por su asesoría matemática... Y suscríbete a nuestro canal, dale like al video y compártelo.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 4,
+  "genero_voz": "masculina principal (narrador, Arquímedes, Rey) y femenina/masculina colaboradoras (Kukis y José)",
+  "ppm_estimado": 140,
+  "tono": "educativo, dinámico, cómico y accesible",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "01:11",
+    "que": "Voz impostada teatral y señorial para el rey Hierón II"
+   },
+   {
+    "t": "01:30",
+    "que": "Voz curiosa y pensativa interpretando a Arquímedes"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 55,
+  "cortes_por_minuto": 5,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom",
+   "camara que se mueve sobre escenario continuo"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "tonos agua, azul marino, blanco, verde y detalles en ocre y púrpura",
+  "fondo_tipico": "fondo hexagonal estilizado / escenario marino o calles griegas vectoriales",
+  "personajes_dibujados": true,
+  "camara": "paneos",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:03",
+    "que": "efecto de agua o burbujas",
+    "con_que_imagen": "moneda hundiéndose en el agua"
+   },
+   {
+    "t": "02:20",
+    "que": "salpicadura de agua",
+    "con_que_imagen": "Arquímedes metiéndose en la tina"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "10:47",
+    "caracter": "música instrumental ligera, optimista y curiosa",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Moneda y barco en el agua; Arquímedes en tina en el fondo marino.",
+   "voz": "Comparación del peso entre moneda y barco e introducción al principio de Arquímedes."
+  },
+  {
+   "t": "00:30",
+   "imagen": "Presentación promocional de la plataforma educativa Platzi.",
+   "voz": "Patrocinio y recomendación de cursos online de Platzi."
+  },
+  {
+   "t": "01:00",
+   "imagen": "Arquímedes ante el rey Hierón II sosteniendo una corona dorada.",
+   "voz": "El dilema de la corona de oro y la sospecha de fraude del orfebre."
+  },
+  {
+   "t": "01:30",
+   "imagen": "Arquímedes pensando frente a una balanza con cubos de metal.",
+   "voz": "Dificultad de medir el volumen de una corona irregular sin fundirla."
+  },
+  {
+   "t": "02:00",
+   "imagen": "El rey niega aplastar la corona; Arquímedes reflexiona por las calles.",
+   "voz": "Arquímedes busca una solución para calcular el volumen sin destruirla."
+  },
+  {
+   "t": "02:30",
+   "imagen": "Arquímedes en la tina rebosante y corriendo al grito de Eureka.",
+   "voz": "El descubrimiento del desplazamiento de agua equivalente al volumen del cuerpo."
+  },
+  {
+   "t": "03:00",
+   "imagen": "Diagramas de pesaje del objeto dentro y fuera del agua.",
+   "voz": "Fórmula para determinar la densidad de la corona sumergiéndola en agua."
+  },
+  {
+   "t": "03:30",
+   "imagen": "El rey condena al orfebre; barco 'El Siracusia' en el puerto.",
+   "voz": "Comprobación de la trampa y mención del tratado Sobre los cuerpos flotantes."
+  },
+  {
+   "t": "04:00",
+   "imagen": "Personaje nadando en el mar sintiendo menor peso.",
+   "voz": "Definición del empuje vertical y el concepto de flotabilidad."
+  },
+  {
+   "t": "04:30",
+   "imagen": "Cubos comparativos de agua, aceite, hierro y madera.",
+   "voz": "Explicación de la densidad como masa por unidad de volumen."
+  },
+  {
+   "t": "05:00",
+   "imagen": "Fórmula matemática y aparición de Kukis y José de Math2Me.",
+   "voz": "Presentación de la fórmula del empuje hidrostático."
+  },
+  {
+   "t": "05:30",
+   "imagen": "Kukis y José desglosan variables (densidad, gravedad, volumen).",
+   "voz": "Cálculo de empuje sobre un cubo sumergido en agua."
+  },
+  {
+   "t": "06:00",
+   "imagen": "Cálculo numérico en pantalla paso a paso (volumen y peso).",
+   "voz": "Sustitución de valores numéricos de densidad, gravedad y volumen."
+  },
+  {
+   "t": "06:30",
+   "imagen": "Resultado de 78.48 newtons de fuerza de empuje.",
+   "voz": "Conversión de unidades a Newtons como unidad de fuerza."
+  },
+  {
+   "t": "07:00",
+   "imagen": "Comparación vectorial entre el peso del cubo hacia abajo y empuje hacia arriba.",
+   "voz": "Condiciones para que un objeto flote, se hunda o quede suspendido."
+  },
+  {
+   "t": "07:30",
+   "imagen": "Demostración de que el peso supera al empuje; logo Math2Me.",
+   "voz": "Conclusión de que el cubo se hundirá y agradecimiento a Math2Me."
+  },
+  {
+   "t": "08:00",
+   "imagen": "Recipiente con agua y una bolita de plastilina.",
+   "voz": "¿Puede flotar un material más denso que el agua? Inicio del experimento."
+  },
+  {
+   "t": "08:30",
+   "imagen": "La bolita se hunde; la chica modela la plastilina como cuenco.",
+   "voz": "La bolita cae al fondo, pero cambia al moldearla en forma cóncava."
+  },
+  {
+   "t": "09:00",
+   "imagen": "El cuenco de plastilina flota con aire en su interior.",
+   "voz": "Al aumentar el volumen, desplaza más agua y disminuye su densidad promedio."
+  },
+  {
+   "t": "09:30",
+   "imagen": "Estructura interna hueca del transatlántico en el mar.",
+   "voz": "Por qué los barcos de metal flotan gracias al aire en sus cascos."
+  },
+  {
+   "t": "10:00",
+   "imagen": "Submarino, peces, densímetro y dirigibles aerostáticos.",
+   "voz": "Aplicaciones de la hidrostática en la tecnología y la naturaleza."
+  },
+  {
+   "t": "10:30",
+   "imagen": "Pantalla final con tarjetas de video, suscripción y enlace a Platzi.",
+   "voz": "Agradecimientos, llamado a suscribirse y compartir el video."
+  }
+ ],
+ "no_procesado": "ninguna",
+ "_meta": {
+  "video_id": "XoF9s5ODsHI",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=XoF9s5ODsHI",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=58792), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=59814 total_output_tokens=3768 total_thought_tokens=0 total_tokens=63582 total_tool_use_tokens=0",
+  "segundos": 69.0,
+  "fecha": "2026-10-13 04:48"
+ }
+}

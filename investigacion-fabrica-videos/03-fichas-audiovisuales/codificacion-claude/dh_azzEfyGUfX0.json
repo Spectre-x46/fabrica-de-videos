@@ -1,0 +1,344 @@
+{
+ "idioma_narracion": "español (España; trato de vosotros), cantado",
+ "gancho": {
+  "tipo": "otro",
+  "t_pregunta_titulo_dicha": "00:05",
+  "primeros_15s_que_pasa": "Abre con un barco naufragado de velas rotas varado en arena bajo cielo amarillo (00:00) y el saludo ritual 'Hola, sucios náufragos. Bienvenidos a Destripando la Historia.' (00:00); 'Hoy os vamos a hablar de Ulises' (00:05) con el título 'ULISES' en letras clásicas sobre un barco y una ola azul. Empieza la canción con su formación ('Desde joven la entrenó, un centauro super sabio', 00:08; 'Tiene don de gente, es astuto y fiel', 00:12) y a las 00:15 un primer plano de Ulises sonriendo con picardía y el dedo índice levantado.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "relato lineal",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:08",
+    "titulo_o_tema": "Naufragio, saludo del canal y título",
+    "rotulo_en_pantalla": "ULISES"
+   },
+   {
+    "desde": "00:08",
+    "hasta": "00:23",
+    "titulo_o_tema": "Presentación: educado por un centauro, astuto y fiel, rey, esposa e hijo 'de nombre muy raro'",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:23",
+    "hasta": "00:37",
+    "titulo_o_tema": "Parte a Troya; su mujer promete esperarle sin casarse hasta que crezca el hijo",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:37",
+    "hasta": "00:52",
+    "titulo_o_tema": "Diez años de guerra y el caballo de Troya (estilo de cerámica griega)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:52",
+    "hasta": "01:11",
+    "titulo_o_tema": "Rumbo a casa: empieza la odisea y enfada a Poseidón",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:11",
+    "hasta": "01:34",
+    "titulo_o_tema": "Isla de la bruja (Circe): convierte a los marineros en cerdos, Hermes ayuda, Ulises 'se liga' a la bruja",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:34",
+    "hasta": "01:47",
+    "titulo_o_tema": "Profecía del adivino y las sirenas: atarse al mástil",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:47",
+    "hasta": "01:57",
+    "titulo_o_tema": "Un dios con rayo mata a la tripulación por sacrificar los animales del dios Sol",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:57",
+    "hasta": "02:28",
+    "titulo_o_tema": "Calipso lo retiene siete años; lo liberan",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:28",
+    "hasta": "03:26",
+    "titulo_o_tema": "Ítaca: la mujer acosada por pretendientes, prueba del arco y las hachas, Ulises gana, matanza y reencuentro ('¡Juntos vuelven a empezar!')",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:26",
+    "hasta": "03:44",
+    "titulo_o_tema": "Los creadores en cámara anuncian su gira por España y entradas en el Movistar Arena de Madrid",
+    "rotulo_en_pantalla": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "personaje mitico",
+  "descripcion": "Ulises: hombre de pelo negro largo recogido con un mechón en punta, barba corta en perilla, túnica azul grisácea con broche dorado y muñequeras negras; gesto pícaro (dedo levantado). La letra lo define 'astuto y fiel', con 'don de gente'. Aparece envejecido con barba larga hacia 02:15.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Ulises: pelo negro largo con mechón en punta, perilla, túnica azul grisácea con broche dorado, muñequeras negras; versión anciana con barba larga",
+   "rol": "protagonista",
+   "apariciones": [
+    "00:15",
+    "00:30",
+    "01:30",
+    "02:15"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "figura blanca de trazo esbozado que tira del brazo de Ulises",
+   "rol": "su mujer (Penélope, INFERIDO) reteniéndolo al partir: a las 00:29 se canta 'Y yo te esperaré'",
+   "apariciones": [
+    "00:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "tres marineros con cinta en la cabeza y bigote/barba, ojos desorbitados gritando, sobre fondo de rayas naranjas",
+   "rol": "tripulación aterrada (episodio no determinable: la letra de 01:06-01:16 habla de Poseidón y el viento)",
+   "apariciones": [
+    "01:15"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "hombre sin camisa con pelo blanco rizado y sombrero, collar, que abraza a Ulises (este con pajarita amarilla y cara resignada)",
+   "rol": "Hermes (INFERIDO: sombrero tipo pétaso y letra de 01:16 'para rescatarles Hermes le ayudó')",
+   "apariciones": [
+    "01:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "criaturas aladas de torso desnudo con pelo rosa, morado o celeste, bajo luz violeta",
+   "rol": "sirenas (la letra las nombra en 01:39)",
+   "apariciones": [
+    "01:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "figura femenina verde luminosa flotando sobre una isla en mar tormentoso",
+   "rol": "Calipso (INFERIDO: la letra la nombra en 01:57-02:06)",
+   "apariciones": [
+    "02:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "mujer de pelo blanco recogido, vestido blanco con capa azul pálida y cinturón dorado",
+   "rol": "la mujer de Ulises (Penélope, no nombrada en la letra), en el palacio y proponiendo la prueba",
+   "apariciones": [
+    "02:30",
+    "02:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "grupo de hombres armados al fondo",
+   "rol": "pretendientes ('no la paran de acosar', 02:28)",
+   "apariciones": [
+    "02:45",
+    "03:15"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "personas reales: un hombre calvo con barba y jersey blanco y otro de pelo castaño con chaqueta de punto con motivos, en un estudio con placa de YouTube al fondo",
+   "rol": "los creadores anunciando su concierto",
+   "apariciones": [
+    "03:30"
+   ],
+   "habla": true
+  }
+ ],
+ "analogias": [],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "≈5 % (1 de 14 fotogramas animados con texto aparte de la marca de agua 'DESTRIPANDO HISTORIA', presente en todos)",
+  "tipos": [
+   "rotulo de seccion"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:05",
+    "texto": "ULISES"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "03:30",
+    "que": "vídeo de los dos creadores en su estudio",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "00:00",
+    "cita": "Hola, sucios náufragos."
+   },
+   {
+    "t": "00:18",
+    "cita": "Y tiene un hijo de nombre muy raro."
+   },
+   {
+    "t": "00:41",
+    "cita": "Son diez años de su vida, luchando que dolor."
+   },
+   {
+    "t": "01:06",
+    "cita": "Me enfadó, me enfadó mucho a Poseidón."
+   },
+   {
+    "t": "01:27",
+    "cita": "Y Moonen le volvió, a la bruja se ligó."
+   },
+   {
+    "t": "02:06",
+    "cita": "Le encantó, por siete años le atrapó."
+   },
+   {
+    "t": "03:33",
+    "cita": "Que seguro que hace unos meses te metiste y dijiste, oh, no quedan entradas. / Pues ahora sí quedan."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:15",
+    "que": "primer plano de Ulises con sonrisa pícara y el dedo levantado (astuto)"
+   },
+   {
+    "t": "01:15",
+    "que": "tres marineros con caras desencajadas gritando"
+   },
+   {
+    "t": "01:30",
+    "que": "Ulises con pajarita amarilla y cara de resignación mientras un hombre sin camisa lo abraza por los hombros"
+   },
+   {
+    "t": "03:00",
+    "que": "flecha que atraviesa las hachas con líneas cinéticas de manga"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "03:07",
+  "tipo": [
+   "frase memorable",
+   "llamado a la accion"
+  ],
+  "cita": "¡Juntos vuelven a empezar! [...] ¡Estamos de gira por España! / Y las entradas están prácticamente agotadas, pero quedan algunas en Madrid el 3 de enero en el Movistar Arena. [...] Así que nada, nos vemos allí. / Adelante.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 2,
+  "genero_voz": "masculino",
+  "ppm_estimado": 102,
+  "tono": "canción narrativa que resume la Odisea episodio a episodio con rimas en -ó y coloquialismos de España ('se lió', 'se ligó'); tramo dramático en la guerra y la vuelta a casa; cierre hablado y promocional",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "00:29",
+    "que": "la letra pasa a primera persona de la mujer de Ulises ('Y yo te esperaré, y te juro que estaré...'); si cambia la voz no está verificado"
+   },
+   {
+    "t": "03:26",
+    "que": "pasa a voz hablada de los creadores en cámara ('¡Ey! ¡Estamos de gira por España!')"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 101,
+  "cortes_por_minuto": 27.1,
+  "transiciones_tipicas": [
+   "corte seco",
+   "otro: ráfagas de cortes en menos de 1 s (00:53-00:54, 02:59, 03:07), probablemente destellos o planos muy breves en la acción"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "cálida dominante (amarillos, naranjas, rosados de atardecer) con azules en el mar y la ropa de Ulises; tramo violeta en las sirenas; escena de batalla final más oscura con rojo sangre",
+  "fondo_tipico": "escenarios pintados (mar, islas, palacio con columnas) y fondos abstractos de rayas o formas geométricas en planos de reacción; un tramo imita cerámica griega (negro y naranja con greca)",
+  "personajes_dibujados": true,
+  "camara": "no determinable",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [],
+  "musica": [],
+  "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "barco naufragado de velas rotas en la arena",
+   "voz": "saludo 'sucios náufragos' y tema"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Ulises con gesto de dolor mientras una figura blanca le tira del brazo",
+   "voz": "su mujer promete esperarle"
+  },
+  {
+   "t": "01:00",
+   "imagen": "barco con velas blancas navegando hacia una isla verde",
+   "voz": "el viaje se complica y empieza la odisea"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Ulises con pajarita abrazado por un hombre sin camisa con sombrero",
+   "voz": "se liga a la bruja y levanta el hechizo"
+  },
+  {
+   "t": "02:00",
+   "imagen": "figura verde luminosa sobre una isla en mar tormentoso",
+   "voz": "Calipso lo retiene"
+  },
+  {
+   "t": "02:30",
+   "imagen": "mujer de pelo blanco en balcón de palacio con columnas",
+   "voz": "su mujer agobiada por los pretendientes"
+  },
+  {
+   "t": "03:00",
+   "imagen": "flecha atravesando las hachas con líneas de velocidad",
+   "voz": "Ulises gana la prueba del arco"
+  },
+  {
+   "t": "03:30",
+   "imagen": "los dos creadores en su estudio",
+   "voz": "gira por España, entradas en el Movistar Arena"
+  }
+ ],
+ "no_procesado": "Transcripción nueva (Whisper sobre voz separada con Demucs, sin VAD): la letra está casi completa; quedan huecos sin letra en 02:50-03:02 y 03:08-03:26 (la prueba y la matanza, probablemente instrumentales; no verificado). Errores o frases dudosas de Whisper, citadas tal cual: 'Devuelve mi vida, pero volveré', 'Tiene la guerra desprendida, aquí les recluto', 'Con su idea, con su unidad, un gran caballo', 'La guerra ya está perdida', 'Una bruca vive allí' (= bruja), 'Y Moonen le volvió' (¿la hierba moly?), 'su música es fetal' (¿fatal?), 'Y a Dios muy buena', 'Se os has quedado con rayo', 'ovejas del dios Sol' (en el mito son vacas), 'Calipso, que San Luis lo ha dejado, bastante engachuzado', 'El sacaizo convenció, al pobre Ulises libero, y de pena se murió', 'Porque ha listo una prueba', 'Por su arco no tiene rigor'. Por esos errores no sé qué dios lanza el rayo ni quién muere de pena. Episodio de los marineros aterrados (01:15) e identidades de Penélope y Hermes: INFERIDO por imagen y letra. Número de voces cantadas y género de la voz no verificados (sin audio). Sonido no codificado por instrucción.",
+ "_meta": {
+  "video_id": "azzEfyGUfX0",
+  "canal": "dh",
+  "url": "https://www.youtube.com/watch?v=azzEfyGUfX0",
+  "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos",
+  "model": "claude (codificación manual asistida)",
+  "fps": 0.067,
+  "usage": "",
+  "segundos": 0,
+  "fecha": "2026-10-13"
+ }
+}

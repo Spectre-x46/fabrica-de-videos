@@ -1,0 +1,547 @@
+{
+ "idioma_narracion": "español (España; trato de vosotros)",
+ "gancho": {
+  "tipo": "afirmacion cotidiana",
+  "t_pregunta_titulo_dicha": "no",
+  "primeros_15s_que_pasa": "Fondo morado vacío (00:00), logo animado de Quantum Fracture (00:05). La voz parte de algo que el espectador ya sabe: 'Esto fijo que lo sabéis... el nivel del mar está subiendo' y da la predicción de medio metro para 2100; a las 00:15 aparece el rótulo 'La Predicción para 2100 con 1.5ºC' con una barra '20 cm' y crédito al IPCC. Luego contrapone esa cifra 'súper decepcionante' a la imagen que 'nos venden' (Estatua de la Libertad con el agua hasta el cuello) y pregunta si es una exageración de ecologistas. La pregunta del título no se dice literal; su paráfrasis llega en 01:33-01:40 ('¿Cómo me pueden afectar exactamente?... sus playas').",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "preguntas encadenadas",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:27",
+    "titulo_o_tema": "Gancho: predicción de medio metro frente a la imagen exagerada de la Estatua de la Libertad",
+    "rotulo_en_pantalla": "La Predicción para 2100 con 1.5ºC"
+   },
+   {
+    "desde": "00:27",
+    "hasta": "01:30",
+    "titulo_o_tema": "¿Por qué sube? Expansión térmica y agua de hielo; mito del polo norte (hielo flotante) y experimento del vaso; importa el hielo posado",
+    "rotulo_en_pantalla": "HIELO POSADO"
+   },
+   {
+    "desde": "01:30",
+    "hasta": "02:37",
+    "titulo_o_tema": "Los números en playas españolas medidos en toallas (Gandía, Maspalomas, La Barrosa, La Concha) según informe del Ministerio de Medio Ambiente",
+    "rotulo_en_pantalla": "GANDÍA (parcialmente visible en 02:00)"
+   },
+   {
+    "desde": "02:37",
+    "hasta": "03:27",
+    "titulo_o_tema": "Más que espacio de playa: ríos y crecidas, gota fría, intrusión salina en acuíferos y desembocaduras",
+    "rotulo_en_pantalla": "NIVEL DEL MAR (02:45); AGUA DULCE / AGUA SALADA (03:15)"
+   },
+   {
+    "desde": "03:27",
+    "hasta": "04:03",
+    "titulo_o_tema": "Ya está pasando: Tuvalu, Kiribati, Egipto y Bangladesh",
+    "rotulo_en_pantalla": "FIJI"
+   },
+   {
+    "desde": "04:03",
+    "hasta": "05:06",
+    "titulo_o_tema": "Los grandes jugadores: glaciares de montaña, Groenlandia (6-7 m, hotel sumergido hasta la segunda planta) y Antártida",
+    "rotulo_en_pantalla": "DERRITÓMETRO; INVIABLE"
+   },
+   {
+    "desde": "05:06",
+    "hasta": "07:43",
+    "titulo_o_tema": "Física básica de glaciares antárticos: plataformas, desprendimientos y dos retroalimentaciones (dique/contrafuerte y bol bajo el nivel del mar)",
+    "rotulo_en_pantalla": "CONTRAFUERTE; LARSEN B"
+   },
+   {
+    "desde": "07:43",
+    "hasta": "08:33",
+    "titulo_o_tema": "Incertidumbre y escalas de tiempo: no hay que hacer las maletas, pero seguirá subiendo siglos aunque dejemos de emitir",
+    "rotulo_en_pantalla": "565 AÑOS (08:15)"
+   },
+   {
+    "desde": "08:33",
+    "hasta": "09:18",
+    "titulo_o_tema": "El error a evitar (analogía del precipicio) y adelanto de próximos vídeos",
+    "rotulo_en_pantalla": "EFECTO INVERNADERO / TEMPERATURA / ACIDIFICACIÓN / NIVEL DEL MAR (08:30)"
+   },
+   {
+    "desde": "09:18",
+    "hasta": "11:10",
+    "titulo_o_tema": "Anuncio de la retransmisión de Cultube 2.0 La Venganza con clips de ponentes",
+    "rotulo_en_pantalla": "CULTUBE 2.0"
+   },
+   {
+    "desde": "11:10",
+    "hasta": "11:25",
+    "titulo_o_tema": "Despedida y pantalla final de créditos/suscripción",
+    "rotulo_en_pantalla": "SUSCRÍBETE SI QUIERES MÁS CIENCIA ¡PULSA AQUÍ!"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "narrador",
+  "descripcion": "No hay personaje animado recurrente: lleva el hilo la voz en off del divulgador, que habla a 'vosotros' y usa a los españoles y sus playas como caso. El creador solo aparece en cámara (selfie con gafas y camisa blanca) en el bloque de Cultube (09:30, 11:00).",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "pictograma blanco plano de anciano encorvado con pelo gris y bastón, de espaldas, sobre foto aérea de playa",
+   "rol": "chiste sobre el futuro: bocadillo 'Todo esto antes solía ser playa'",
+   "apariciones": [
+    "08:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "silueta blanca plana con orejas puntiagudas, de espaldas ante foto desenfocada de playa al atardecer con palmeras",
+   "rol": "espectador en la playa mientras se pide calma a 'los de la costa'",
+   "apariciones": [
+    "08:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "persona real: hombre joven con barba, gafas doradas y camisa blanca, plano selfie en interior, enmarcado sobre fondo morado",
+   "rol": "el creador (INFERIDO: José Luis Crespo, por los créditos finales) anunciando Cultube 2.0",
+   "apariciones": [
+    "09:30",
+    "11:00"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "personas reales: ponentes en escenario con fondo azul (hombre con americana a cuadros y gafas; hombre de pelo largo con camisa oscura; hombre con camisa morada)",
+   "rol": "clips de charlas de Cultube 2.0",
+   "apariciones": [
+    "09:45",
+    "10:00",
+    "10:15",
+    "10:30",
+    "10:45"
+   ],
+   "habla": true
+  }
+ ],
+ "analogias": [
+  {
+   "t": "00:45",
+   "concepto": "aporte de agua de hielo derretido al océano",
+   "metafora_u_objeto_cotidiano": "grifo que vierte agua al mar desde un contenedor de hielo",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "01:00",
+   "concepto": "el hielo flotante no sube el nivel al fundirse",
+   "metafora_u_objeto_cotidiano": "hielos en un vaso de agua (experimento casero)",
+   "se_dibuja_literalmente": "no determinable",
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "02:06",
+   "concepto": "metros de ancho de playa perdidos",
+   "metafora_u_objeto_cotidiano": "toallas de playa como unidad de medida ('una toalla y media', 'tres toallas', 'cuatro toallas')",
+   "se_dibuja_literalmente": "no determinable",
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "04:40",
+   "concepto": "subida de 6-7 m si Groenlandia se fundiera",
+   "metafora_u_objeto_cotidiano": "tu hotel de playa favorito sumergido hasta la segunda planta",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "04:15",
+   "concepto": "cuánto se derrite Groenlandia según la temperatura",
+   "metafora_u_objeto_cotidiano": "medidor de pantalla futurista 'DERRITÓMETRO' sobre un globo rojo",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "06:22",
+   "concepto": "las plataformas de hielo frenan el flujo del hielo interior",
+   "metafora_u_objeto_cotidiano": "dique de contención / contrafuerte",
+   "se_dibuja_literalmente": false,
+   "estado": "INFERIDO"
+  },
+  {
+   "t": "07:01",
+   "concepto": "roca hundida bajo el nivel del mar en la Antártida Occidental",
+   "metafora_u_objeto_cotidiano": "un bol que se va llenando de agua",
+   "se_dibuja_literalmente": "no determinable",
+   "estado": "INFERIDO"
+  },
+  {
+   "t": "08:43",
+   "concepto": "mirar solo la subida de 2100 subestima el problema a largo plazo",
+   "metafora_u_objeto_cotidiano": "decir que a la décima de segundo de saltar por un precipicio no hay dolor",
+   "se_dibuja_literalmente": "no determinable",
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "≈45-50 % (22 de 46 fotogramas muestreados con texto aparte de la marca de agua 'WWW.YOUTUBE.COM/ QUANTUM FRACTURE', presente en casi todos)",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "mapa",
+   "credito de foto",
+   "cita",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:15",
+    "texto": "La Predicción para 2100 con 1.5ºC / 20 cm / 95% de confianza"
+   },
+   {
+    "t": "00:15",
+    "texto": "IPCC Special Report: Global Warming of 1.5ºC"
+   },
+   {
+    "t": "01:30",
+    "texto": "HIELO POSADO"
+   },
+   {
+    "t": "01:45",
+    "texto": "Palafrugell / Ven a Mazarrón"
+   },
+   {
+    "t": "02:45",
+    "texto": "NIVEL DEL MAR"
+   },
+   {
+    "t": "03:15",
+    "texto": "AGUA DULCE | AGUA SALADA"
+   },
+   {
+    "t": "03:45",
+    "texto": "FIJI"
+   },
+   {
+    "t": "04:15",
+    "texto": "DERRITÓMETRO"
+   },
+   {
+    "t": "05:00",
+    "texto": "INVIABLE"
+   },
+   {
+    "t": "06:30",
+    "texto": "CONTRAFUERTE"
+   },
+   {
+    "t": "06:45",
+    "texto": "LARSEN B"
+   },
+   {
+    "t": "07:45",
+    "texto": "GROENLANDIA / RIESGO"
+   },
+   {
+    "t": "08:15",
+    "texto": "565 AÑOS"
+   },
+   {
+    "t": "08:45",
+    "texto": "Todo esto antes solía ser playa"
+   },
+   {
+    "t": "09:30",
+    "texto": "CULTUBE 2.0"
+   },
+   {
+    "t": "09:45",
+    "texto": "FAKE NEWS"
+   },
+   {
+    "t": "11:15",
+    "texto": "SUSCRÍBETE SI QUIERES MÁS CIENCIA ¡PULSA AQUÍ!"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "01:45",
+    "que": "fotos tipo postal de playas (Palafrugell, Mazarrón)",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:15",
+    "que": "foto aérea de playa llena de sombrillas con línea de costa discontinua superpuesta",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:30",
+    "que": "imagen satelital de la península ibérica con costas marcadas en rojo",
+    "credito_visible": "no"
+   },
+   {
+    "t": "03:00",
+    "que": "vídeo amateur de calle inundada con gente caminando en el agua",
+    "credito_visible": "no"
+   },
+   {
+    "t": "03:45",
+    "que": "imagen satelital de Fiji",
+    "credito_visible": "Gobierno de Kiribati 2014 (texto pequeño, lectura dudosa)"
+   },
+   {
+    "t": "04:00",
+    "que": "imagen satelital de un delta con franja costera verde superpuesta",
+    "credito_visible": "Archer, D. (2007). Global warming: Understanding the forecast"
+   },
+   {
+    "t": "04:45",
+    "que": "foto de hotel de playa con el agua superpuesta",
+    "credito_visible": "no"
+   },
+   {
+    "t": "05:30",
+    "que": "vídeo de hielo fragmentado en el mar",
+    "credito_visible": "Imágenes British Antarctic Survey (y logo NTX)"
+   },
+   {
+    "t": "06:45",
+    "que": "imagen satelital de la plataforma Larsen B",
+    "credito_visible": "no"
+   },
+   {
+    "t": "09:30",
+    "que": "vídeo selfie del creador",
+    "credito_visible": "no"
+   },
+   {
+    "t": "10:15",
+    "que": "vídeo de charlas en escenario (Cultube 2.0)",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "02:06",
+    "cita": "lo que viene siendo como una pérdida de una toalla y media. Not bad."
+   },
+   {
+    "t": "03:00",
+    "cita": "Imagínate qué gracia les hará tener medio metro de inundación más por la subida del nivel del mar."
+   },
+   {
+    "t": "04:40",
+    "cita": "¿Cuánto es esto? Olvidaos de toallas."
+   },
+   {
+    "t": "07:54",
+    "cita": "Y… a ver, a ver, los de la costa, tranquilos, no empecéis a hacer las maletas todavía."
+   },
+   {
+    "t": "09:14",
+    "cita": "Y ojo porque los vídeos acuosos no han terminado."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "08:45",
+    "que": "pictograma de anciano con bastón y bocadillo 'Todo esto antes solía ser playa' sobre foto aérea de costa"
+   },
+   {
+    "t": "09:15",
+    "que": "carta estilo Magic 'Isla — Tierra básica' con símbolo de gota al anunciar más 'vídeos acuosos'"
+   },
+   {
+    "t": "04:15",
+    "que": "pantalla de ciencia ficción 'DERRITÓMETRO' con globo terráqueo rojo; en 05:00 marca 'INVIABLE'"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "08:33",
+  "tipo": [
+   "frase memorable",
+   "llamado a la accion",
+   "tarjeta de videos",
+   "creditos"
+  ],
+  "cita": "Sería como decirle a una persona que a la décima de segundo de saltar por un precipicio no va a sufrir dolor. Cuando lo importante es cómo va a estar al final del recorrido cuando impacte contra el suelo. [...] Y recuerda, si quieres más ciencia, solo tienes que suscribirte. Y gracias por vernos.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculino",
+  "ppm_estimado": 187,
+  "tono": "divulgativo cercano y coloquial de España ('Not bad', 'todo guay', 'lo bestia', 'agarraos'), con ironía y apelaciones directas; tramo de alarma moderada seguido de calma ('Que no cunda el pánico')",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "09:18",
+    "que": "cambia de registro: '¡Pero, pero, antes de que os vayáis!' y pasa a anunciar Cultube 2.0"
+   },
+   {
+    "t": "09:41",
+    "que": "entran voces de varios ponentes de Cultube 2.0 en clips (historiador, divulgadores; 'Hola, soy Aldo'); número exacto no determinable"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 21,
+  "cortes_por_minuto": 1.8,
+  "transiciones_tipicas": [
+   "camara que se mueve sobre escenario continuo",
+   "zoom",
+   "corte seco"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "morado de marca en fondos, turquesa/verde agua para el mar, blanco para el hielo, gris roca; rojo para alertas (Derritómetro, termómetro, 'RIESGO')",
+  "fondo_tipico": "degradado morado liso o corte transversal mar-roca-hielo en motion graphics; mapas e imágenes satelitales",
+  "personajes_dibujados": true,
+  "camara": "zooms",
+  "estado": "INFERIDO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [],
+  "musica": [],
+  "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "fondo morado liso",
+   "voz": "el nivel del mar sube; predicción de medio metro para 2100"
+  },
+  {
+   "t": "00:30",
+   "imagen": "agua turquesa vista desde dentro",
+   "voz": "expansión térmica del agua"
+  },
+  {
+   "t": "01:00",
+   "imagen": "nivel del agua con franja rayada",
+   "voz": "experimento de hielos en un vaso"
+  },
+  {
+   "t": "01:30",
+   "imagen": "rótulo 'HIELO POSADO' sobre mapa mundial con iconos de glaciares",
+   "voz": "hielo sobre continentes; 'vamos a los números'"
+  },
+  {
+   "t": "02:00",
+   "imagen": "zoom con desenfoque hacia pin rojo en Gandía",
+   "voz": "Gandía perderá dos metros y medio de playa"
+  },
+  {
+   "t": "02:30",
+   "imagen": "mapa satelital de España con costas en rojo",
+   "voz": "La Concha pierde seis metros, cuatro toallas"
+  },
+  {
+   "t": "03:00",
+   "imagen": "vídeo real de calle inundada",
+   "voz": "gota fría y medio metro más de inundación"
+  },
+  {
+   "t": "03:30",
+   "imagen": "satelital de desembocadura con iconos",
+   "voz": "Tuvalu tiene que importar comida"
+  },
+  {
+   "t": "04:00",
+   "imagen": "satelital de delta con franja costera verde",
+   "voz": "Egipto y Bangladesh: 10 % de cultivos inundados"
+  },
+  {
+   "t": "04:30",
+   "imagen": "pantalla 'DERRITÓMETRO' con globo rojo",
+   "voz": "Groenlandia elevaría el mar 6-7 m"
+  },
+  {
+   "t": "05:00",
+   "imagen": "'DERRITÓMETRO' con 'INVIABLE'",
+   "voz": "la Antártida no se derretirá por completo, pero sí en parte"
+  },
+  {
+   "t": "05:30",
+   "imagen": "vídeo real de hielo roto (British Antarctic Survey)",
+   "voz": "los desprendimientos no son lo que más sube el mar"
+  },
+  {
+   "t": "06:00",
+   "imagen": "corte de glaciar con nube que nieva y flecha",
+   "voz": "lo que preocupa es que se rompa el equilibrio"
+  },
+  {
+   "t": "06:30",
+   "imagen": "flechas y rótulo 'CONTRAFUERTE', termómetro",
+   "voz": "las plataformas frenan el flujo; si se rompen, se acelera"
+  },
+  {
+   "t": "07:00",
+   "imagen": "corte de glaciar sobre roca con línea discontinua",
+   "voz": "la roca forma un bol bajo el nivel del mar"
+  },
+  {
+   "t": "07:30",
+   "imagen": "flecha negra y franja roja bajo el glaciar, termómetro",
+   "voz": "subida de varios metros si el agua se calienta"
+  },
+  {
+   "t": "08:00",
+   "imagen": "silueta blanca ante playa al atardecer",
+   "voz": "los de la costa, tranquilos; cientos o miles de años"
+  },
+  {
+   "t": "08:30",
+   "imagen": "chimenea con gráficos circulares: efecto invernadero, temperatura, acidificación, nivel del mar",
+   "voz": "aunque dejemos de emitir, seguirá subiendo"
+  },
+  {
+   "t": "09:00",
+   "imagen": "iconos de energía eólica, nuclear, solar y fusión sobre morado",
+   "voz": "habrá que devolver la temperatura o mitigar daños"
+  },
+  {
+   "t": "09:30",
+   "imagen": "selfie del creador con 'CULTUBE 2.0'",
+   "voz": "retransmisión de Cultube 2.0 en el canal del IFT"
+  },
+  {
+   "t": "10:00",
+   "imagen": "diapositiva 'Un historiador hablando de batallas, revoluciones y guerras...' con ponente",
+   "voz": "clip de un historiador divulgador"
+  },
+  {
+   "t": "10:30",
+   "imagen": "ponente de pelo largo en escenario",
+   "voz": "clip sobre transmitir mensajes de forma creativa"
+  },
+  {
+   "t": "11:00",
+   "imagen": "selfie del creador",
+   "voz": "enlace en la descripción; 'lo hicimos con mucho amor'"
+  }
+ ],
+ "no_procesado": "Sonido (música y SFX) no codificado por instrucción. Entre fotogramas hay 15 s sin ver: no sé si las toallas, el vaso de hielo o el bol se dibujan. El ppm (187) incluye los clips de Cultube con otras voces; solo la narración hasta 09:23 da ≈184. Errores probables de Whisper: 'cuerda de París' (= acuerdo de París), 'Lavarrosa' (= La Barrosa), 'barrera de hielo del Ártico' en 06:38 mientras el fotograma 06:45 rotula 'LARSEN B' (Antártida): no puedo saber si el error es de Whisper o del narrador. Algunas líneas de los clips de Cultube (10:50 'Tenía que serlo por fin, sin ver si') son ininteligibles. Género de la voz inferido (el creador visible es hombre); no se escuchó el audio.",
+ "_meta": {
+  "video_id": "zSuD10EuIrk",
+  "canal": "qf",
+  "url": "https://www.youtube.com/watch?v=zSuD10EuIrk",
+  "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos",
+  "model": "claude (codificación manual asistida)",
+  "fps": 0.067,
+  "usage": "",
+  "segundos": 0,
+  "fecha": "2026-10-13"
+ }
+}

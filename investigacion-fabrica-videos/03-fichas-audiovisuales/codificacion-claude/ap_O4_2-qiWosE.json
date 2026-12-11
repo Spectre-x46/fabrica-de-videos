@@ -1,0 +1,67 @@
+{
+ "idioma_narracion": "español (de España)",
+ "gancho": {"tipo": "otro",
+            "t_pregunta_titulo_dicha": "no",
+            "primeros_15s_que_pasa": "El presentador, en plano medio corto frente a una estantería de libros, arranca sin saludo con una definición: 'La domus era el tipo de vivienda de las clases altas romanas, una vivienda que estaba orientada a la vida pública.' Aparece el rótulo 'DOMUS' en una caja turquesa (0:05). A los ~0:15 la pantalla se divide: presentador a la izquierda e ilustración de una salutatio (romanos con toga saludándose a la puerta) con los rótulos 'SALUTATIO' y 'PATER FAMILIAS'. Gancho de definición directa; la pregunta del título no se pronuncia.",
+            "estado": "OBSERVADO"},
+ "esqueleto": {"tipo": "taxonomia con rotulos",
+               "secciones": [
+                 {"desde":"00:00","hasta":"01:26","titulo_o_tema":"Función pública de la domus: salutatio, pater familias, papel de la mujer aristócrata","rotulo_en_pantalla":"DOMUS / SALUTATIO / PATER FAMILIAS / DOMINUS"},
+                 {"desde":"01:26","hasta":"03:20","titulo_o_tema":"Recorrido por las estancias: vestibulum, atrio (compluvium, impluvium), tablinum, triclinium, peristilo, tabernae, cubicula, cisterna, letrina","rotulo_en_pantalla":"COMPLUVIUM"},
+                 {"desde":"03:20","hasta":"03:31","titulo_o_tema":"Cierre y petición de suscripción","rotulo_en_pantalla":"no"},
+                 {"desde":"03:31","hasta":"03:56","titulo_o_tema":"Promoción de la membresía del canal (botón 'Unirse')","rotulo_en_pantalla":"no"},
+                 {"desde":"03:56","hasta":"04:12","titulo_o_tema":"Promoción de un libro de Academia Play (sin voz)","rotulo_en_pantalla":"LA HISTORIA COMO NUNCA TE LA HABÍAN CONTADO"}
+               ],
+               "estado": "OBSERVADO"},
+ "protagonista": {"existe": true, "tipo": "objeto o concepto", "descripcion": "La domus romana, que se presenta primero por su función social y luego estancia por estancia sobre una única ilustración isométrica en corte. El presentador en cámara conduce, pero el tema es la casa.", "estado": "INFERIDO"},
+ "personajes": [
+   {"descripcion_visual": "Presentador real: hombre joven con barba y pelo castaño, camiseta blanca, frente a una estantería blanca con libros; habla mirando a cámara", "rol": "presentador en cámara y narrador", "apariciones": ["00:00","00:05","00:15","00:30","00:45","01:00","01:15","01:30","03:30"], "habla": true},
+   {"descripcion_visual": "Romanos dibujados con toga blanca (uno con toga verde-amarilla) saludándose en la puerta de una casa", "rol": "ilustran la salutatio de los clientes al pater familias", "apariciones": ["00:15"], "habla": false}
+ ],
+ "analogias": [
+   {"t":"01:59","concepto":"tablinum","metafora_u_objeto_cotidiano":"'una especie de despacho'","se_dibuja_literalmente": false, "estado":"OBSERVADO"},
+   {"t":"03:12","concepto":"letrina o lavatrina","metafora_u_objeto_cotidiano":"'algo parecido a un aseo'","se_dibuja_literalmente": false, "estado":"OBSERVADO"}
+ ],
+ "texto_en_pantalla": {"proporcion_estimada_de_tiempo_con_texto": "30 %",
+                       "tipos": ["palabra clave","otro"],
+                       "ejemplos": [
+                         {"t":"00:05","texto":"DOMUS"},
+                         {"t":"00:15","texto":"SALUTATIO"},
+                         {"t":"00:15","texto":"PATER FAMILIAS"},
+                         {"t":"01:00","texto":"DOMINUS"},
+                         {"t":"01:45","texto":"COMPLUVIUM"},
+                         {"t":"03:45","texto":"4,99 € al mes"}
+                       ],
+                       "estado": "OBSERVADO"},
+ "material_real": {"usa_fotos_o_video_real": true,
+                   "ejemplos": [
+                     {"t":"00:00","que":"vídeo real del presentador hablando a cámara en su estudio con estantería (0:00-1:30 y de nuevo 3:30)","credito_visible":"no"},
+                     {"t":"03:45","que":"captura de pantalla de YouTube con el cuadro de membresía del canal ('4,99 € al mes')","credito_visible":"no"},
+                     {"t":"04:00","que":"manos reales sobre un libro de Academia Play ('La historia como nunca te la habían contado') con superposición de color","credito_visible":"no"}
+                   ],
+                   "estado": "OBSERVADO"},
+ "humor": {"chistes_verbales": [], "chistes_visuales": [], "estado": "OBSERVADO"},
+ "cierre": {"desde":"03:20","tipo": ["llamado a la accion"],
+            "cita": "Bien, pues a grandes rasgos así funcionaba una domus romana. Si te ha gustado este vídeo, por favor suscríbete a nuestro canal de YouTube.",
+            "estado": "OBSERVADO"},
+ "narracion": {"n_voces": 1, "genero_voz": "masculina", "ppm_estimado": 156, "tono": "expositivo y cercano, de profesor que habla a cámara; registro de divulgación escolar", "acotaciones_o_cambios_de_voz": [
+     {"t":"00:57","que":"autorreferencia del presentador: 'como acabo de decir'"},
+     {"t":"03:31","que":"pasa a tono promocional para la membresía del canal ('¿Quieres ser miembro del canal?')"}
+   ], "estado": "OBSERVADO"},
+ "montaje": {"n_cortes_estimado": 6, "cortes_por_minuto": 1.4, "transiciones_tipicas": ["corte seco","camara que se mueve sobre escenario continuo"], "estado": "OBSERVADO"},
+ "estilo_visual": {"tecnica": "mixto", "paleta": "ilustración en tonos tierra (tejados marrones/ocres), rosa, verde y lila pálidos con contorno negro; rótulos en cajas turquesa con letra blanca; vídeo del presentador con fondo blanco y libros", "fondo_tipico": "dos registros: presentador en cámara ante una estantería, y una única ilustración isométrica en corte de la domus sobre fondo blanco en la que se resalta cada estancia (el resto queda desvaído) y una mano real con rotulador de Academia Play va coloreando partes (2:30-3:15)", "personajes_dibujados": true, "camara": "fija", "estado": "OBSERVADO"},
+ "sonido_no_verificado": {"sfx": [], "musica": [], "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"},
+ "linea_de_tiempo_30s": [
+   {"t":"00:00","imagen":"presentador en cámara ante estantería","voz":"definición de domus, vivienda orientada a la vida pública"},
+   {"t":"00:30","imagen":"presentador en cámara","voz":"aristócratas con varias casas y docenas o cientos de esclavos"},
+   {"t":"01:00","imagen":"presentador con rótulo 'DOMINUS'","voz":"la mujer atiende la casa y a los visitantes del dominus"},
+   {"t":"01:30","imagen":"presentador en cámara (corte a la ilustración a los 01:30.7)","voz":"vestibulum, lugar de recepción"},
+   {"t":"02:00","imagen":"ilustración isométrica de la domus con el atrio resaltado","voz":"tablinum, despacho del dueño"},
+   {"t":"02:30","imagen":"ilustración con una mano real coloreando una estancia","voz":"triclinium y banquetes; segundo atrio"},
+   {"t":"03:00","imagen":"domus casi completa con peristilo y ciprés; mano dibujando","voz":"cubicula; cisterna"},
+   {"t":"03:30","imagen":"presentador en cámara, encuadre más cerrado","voz":"petición de suscripción y membresía"},
+   {"t":"04:00","imagen":"manos sobre el libro 'La historia como nunca te la habían contado' con superposición turquesa","voz":"sin voz en la transcripción"}
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. Solo 6 cortes duros medidos (90.7, 211.8, 214.6, 227.5, 235.6, 236.9 s); el paso de la ilustración al presentador entre 03:15 y 03:30 y la pantalla dividida de 00:15 no figuran como cortes medidos, así que probablemente son transiciones suaves (deslizamiento o fundido) que no puedo ver entre fotogramas. Solo un rótulo de estancia ('COMPLUVIUM') cae en un fotograma: los demás nombres de estancias se oyen pero no puedo confirmar si aparecen escritos. La transcripción termina en 03:55 y el video dura 04:12: el tramo final (libro) no tiene voz transcrita. El título del video ('¿Cómo vivían los romanos adinerados?') no se pronuncia; el contenido trata casi solo de la casa (domus).",
+ "_meta": {"video_id": "O4_2-qiWosE", "canal": "ap", "url": "https://www.youtube.com/watch?v=O4_2-qiWosE", "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos", "model": "claude (codificación manual asistida)", "fps": 0.067, "usage": "", "segundos": 0, "fecha": "2026-10-13"}
+}

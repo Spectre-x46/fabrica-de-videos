@@ -1,0 +1,15 @@
+[
+ {
+  "titulo_referencia": "Barco insumergible",
+  "pasos": [
+   {"orden": 1, "inicio": 0.0, "funcion": "gancho", "que_hace": "Abre con un hecho chocante y una pregunta que el espectador cree poder responder."},
+   {"orden": 2, "inicio": 0.15, "funcion": "creencia", "que_hace": "Dice en voz alta la respuesta obvia que casi todos darían."},
+   {"orden": 3, "inicio": 0.3, "funcion": "giro", "que_hace": "Muestra un detalle que la respuesta obvia no explica y deja la duda abierta."},
+   {"orden": 4, "inicio": 0.55, "funcion": "revelación", "que_hace": "Entrega la causa escondida, ligada a algo pequeño y concreto que se puede mirar."},
+   {"orden": 5, "inicio": 0.75, "funcion": "personaje", "que_hace": "Pone a una persona real frente a esa causa sin saberlo."},
+   {"orden": 6, "inicio": 0.9, "funcion": "cierre", "que_hace": "Vuelve al espectador y le cambia cómo va a mirar un objeto cotidiano."}
+  ],
+  "recursos": ["Pregunta al espectador antes de cada respuesta", "Contradice la respuesta obvia con un detalle"],
+  "cierre": "Termina hablándole al espectador y llevándole la causa escondida a un objeto que tiene cerca."
+ }
+]

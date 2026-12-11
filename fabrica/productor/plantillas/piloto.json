@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "notice": "Plantilla sintética pendiente; no prueba hechos ni aprobación del canal.",
+  "templates": [
+    {
+      "schema_version": 1,
+      "episode_id": "ejemplo-sintetico",
+      "scene": "S01",
+      "question": "¿Qué cambia entre dos condiciones comparables?",
+      "information": "Describir las condiciones con evidencia antes de comparar.",
+      "emotion": "Curiosidad",
+      "visible_action": "Mostrar simultáneamente las dos condiciones y el paso del tiempo.",
+      "sound_pause": "Aire antes de pedir la predicción.",
+      "evidence_ids": [],
+      "recreation": true,
+      "resource_ids": [],
+      "anchor_ids": [],
+      "state": "pendiente",
+      "metadata": {
+        "synthetic": true,
+        "factual": false,
+        "resources": {},
+        "continuity": {
+          "S04": {
+            "path": "REEMPLAZAR-S04.json",
+            "sha256": null,
+            "purpose": "Mecanismo: estufa y tapa"
+          },
+          "S06": {
+            "path": "REEMPLAZAR-S06.json",
+            "sha256": null,
+            "purpose": "Mecanismo: transferencia al tacto"
+          },
+          "S05": {
+            "path": "REEMPLAZAR-S05.json",
+            "sha256": null,
+            "purpose": "Regreso a la composición de las dos condiciones"
+          }
+        },
+        "review": null
+      }
+    },
+    {
+      "schema_version": 1,
+      "episode_id": "ejemplo-sintetico",
+      "scene": "S03",
+      "question": "¿Qué ocurre cuando la predicción falla?",
+      "information": "Preservar el pasaje y fuentes del guion aprobado.",
+      "emotion": "Expectativa y anticlimax",
+      "visible_action": "La imagen responde a la apuesta con el dato observado.",
+      "sound_pause": "Silencio breve antes del resultado; decidir en escucha.",
+      "evidence_ids": [],
+      "recreation": true,
+      "resource_ids": [],
+      "anchor_ids": [],
+      "state": "pendiente",
+      "metadata": {
+        "synthetic": true,
+        "factual": false,
+        "resources": {},
+        "continuity": {
+          "S04": {
+            "path": "REEMPLAZAR-S04.json",
+            "sha256": null,
+            "purpose": "Mecanismo: estufa y tapa"
+          },
+          "S06": {
+            "path": "REEMPLAZAR-S06.json",
+            "sha256": null,
+            "purpose": "Mecanismo: transferencia al tacto"
+          },
+          "S05": {
+            "path": "REEMPLAZAR-S05.json",
+            "sha256": null,
+            "purpose": "Regreso a la composición de las dos condiciones"
+          }
+        },
+        "review": null
+      }
+    }
+  ]
+}

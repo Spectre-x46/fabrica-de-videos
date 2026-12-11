@@ -1,0 +1,67 @@
+{
+ "umbral_voz_db": -39.8,
+ "voz_p90_db": -25.8,
+ "pausas_voz_>=0.7s": [
+  {
+   "desde": "2:32.60",
+   "hasta": "2:35.50",
+   "dur_s": 2.9,
+   "nivel_fullband_db": -73.5
+  }
+ ],
+ "hueco 0:59-1:03 (tras 'Mira, qué a gusto')": {
+  "fullband_db": -29.4,
+  "voz_banda_db": -32.1
+ },
+ "tras última frase 2:22-2:32 (cierre musical)": {
+  "fullband_db": -24.2,
+  "voz_banda_db": -28.1
+ },
+ "inicio 0:00-0:03 antes/durante primera frase": {
+  "fullband_db": -27.6,
+  "voz_banda_db": -30.3
+ },
+ "voz_nivel_medio_db_cuando_habla": -27.0,
+ "transitorios_graves_>12dB": [
+  {
+   "t": "1:05.00",
+   "+dB": 12.7
+  },
+  {
+   "t": "2:06.40",
+   "+dB": 19.9
+  },
+  {
+   "t": "2:09.00",
+   "+dB": 20.8
+  },
+  {
+   "t": "2:28.10",
+   "+dB": 13.9
+  },
+  {
+   "t": "2:29.30",
+   "+dB": 15.0
+  },
+  {
+   "t": "2:29.80",
+   "+dB": 14.1
+  },
+  {
+   "t": "2:30.80",
+   "+dB": 21.5
+  },
+  {
+   "t": "2:31.30",
+   "+dB": 25.0
+  },
+  {
+   "t": "2:31.80",
+   "+dB": 25.2
+  },
+  {
+   "t": "2:32.30",
+   "+dB": 16.3
+  }
+ ]
+}

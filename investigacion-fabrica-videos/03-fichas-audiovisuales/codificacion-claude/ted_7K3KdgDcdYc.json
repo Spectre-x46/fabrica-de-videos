@@ -1,0 +1,117 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "escena narrativa",
+  "t_pregunta_titulo_dicha": "00:49 (paráfrasis, no literal: \"But where did it come from?\")",
+  "primeros_15s_que_pasa": "00:00 logo TED-Ed sobre blanco; 00:05 epígrafe en texto negro sobre blanco: \"Forget art. Put your trust in ice cream.\" - Charles Baxter, The Feast of Love. Desde 00:07 la voz abre una escena: una tarde de primavera de 1963, dos hombres enviados por la CIA se cuelan en la cafetería del hotel Habana Libre; el fotograma 00:15 muestra esa cafetería dibujada (barra roja, clientes en sofás). La anécdota del intento de envenenar el batido de Fidel Castro dura hasta 00:43 y solo entonces se plantea la pregunta del video.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "cronologia",
+  "secciones": [
+   {"desde": "00:00", "hasta": "00:07", "titulo_o_tema": "Logo y epígrafe de Charles Baxter", "rotulo_en_pantalla": "\"Forget art. Put your trust in ice cream.\""},
+   {"desde": "00:07", "hasta": "00:43", "titulo_o_tema": "Anécdota: la CIA intenta envenenar el batido de Fidel Castro (1963)", "rotulo_en_pantalla": "no (en 00:30 el envase dice \"HELADO\")"},
+   {"desde": "00:43", "hasta": "00:51", "titulo_o_tema": "Planteamiento: el lugar del helado en la historia y pregunta por su origen", "rotulo_en_pantalla": "no"},
+   {"desde": "00:51", "hasta": "01:35", "titulo_o_tema": "Antigüedad: postres helados de élites (Roma, India mogol, China Tang); hielo de glaciares y enfriamiento radiativo persa", "rotulo_en_pantalla": "MUGHAL INDIA"},
+   {"desde": "01:35", "hasta": "02:14", "titulo_o_tema": "Del sharbat persa a Europa y la receta láctea de Antonio Latini (1692)", "rotulo_en_pantalla": "SHARBAT; FIRST ICE CREAM"},
+   {"desde": "02:14", "hasta": "02:43", "titulo_o_tema": "Siglo XVIII: llega a Norteamérica, pero sigue siendo de clases altas (gasto de George Washington)", "rotulo_en_pantalla": "no"},
+   {"desde": "02:43", "hasta": "03:25", "titulo_o_tema": "Edad de oro en EE. UU.: máquina de Nancy Johnson (1843) y comercio de hielo de Frederick Tudor", "rotulo_en_pantalla": "no"},
+   {"desde": "03:25", "hasta": "04:20", "titulo_o_tema": "Masificación: vendedores italianos, fuentes de soda, Ley Seca, refrigeración doméstica y camiones", "rotulo_en_pantalla": "SODA FOUNTAIN"},
+   {"desde": "04:20", "hasta": "04:33", "titulo_o_tema": "Conclusión con juego de palabras", "rotulo_en_pantalla": "no"},
+   {"desde": "04:35", "hasta": "04:55", "titulo_o_tema": "Promoción de otros videos sobre historia de comidas y tarjeta final", "rotulo_en_pantalla": "no determinable"}
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "objeto o concepto",
+  "descripcion": "El helado como hilo conductor que se sigue a través de épocas y lugares; no hay un personaje que acompañe todo el video (Castro solo aparece en el gancho).",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {"descripcion_visual": "Hombre barbudo con gorra militar verde oliva y uniforme verde, sonriente, come con cuchara de un envase rotulado \"HELADO\" (Fidel Castro)", "rol": "figura histórica de la anécdota de apertura", "apariciones": ["00:30"], "habla": false},
+  {"descripcion_visual": "Rey/noble barbudo con corona dorada y manga naranja con bordado, señala hacia montañas nevadas por donde suben trabajadores en fila", "rol": "nobleza mediterránea que manda a recoger hielo de glaciar", "apariciones": ["01:15"], "habla": false},
+  {"descripcion_visual": "Grupo de damas y caballeros de época (sombrero de copa, monóculo, bigote blanco, bolsa con signo $, sombrero con plumas rojas) comiendo helado", "rol": "clases altas del siglo XVIII-XIX que podían pagar helado", "apariciones": ["02:30"], "habla": false},
+  {"descripcion_visual": "Rey con corona, capa roja y cetro de pie sobre una pirámide de bloques naranjas (bloques de hielo)", "rol": "Frederick Tudor, el 'Ice King'", "apariciones": ["03:15"], "habla": false},
+  {"descripcion_visual": "Boticario de pelo blanco y bata blanca tras un mostrador con frascos, matraces y vasos de helado", "rol": "droguistas que inventan la fuente de soda", "apariciones": ["03:45"], "habla": false},
+  {"descripcion_visual": "Niño/a de pelo castaño y camiseta naranja que sostiene un cono de helado verde", "rol": "consumidor actual, imagen de cierre", "apariciones": ["04:30"], "habla": false}
+ ],
+ "analogias": [
+  {"t": "03:15", "concepto": "Frederick Tudor dominando el comercio de hielo (apodo 'Ice King')", "metafora_u_objeto_cotidiano": "un rey con corona y cetro en lo alto de una pirámide de bloques de hielo", "se_dibuja_literalmente": true, "estado": "OBSERVADO"}
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "≈35 % (texto visible en 7 de 20 fotogramas)",
+  "tipos": ["cita", "palabra clave", "otro"],
+  "ejemplos": [
+   {"t": "00:05", "texto": "“Forget art. Put your trust in ice cream.” - Charles Baxter, The Feast of Love"},
+   {"t": "00:30", "texto": "HELADO"},
+   {"t": "01:00", "texto": "MUGHAL INDIA"},
+   {"t": "01:45", "texto": "SHARBAT"},
+   {"t": "02:15", "texto": "FIRST ICE CREAM"},
+   {"t": "04:00", "texto": "SODA FOUNTAIN"}
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": false,
+  "ejemplos": [],
+  "estado": "OBSERVADO (en los 20 fotogramas solo hay dibujo; lo que pasa entre fotogramas no se ve)"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {"t": "00:22", "cita": "Fidel Castro, the Cuban leader who was known to devour up to 18 scoops of ice cream after lunch."},
+   {"t": "00:35", "cita": "foiling the CIA's plan and granting Castro many more days to satiate his sweet tooth."},
+   {"t": "01:51", "cita": "began creating their own chocolate, pinecone, and even eggplant-flavored takes on the refreshment."},
+   {"t": "04:24", "cita": "one thing is certain — our love for ice cream will never thaw."}
+  ],
+  "chistes_visuales": [
+   {"t": "00:05", "que": "Epígrafe irónico de Charles Baxter: \"Forget art. Put your trust in ice cream.\""},
+   {"t": "00:30", "que": "Castro caricaturizado, sonriente, devorando helado de un pote rotulado \"HELADO\""},
+   {"t": "02:30", "que": "Caricatura del rico con sombrero de copa, monóculo y bolsa de dinero con $ mientras come helado"}
+  ],
+  "estado": "OBSERVADO (citas en transcripción; intención humorística INFERIDA)"
+ },
+ "cierre": {
+  "desde": "04:20",
+  "tipo": ["chiste", "frase memorable", "dato extra", "tarjeta de videos"],
+  "cita": "Today, ice cream continues to take on new forms. And while some of its mysteries may never be solved, one thing is certain — our love for ice cream will never thaw. [04:35] Did you know that popcorn generates almost 40% of all movie theater profits? Or that archaeologists have found dumplings in sites dating back a thousand years? Keep exploring the history of your favorite foods with these videos.",
+  "estado": "OBSERVADO (voz en transcripción; 04:45 fotograma con recuadro rosa vacío sobre celeste, compatible con tarjeta final: INFERIDO)"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "no determinable (solo transcripción, sin escucha)",
+  "ppm_estimado": 148,
+  "tono": "informativo y ligero, con guiños humorísticos; narrador en tercera persona",
+  "acotaciones_o_cambios_de_voz": [],
+  "estado": "INFERIDO (684 palabras entre 00:07 y 04:44; una sola voz deducida de la transcripción continua)"
+ },
+ "montaje": {
+  "n_cortes_estimado": 69,
+  "cortes_por_minuto": 14.0,
+  "transiciones_tipicas": ["corte seco", "otro: ráfagas de 'cortes' separados ~0,08 s (00:22-00:23, 00:39-00:41, 01:10-01:12, 01:46, 03:22-03:23, 03:25) que sugieren transiciones animadas o parpadeos más que planos nuevos"],
+  "estado": "OBSERVADO (conteo medido: 69 líneas / 4,92 min); tipo de transición INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "pasteles y tonos saturados apagados: crema, celeste, verde salvia, rosa salmón, amarillo mostaza, morado, rojo; contorno negro fino",
+  "fondo_tipico": "fondo liso de un color (crema, celeste, verde, amarillo) con un objeto o personaje centrado; algunos escenarios completos (cafetería, montañas, cielo nocturno)",
+  "personajes_dibujados": true,
+  "camara": "no determinable (composiciones centradas sugieren cámara mayormente fija: INFERIDO)",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {"sfx": [], "musica": [], "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"},
+ "linea_de_tiempo_30s": [
+  {"t": "00:00", "imagen": "logo TED-Ed sobre blanco", "voz": "sin voz"},
+  {"t": "00:30", "imagen": "Castro con gorra verde come de un pote \"HELADO\"", "voz": "la píldora se congela en el serpentín y se rompe; falla el plan de la CIA"},
+  {"t": "01:00", "imagen": "globo terráqueo con rótulo \"MUGHAL INDIA\" sobre verde", "voz": "postres helados en Roma, India mogol y China Tang, para élites"},
+  {"t": "01:30", "imagen": "losa de hielo humeante bajo cielo estrellado", "voz": "enfriamiento radiativo nocturno de piscinas persas"},
+  {"t": "02:00", "imagen": "manos sostienen un recipiente rojo y echan un trozo marrón", "voz": "versiones europeas del sharbat; Antonio Latini, 1692"},
+  {"t": "02:30", "imagen": "damas y caballeros de época comen helado; rico con bolsa $", "voz": "seguía siendo de clases altas; ingredientes caros"},
+  {"t": "03:00", "imagen": "tejado morado en triángulo (detalle de escena)", "voz": "máquina de manivela de Nancy Johnson, 1843"},
+  {"t": "03:30", "imagen": "globo terráqueo con Europa en colores", "voz": "inmigrantes italianos venden helado en Londres, Glasgow y Nueva York"},
+  {"t": "04:00", "imagen": "edificio rojo rotulado \"SODA FOUNTAIN\"", "voz": "Ley Seca: salones y cerveceras se pasan al helado"},
+  {"t": "04:30", "imagen": "niño/a sostiene un cono de helado verde", "voz": "remate: 'our love for ice cream will never thaw'"}
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. Género y tono de voz no audibles (solo transcripción). Entre fotogramas hay 15 s sin ver: no se sabe si hay material real, mapas animados o texto adicional en esos intervalos. La transcripción escribe 'charbat' y 'Lattini' (Whisper), mientras el rótulo dice 'SHARBAT'. El conteo de cortes incluye ráfagas de detecciones consecutivas que probablemente no son planos distintos. El contenido exacto de la tarjeta final (04:45) no se distingue.",
+ "_meta": {"video_id": "7K3KdgDcdYc", "canal": "ted", "url": "https://www.youtube.com/watch?v=7K3KdgDcdYc", "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos", "model": "claude (codificación manual asistida)", "fps": 0.067, "usage": "", "segundos": 0, "fecha": "2026-10-13"}
+}

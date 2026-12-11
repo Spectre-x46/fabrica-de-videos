@@ -1,0 +1,629 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "repeticiones": [
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "Van Helmont ilustrado pensativo sosteniendo una balanza; antes maceta con árbol creciendo",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El misterio de dónde sale la masa del árbol si la tierra pesaba casi lo mismo plantea un gancho inicial excelente."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:00",
+      "quien_esta_en_pantalla": "graduados con birrete de espaldas frente a un tronco caído; antes laboratorio con balanza y libro",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Mencionar que graduados de Harvard y MIT fallaban la misma pregunta valida la duda del espectador."
+     },
+     {
+      "desde": "01:00",
+      "hasta": "01:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El detalle de secar la tierra en el horno para pesarla con rigor histórico le da peso y seriedad al relato."
+     },
+     {
+      "desde": "01:30",
+      "hasta": "02:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Invita al espectador a adivinar cuánto peso perdió la tierra antes del golpe de efecto de la balanza."
+     },
+     {
+      "desde": "02:00",
+      "hasta": "02:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La comparación gráfica entre 60 gramos de tierra y 75 kilos de sauce resalta visualmente el enigma."
+     },
+     {
+      "desde": "02:30",
+      "hasta": "03:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El ejemplo de la esponja seca explica de forma cotidiana por qué el agua sola no puede explicar toda la madera."
+     },
+     {
+      "desde": "03:00",
+      "hasta": "03:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El desglose elemental demuestra de forma tajante que la mitad de la masa es carbono y no viene del agua."
+     },
+     {
+      "desde": "03:30",
+      "hasta": "04:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El experimento de quemar carbón y ver desaparecer la masa hacia el gas introduce el concepto con elegancia."
+     },
+     {
+      "desde": "04:00",
+      "hasta": "04:30",
+      "quien_esta_en_pantalla": "Van Helmont ilustrado pensativo con balanza; antes manuscrito abierto",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Muestra la fascinante ironía de que la pista clave estaba a apenas dos páginas de distancia en su propio libro."
+     },
+     {
+      "desde": "04:30",
+      "hasta": "05:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Resume de manera ágil los experimentos posteriores con la campana de vidrio, la menta y la vela."
+     },
+     {
+      "desde": "05:00",
+      "hasta": "05:30",
+      "quien_esta_en_pantalla": "Van Helmont ilustrado pensativo; antes texto esquemático de fotosíntesis",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Sintetiza la fórmula de la fotosíntesis reconociendo lo que Van Helmont acertó y lo que le faltó."
+     },
+     {
+      "desde": "05:30",
+      "hasta": "06:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Pesar el aire de una habitación cotidiana y obtener 60 kilos derriba con fuerza el prejuicio de que el aire es ingrávido."
+     },
+     {
+      "desde": "06:00",
+      "hasta": "06:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "La analogía de las cuatro personas en un estadio lleno y la piscina olímpica de aire es sumamente gráfica y memorable."
+     },
+     {
+      "desde": "06:30",
+      "hasta": "07:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Llevar la escala a los alerces milenarios de Chile conecta los cálculos químicos con la inmensidad del bosque real."
+     },
+     {
+      "desde": "07:00",
+      "hasta": "07:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La analogía de la boleta organiza todo lo aprendido antes de poner a prueba la teoría quemando madera seca."
+     },
+     {
+      "desde": "07:30",
+      "hasta": "08:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Ver consumirse la madera en la balanza dejando solo la pizca de ceniza mineral cierra el ciclo experimental a la perfección."
+     },
+     {
+      "desde": "08:00",
+      "hasta": "08:31",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El cierre con el zapallo gigante en el patio transfiere el aprendizaje directamente a un objeto cotidiano."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "El video sostiene una narrativa fascinante, dosifica las revelaciones con precisión y las aterriza con recursos visuales impecables."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 3,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 5,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Un ejemplo sobresaliente de divulgación científica que desarma una concepción errónea arraigada a través de historia, método y metáforas brillantes. La animación sobria y el tono calmo pero incisivo mantienen el interés de principio a fin."
+   },
+   "uso": {
+    "promptTokenCount": 46778,
+    "candidatesTokenCount": 2837,
+    "totalTokenCount": 53239,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 46319
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "thoughtsTokenCount": 3624,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "Van Helmont pensativo sosteniendo una balanza",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El enigma inicial sobre de dónde salió la masa del árbol plantea una premisa intrigante de inmediato."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:00",
+      "quien_esta_en_pantalla": "tres graduados de espaldas mirando un árbol caído",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Citar el documental donde graduados de Harvard y el MIT fallan en responder valida la intuición errónea del espectador."
+     },
+     {
+      "desde": "01:00",
+      "hasta": "01:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Muestra la recreación del pesaje de tierra en el horno y el montaje del sauce en la maceta."
+     },
+     {
+      "desde": "01:30",
+      "hasta": "02:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El resultado numérico de que solo faltan 60 gramos de tierra genera sorpresa y derriba la hipótesis del suelo."
+     },
+     {
+      "desde": "02:00",
+      "hasta": "02:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "La comparación gráfica de barras entre 60 gramos y 75 kilos sintetiza visualmente la magnitud del misterio."
+     },
+     {
+      "desde": "02:30",
+      "hasta": "03:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "La analogía de la esponja húmeda aclara por qué no todo el peso restante puede atribuirse únicamente al agua líquida."
+     },
+     {
+      "desde": "03:00",
+      "hasta": "03:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "El desglose elemental de la madera seca revela que casi la mitad es carbono, elemento ausente en el agua."
+     },
+     {
+      "desde": "03:30",
+      "hasta": "04:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Relata el experimento con carbón encendido donde casi toda la masa se pierde en forma de gas."
+     },
+     {
+      "desde": "04:00",
+      "hasta": "04:30",
+      "quien_esta_en_pantalla": "Van Helmont pensativo sosteniendo una balanza",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Explica la ironía histórica de que el autor tenía las dos piezas del rompecabezas en su propio libro sin conectarlas."
+     },
+     {
+      "desde": "04:30",
+      "hasta": "05:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Resume los experimentos históricos posteriores con campanas de vidrio que vincularon plantas, luz y aire fijo."
+     },
+     {
+      "desde": "05:00",
+      "hasta": "05:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Muestra el esquema de la fotosíntesis con dióxido de carbono, agua y luz produciendo azúcar y liberando oxígeno."
+     },
+     {
+      "desde": "05:30",
+      "hasta": "06:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La ilustración de una habitación convencional pesando 60 kilos de aire refuta tangiblemente la idea de que el aire no pesa."
+     },
+     {
+      "desde": "06:00",
+      "hasta": "06:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Las metáforas del estadio y la piscina olímpica dimensionan lo escaso que es el CO2 y el volumen colosal que filtra un árbol."
+     },
+     {
+      "desde": "06:30",
+      "hasta": "07:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Escala el concepto a un bosque de alerces milenarios para ilustrar la enorme acumulación de carbono atmosférico."
+     },
+     {
+      "desde": "07:00",
+      "hasta": "07:30",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La quema del trozo de madera en la balanza corrobora de forma experimental y directa toda la deducción previa."
+     },
+     {
+      "desde": "07:30",
+      "hasta": "08:00",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Sintetiza la respuesta a la pregunta del inicio mostrando que solo una pizca de ceniza provenía del suelo."
+     },
+     {
+      "desde": "08:00",
+      "hasta": "08:31",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Traslada el mismo dilema a una calabaza gigante del huerto, desafiando al espectador a aplicar lo aprendido."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "El ritmo narrativo es constante, las analogías visuales están bien construidas y cada tramo aporta un dato que resuelve progresivamente el enigma sin rodeos innecesarios."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 3,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es una pieza de divulgación con una progresión lógica impecable y apoyos visuales que clarifican conceptos contraintuitivos con gran elegancia. Aunque carece de un presentador humano continuo en cámara, la historia histórica y las analogías cotidianas sostienen el interés de principio a fin."
+   },
+   "uso": {
+    "promptTokenCount": 46778,
+    "candidatesTokenCount": 2483,
+    "totalTokenCount": 50061,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 46319
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "thoughtsTokenCount": 800,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "nadie al inicio (maceta en patio), luego Jan Baptist van Helmont pensativo sosteniendo una balanza",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "El dilema inicial del árbol que gana 80 kilos sin que baje la tierra plantea un misterio inmediato y visualmente claro."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "01:00",
+      "quien_esta_en_pantalla": "nadie (balanza en laboratorio, libro antiguo, maceta), luego tres graduados universitarios de espaldas",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El dato de que graduados de Harvard y el MIT dudaban del origen de la masa del árbol refuerza la relevancia del problema."
+     },
+     {
+      "desde": "01:00",
+      "hasta": "01:30",
+      "quien_esta_en_pantalla": "nadie (estudiantes de espaldas, luego balanza, horno con bandeja de tierra y maceta con sauce)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Empieza el detalle riguroso del experimento histórico pesando la tierra seca y el sauce inicial."
+     },
+     {
+      "desde": "01:30",
+      "hasta": "02:00",
+      "quien_esta_en_pantalla": "nadie (sauce bajo la lluvia con tapa agujereada, luego balanza en el laboratorio)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "Invita a apostar cuánto peso perdió la tierra antes de mostrar el clic de la balanza con los 60 gramos."
+     },
+     {
+      "desde": "02:00",
+      "hasta": "02:30",
+      "quien_esta_en_pantalla": "nadie (sauce crecido en la maceta, luego gráfico de barras comparando -60 g frente a +75 kg)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La comparación gráfica a escala entre 60 gramos perdidos y 75 kilos ganados hace evidente la paradoja."
+     },
+     {
+      "desde": "02:30",
+      "hasta": "03:00",
+      "quien_esta_en_pantalla": "nadie (maceta con sauce, esponja escurriendo agua sobre madera, rodaja de tronco)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La metáfora de la esponja seca ilustra muy bien por qué el agua no explica toda la masa residual."
+     },
+     {
+      "desde": "03:00",
+      "hasta": "03:30",
+      "quien_esta_en_pantalla": "nadie (desglose químico en barras sobre madera seca: hidrógeno, oxígeno, carbono; luego libro abierto)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El análisis elemental revela que casi la mitad de la masa es carbono y el agua no tiene carbono."
+     },
+     {
+      "desde": "03:30",
+      "hasta": "04:00",
+      "quien_esta_en_pantalla": "nadie (brasero con carbón al rojo vivo ardiendo en el taller, balanza con cenizas y texto 'gas')",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Conecta el enigma del sauce con el experimento en que van Helmont acuñó el término 'gas'."
+     },
+     {
+      "desde": "04:00",
+      "hasta": "04:30",
+      "quien_esta_en_pantalla": "Jan Baptist van Helmont dudando en el patio con la balanza",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Muestra la ironía histórica de tener ambas respuestas separadas por dos páginas sin lograr relacionarlas."
+     },
+     {
+      "desde": "04:30",
+      "hasta": "05:00",
+      "quien_esta_en_pantalla": "nadie (campana de vidrio con vela y menta; luego árbol en maceta)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El recuento de Priestley e Ingenhousz une las piezas del aire y la luz para cerrar la hipótesis del carbono."
+     },
+     {
+      "desde": "05:00",
+      "hasta": "05:30",
+      "quien_esta_en_pantalla": "nadie (diagrama esquemático de fotosíntesis; luego van Helmont con la balanza)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Explica la fotosíntesis sin aburrir, asignando el rol exacto a cada ingrediente y al oxígeno liberado."
+     },
+     {
+      "desde": "05:30",
+      "hasta": "06:00",
+      "quien_esta_en_pantalla": "nadie (rótulo 'el aire no pesa', habitación amueblada con medidas 4x5 m y balanza)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "Ponerle peso al aire de una habitación cotidiana (60 kg) derriba de golpe la intuición de que el aire no pesa."
+     },
+     {
+      "desde": "06:00",
+      "hasta": "06:30",
+      "quien_esta_en_pantalla": "nadie (estadio de fútbol repleto con puntos rojos y luego piscina olímpica cubierta vacía)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Las analogías del estadio y la piscina olímpica dimensionan visualmente la baja concentración de CO2."
+     },
+     {
+      "desde": "06:30",
+      "hasta": "07:00",
+      "quien_esta_en_pantalla": "nadie (bosque de alerces andinos en Chile con troncos masivos; luego maceta con el sauce)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Escalar el concepto a miles de toneladas de madera en bosques milenarios genera asombro."
+     },
+     {
+      "desde": "07:00",
+      "hasta": "07:30",
+      "quien_esta_en_pantalla": "nadie (gráfico 'Boleta del sauce', trozo de madera en platillo de balanza con fósforo encendido)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "La combustión del trozo de madera en la balanza funciona como comprobación experimental inversa impecable."
+     },
+     {
+      "desde": "07:30",
+      "hasta": "08:00",
+      "quien_esta_en_pantalla": "nadie (platillo con ceniza humeante, maceta con sauce en el patio)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Sintetiza la respuesta inicial: la ceniza coincide con los gramos de tierra y el resto vuelve al aire."
+     },
+     {
+      "desde": "08:00",
+      "hasta": "08:33",
+      "quien_esta_en_pantalla": "nadie (zapallo gigante en el huerto junto a una carretilla y fondo rural)",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El cierre con el zapallo gigante traslada la pregunta aprendida a la comida diaria del espectador."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "El video mantiene un ritmo excelente, excelente apoyo visual y un hilo narrativo que conecta historia y ciencia sin rodeos innecesarios."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 5,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un ejemplo sobresaliente de divulgación científica donde la animación, la narración y las analogías cuantitativas encajan con precisión. Desafía una intuición errónea universal paso a paso, manteniendo la curiosidad intacta de principio a fin."
+   },
+   "uso": {
+    "promptTokenCount": 46778,
+    "candidatesTokenCount": 3085,
+    "totalTokenCount": 50691,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 46319
+     }
+    ],
+    "thoughtsTokenCount": 828,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}

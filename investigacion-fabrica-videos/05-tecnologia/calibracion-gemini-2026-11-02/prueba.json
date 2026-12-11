@@ -1,0 +1,113 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "repeticiones": [
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "Una lata animada de refresco con cara y capucha tiritando de frío",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La imagen de una lata con polerón tiritando es llamativa y la pregunta despierta curiosidad."
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:10",
+      "quien_esta_en_pantalla": "La lata con polerón y otra lata normal al lado sobre un mesón de cocina",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Plantea una pregunta clara sobre un fenómeno físico cotidiano."
+     },
+     {
+      "desde": "00:10",
+      "hasta": "00:15",
+      "quien_esta_en_pantalla": "Las dos latas en la cocina siendo cubiertas por un paño a cuadros",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Cubrir las latas genera intriga por ver qué pasará con el experimento."
+     },
+     {
+      "desde": "00:15",
+      "hasta": "00:20",
+      "quien_esta_en_pantalla": "La lata descubierta goteando y la lata con polerón guiñando un ojo feliz",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El contraste visual entre la lata sudada y la abrigada desmiente la intuición común."
+     },
+     {
+      "desde": "00:20",
+      "hasta": "00:25",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La toma microscópica de las fibras textiles ilustra bien cómo funciona el aislante."
+     },
+     {
+      "desde": "00:25",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "Un niño con uniforme escolar tiritando de frío en su habitación y luego la lata abrigada",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Aterriza la explicación científica comparando la lata con el cuerpo humano."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "00:38",
+      "quien_esta_en_pantalla": "El niño pensando con cara de duda y luego rótulo del episodio completo",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "Deja una gran pregunta picando pero corta para invitar a ver el video largo."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "00:35",
+     "por_que": "Termina la narración y pasa a la placa de cierre invitando al episodio completo."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 4,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un excelente ejemplo de divulgación corta con animación atractiva y un dilema contraintuitivo bien planteado. Su único punto débil es que interrumpe la explicación final para derivar al video de formato largo."
+   },
+   "uso": {
+    "promptTokenCount": 3909,
+    "candidatesTokenCount": 1321,
+    "totalTokenCount": 6597,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 3450
+     }
+    ],
+    "thoughtsTokenCount": 1367,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}

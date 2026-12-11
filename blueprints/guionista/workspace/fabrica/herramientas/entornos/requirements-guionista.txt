@@ -1,0 +1,7 @@
+# Entorno del guionista (.venv-guionista). Pins exactos verificados el 2026-10-20
+# (blueprints/guionista/blueprint.md §11). Solo dependencias directas: pydantic arrastra su
+# pydantic-core y pip resuelve las demás transitivas (decisión registrada en §20.3).
+httpx==0.28.1
+pydantic==2.14.1
+pytest==9.1.1
+ruff==0.17.1

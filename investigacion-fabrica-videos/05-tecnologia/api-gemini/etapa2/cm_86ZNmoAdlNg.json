@@ -1,0 +1,377 @@
+{
+ "idioma_narracion": "español",
+ "gancho": {
+  "tipo": "afirmacion cotidiana",
+  "t_pregunta_titulo_dicha": "00:14",
+  "primeros_15s_que_pasa": "Se presenta la figura en plastilina de Isaac Newton afirmando su estatus científico y se lanza la pregunta que da título al video: ¿Cómo funcionan las leyes de Newton?",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "lista",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:20",
+    "titulo_o_tema": "Introducción",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:20",
+    "hasta": "01:49",
+    "titulo_o_tema": "Antecedentes históricos de la mecánica clásica",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:50",
+    "hasta": "03:05",
+    "titulo_o_tema": "Primera ley: Ley de la inercia",
+    "rotulo_en_pantalla": "1 Ley de la inercia"
+   },
+   {
+    "desde": "03:06",
+    "hasta": "04:02",
+    "titulo_o_tema": "Segunda ley: Ley fundamental de la dinámica",
+    "rotulo_en_pantalla": "2 Ley fundamental de la dinámica"
+   },
+   {
+    "desde": "04:03",
+    "hasta": "05:04",
+    "titulo_o_tema": "Tercera ley: Principio de acción y reacción",
+    "rotulo_en_pantalla": "3 Principio de la Acción y reacción"
+   },
+   {
+    "desde": "05:05",
+    "hasta": "05:33",
+    "titulo_o_tema": "Ley de la Gravitación Universal",
+    "rotulo_en_pantalla": "Ley de la Gravitación Universal"
+   },
+   {
+    "desde": "05:34",
+    "hasta": "06:34",
+    "titulo_o_tema": "Conclusiones, Einstein y cierre",
+    "rotulo_en_pantalla": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "persona real",
+  "descripcion": "Isaac Newton representado como muñeco de plastilina (claymation) con peluca gris y chaqueta roja.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Muñeco de plastilina de Isaac Newton, peluca gris larga, casaca roja, camisa blanca y pantalones verdes.",
+   "rol": "Científico central",
+   "apariciones": [
+    "00:00",
+    "00:52",
+    "01:12",
+    "01:22",
+    "01:45",
+    "06:05"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Muñeco de plastilina de Tales de Mileto con barba canosa y torso descubierto.",
+   "rol": "Filósofo / científico precursor",
+   "apariciones": [
+    "00:20"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Muñeco de plastilina de Galileo Galilei con barba y bigote largos y ropas oscuras con cuello blanco.",
+   "rol": "Científico precursor",
+   "apariciones": [
+    "00:26",
+    "00:39",
+    "06:09"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Muñeco de plastilina de Johannes Kepler con gola y barba partida.",
+   "rol": "Científico precursor",
+   "apariciones": [
+    "00:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Muñeco de plastilina de Albert Einstein con pelo y bigote blanco despeinado, camiseta blanca y pantalones cortos azules.",
+   "rol": "Científico sucesor",
+   "apariciones": [
+    "05:50",
+    "06:05"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Personajitos antropomorfos redondos de plastilina de color rosa y verde sobre patines.",
+   "rol": "Demostradores prácticos de leyes de física",
+   "apariciones": [
+    "02:04",
+    "02:09",
+    "03:25",
+    "04:19",
+    "04:30"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "02:06",
+   "concepto": "Inercia y rozamiento",
+   "metafora_u_objeto_cotidiano": "Carrito de juguete empujado en una cuadrícula plana que se frena por fricción",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "02:33",
+   "concepto": "Fuerza centrípeta e inercia orbital",
+   "metafora_u_objeto_cotidiano": "Pelota atada a un cordel girada por un muñequito",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "03:31",
+   "concepto": "Suma de vectores de fuerza e impacto",
+   "metafora_u_objeto_cotidiano": "Coches de juguete que chocan lateralmente desviando su trayectoria",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "04:19",
+   "concepto": "Acción y reacción",
+   "metafora_u_objeto_cotidiano": "Dos personas sobre patines empujándose mutuamente",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "40 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cita",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:15",
+    "texto": "¿CÓMO FUNCIONAN LAS LEYES DE NEWTON?"
+   },
+   {
+    "t": "00:21",
+    "texto": "Tales de Mileto"
+   },
+   {
+    "t": "01:50",
+    "texto": "1 Ley de la inercia"
+   },
+   {
+    "t": "01:51",
+    "texto": "ΣF=0 <=> dv/dt=0"
+   },
+   {
+    "t": "03:07",
+    "texto": "ΣF = ma"
+   },
+   {
+    "t": "04:04",
+    "texto": "F12 = -F21"
+   },
+   {
+    "t": "05:07",
+    "texto": "F = G (m1 m2)/r^2"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:28",
+    "que": "Grabado antiguo sobre experimentos de Galileo",
+    "credito_visible": "no"
+   },
+   {
+    "t": "00:58",
+    "que": "Retratos históricos pintados de Huygens, Leibniz, Halley y Hooke",
+    "credito_visible": "no"
+   },
+   {
+    "t": "04:40",
+    "que": "Video real de un coche chocando a un motociclista en un túnel",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "04:44",
+    "cita": "¡Auch!"
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "04:40",
+    "que": "Inserción de video real cómico/accidental de un motociclista que patea un coche y termina cayéndose"
+   },
+   {
+    "t": "06:08",
+    "que": "Newton subido a hombros de Galileo y Einstein subido a hombros de Newton ilustrando literalmente la cita 'a hombros de gigantes'"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "06:04",
+  "tipo": [
+   "frase memorable",
+   "llamado a la accion",
+   "patrocinador",
+   "creditos"
+  ],
+  "cita": "Si he logrado ver más lejos, ha sido porque he subido a hombros de gigantes.",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculino",
+  "ppm_estimado": 135,
+  "tono": "didáctico, dinámico y divulgativo",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "04:44",
+    "que": "Exclamación de dolor cómica ('¡Auch!')"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 35,
+  "cortes_por_minuto": 5.5,
+  "transiciones_tipicas": [
+   "corte seco",
+   "barrido"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "fondos neutros claros/blancos y cuadrículas tipo cuaderno, con muñecos de plastilina coloridos (rojo, verde, morado)",
+  "fondo_tipico": "fondo blanco minimalista o papel cuadriculado",
+  "personajes_dibujados": false,
+  "camara": "fija",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "01:05",
+    "que": "Disparo de cañón",
+    "con_que_imagen": "Cañón disparando bola"
+   },
+   {
+    "t": "01:29",
+    "que": "Golpe leve de manzana al caer",
+    "con_que_imagen": "Manzana cayendo del árbol"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:17",
+    "hasta": "06:34",
+    "caracter": "melodía acústica instrumental ligera y curiosa",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Newton en plastilina frente al sistema solar",
+   "voz": "Introducción sobre Isaac Newton y sus leyes"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Torre de Pisa y esquema copernicano",
+   "voz": "Aportaciones de Tales, Galileo y Kepler"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Científicos contemporáneos de Newton",
+   "voz": "Diálogo con Hooke, Halley, Leibniz y Huygens"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Anécdota de la manzana cayendo del árbol",
+   "voz": "Newton plantea la gravitación universal"
+  },
+  {
+   "t": "02:00",
+   "imagen": "Carro de juguete sobre cuadrícula",
+   "voz": "Explicación de la primera ley de Newton (inercia)"
+  },
+  {
+   "t": "02:30",
+   "imagen": "Muñeco girando bola atada a cordel",
+   "voz": "Inercia en órbitas y trayectorias curvas"
+  },
+  {
+   "t": "03:00",
+   "imagen": "Fórmula F=ma y cochecitos de juguete",
+   "voz": "Segunda ley de la dinámica y fuerza proporcional a aceleración"
+  },
+  {
+   "t": "03:30",
+   "imagen": "Choque de cochecitos vectorizado",
+   "voz": "Vectores de fuerza y cambio de dirección"
+  },
+  {
+   "t": "04:00",
+   "imagen": "Fórmula de acción y reacción con personajes en patines",
+   "voz": "Tercera ley de acción y reacción"
+  },
+  {
+   "t": "04:30",
+   "imagen": "Personajes chocando y video de choque real",
+   "voz": "Efectos de la acción y reacción en masas distintas"
+  },
+  {
+   "t": "05:00",
+   "imagen": "Planteamiento de fuerzas a distancia y fórmula gravitatoria",
+   "voz": "Ley de la Gravitación Universal formulada por Newton"
+  },
+  {
+   "t": "05:30",
+   "imagen": "Engranajes, cohetes y llegada de Einstein",
+   "voz": "Aplicación de las leyes y ampliación relativista de Einstein"
+  },
+  {
+   "t": "06:00",
+   "imagen": "Científicos unos sobre hombros de otros y despedida",
+   "voz": "Cita 'a hombros de gigantes' y créditos del canal"
+  }
+ ],
+ "no_procesado": "ninguno",
+ "_meta": {
+  "video_id": "86ZNmoAdlNg",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=86ZNmoAdlNg",
+  "model": "gemini-3.8-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=[ModalityTokens(modality='text', tokens=972), ModalityTokens(modality='video', tokens=34123)] grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=1022), ModalityTokens(modality='video', tokens=35856)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=35095 total_input_tokens=36878 total_output_tokens=3138 total_thought_tokens=0 total_tokens=40016 total_tool_use_tokens=0",
+  "segundos": 105.1,
+  "fecha": "2026-10-13 04:40"
+ }
+}

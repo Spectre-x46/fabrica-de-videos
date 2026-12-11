@@ -1,0 +1,66 @@
+canal,id,t,concepto,metafora,dibujada,estado
+Academia Play,EXijvhBQ-u8,00:15,EE. UU. y la URSS como potencias rivales,Tío Sam frente al oso ruso,True,OBSERVADO
+Academia Play,EXijvhBQ-u8,01:00,erosión de las relaciones ruso-estadounidenses,dos guantes de boxeo con banderas de EE. UU. y la URSS chocando,True,OBSERVADO
+Academia Play,EXijvhBQ-u8,03:25,división de Europa en dos bloques,'telón de acero' (expresión de Churchill) dibujado como línea negra sobre el mapa de Europa,True,OBSERVADO
+Academia Play,EXijvhBQ-u8,06:28,EE. UU. supera a la URSS en la carrera espacial,'les mojaron la oreja' (expresión coloquial),False,OBSERVADO
+Academia Play,O4_2-qiWosE,01:59,tablinum,'una especie de despacho',False,OBSERVADO
+Academia Play,O4_2-qiWosE,03:12,letrina o lavatrina,'algo parecido a un aseo',False,OBSERVADO
+Destripando la Historia,q1A7ardAe4o,01:45,"el carro tirado por palomas, atributo de Afrodita ('Viaja con su carro de palomas siempre', 00:26)",coche de lujo con chófer paloma trajeado,True,INFERIDO
+Kurzgesagt,W93XyXHI8Nw,09:30,riesgo que corre la humanidad,"'Humanity is like a teenager, speeding around blind corners, drunk without a seatbelt.'",no determinable,OBSERVADO (verbal); no se ve en el fotograma de 09:30 (aún muestra la escena de la tele)
+Kurzgesagt,W93XyXHI8Nw,08:16,reservar carbón fácil de extraer para una eventual recuperación,'civilization insurance' (seguro),no determinable,OBSERVADO
+Kurzgesagt,W93XyXHI8Nw,08:15,recomenzar la civilización tras el colapso,pantalla de videojuego: barra 'DISASTER HAS STRUCK' y botón 'Start Again' con cursor,True,OBSERVADO
+Kurzgesagt,W93XyXHI8Nw,00:15,logros tecnológicos de Roma,"iconos-objeto (caldera de ladrillo con fuego, bloques de hormigón) expuestos sobre pedestales como en un museo",True,OBSERVADO
+Kurzgesagt,zQGOcOUBi6s,00:07,sistema inmune y sus tipos de células,"ejército con guardias, soldados, inteligencia, fábricas de armas y comunicadores",True,"OBSERVADO (00:15 guardia con lanza y escudo, célula con cerebro)"
+Kurzgesagt,zQGOcOUBi6s,01:05,herida con un clavo oxidado que rompe la barrera de la piel,"combate de videojuego Pokémon: ""A wild RUSTY NAIL appear"", niveles y barras de HP de RUSTY NAIL y YOUR SKIN",True,OBSERVADO (01:15)
+Kurzgesagt,zQGOcOUBi6s,01:00,interacciones entre células inmunes,plano de metro con líneas de colores que conectan estaciones,True,INFERIDO (el fotograma 01:00 lo parece; la voz no lo dice)
+Kurzgesagt,zQGOcOUBi6s,02:52,célula dendrítica que presenta fragmentos del enemigo en su membrana,presentación en una pantalla de proyección ante un público de pájaros,True,INFERIDO (fotograma 03:30 con rótulo DENDRITIC CELL)
+Kurzgesagt,zQGOcOUBi6s,03:54,células B / células plasmáticas que producen anticuerpos,fábrica de armas que produce 'little weapons',False,no determinable (en 04:00-04:30 solo se ven círculos; la fábrica no aparece en los fotogramas)
+Kurzgesagt,zQGOcOUBi6s,04:19,señales de las T colaboradoras que mantienen vivas a las células B,"un jefe que anima a obreros agotados: ""Don't die yet. We still need you. Keep going.""",False,OBSERVADO (verbal); dibujo no determinable
+OverSimplified,Jl3K63Rbygw,10:35,vocabulario de origen normando como registro de clase alta,"pares de palabras cotidianas: 'come into a room' vs 'enter into a chamber', 'shirt' vs 'blouse', 'fair' vs 'beautiful'",True,OBSERVADO (10:30 normando y anglosajón frente a frente; 10:45 anglosajón con rótulo 'FAIR (ANGLO-SAXON ORIGIN)')
+OverSimplified,Jl3K63Rbygw,11:01,animales en el campo (anglosajón) vs carne en la mesa (normando),"'cows, pigs, and sheep' que se vuelven 'beef, pork, and mutton' en un banquete",no determinable,OBSERVADO (verbal); no cae en fotograma
+OverSimplified,Jl3K63Rbygw,11:27,cambio vocálico normando,"'you live in a home, not a ham'",True,OBSERVADO (11:30: palabra 'HAM' junto al dibujo de un jamón)
+OverSimplified,dHSQAEam2yc,01:42,alianzas militares,amistades entre países ('Austria-Hungary and Germany are friends'; 'friends with France'),True,"OBSERVADO (flecha azul con 'FRIENDS', parcialmente legible, y flecha roja 'WAR' en el mapa de 01:45)"
+OverSimplified,dHSQAEam2yc,03:13,diplomacia de Wilson para frenar la guerra,'hug it out' / abrazo de grupo deportivo,True,OBSERVADO (03:15: Wilson con globo 'Group Huddle?' rodeado de países con patas)
+OverSimplified,dHSQAEam2yc,03:26,uniformes llamativos y anticuados del ejército francés,juego infantil de buscar al personaje ('Let's play Spot the French Soldier'),True,OBSERVADO (03:30)
+QuantumFracture,YxELlBMP6W4,03:12,el modelo encaja con las observaciones,la naturaleza que te dice 'vas guay',False,INFERIDO
+QuantumFracture,YxELlBMP6W4,03:46,el Sol en el modelo plano,'una especie de foco' que proyecta luz sobre el plano,False,INFERIDO
+QuantumFracture,YxELlBMP6W4,06:20,gravedad como aceleración del disco hacia arriba,un coche que al arrancar te pega al asiento,False,INFERIDO
+QuantumFracture,zSuD10EuIrk,00:45,aporte de agua de hielo derretido al océano,grifo que vierte agua al mar desde un contenedor de hielo,True,OBSERVADO
+QuantumFracture,zSuD10EuIrk,01:00,el hielo flotante no sube el nivel al fundirse,hielos en un vaso de agua (experimento casero),no determinable,OBSERVADO
+QuantumFracture,zSuD10EuIrk,02:06,metros de ancho de playa perdidos,"toallas de playa como unidad de medida ('una toalla y media', 'tres toallas', 'cuatro toallas')",no determinable,OBSERVADO
+QuantumFracture,zSuD10EuIrk,04:40,subida de 6-7 m si Groenlandia se fundiera,tu hotel de playa favorito sumergido hasta la segunda planta,True,OBSERVADO
+QuantumFracture,zSuD10EuIrk,04:15,cuánto se derrite Groenlandia según la temperatura,medidor de pantalla futurista 'DERRITÓMETRO' sobre un globo rojo,True,OBSERVADO
+QuantumFracture,zSuD10EuIrk,06:22,las plataformas de hielo frenan el flujo del hielo interior,dique de contención / contrafuerte,False,INFERIDO
+QuantumFracture,zSuD10EuIrk,07:01,roca hundida bajo el nivel del mar en la Antártida Occidental,un bol que se va llenando de agua,no determinable,INFERIDO
+QuantumFracture,zSuD10EuIrk,08:43,mirar solo la subida de 2100 subestima el problema a largo plazo,decir que a la décima de segundo de saltar por un precipicio no hay dolor,no determinable,OBSERVADO
+TED-Ed,7K3KdgDcdYc,03:15,Frederick Tudor dominando el comercio de hielo (apodo 'Ice King'),un rey con corona y cetro en lo alto de una pirámide de bloques de hielo,True,OBSERVADO
+CuriosaMente,86ZNmoAdlNg,02:06,Inercia y rozamiento,Carrito de juguete empujado en una cuadrícula plana que se frena por fricción,True,OBSERVADO
+CuriosaMente,86ZNmoAdlNg,02:33,Fuerza centrípeta e inercia orbital,Pelota atada a un cordel girada por un muñequito,True,OBSERVADO
+CuriosaMente,86ZNmoAdlNg,03:31,Suma de vectores de fuerza e impacto,Coches de juguete que chocan lateralmente desviando su trayectoria,True,OBSERVADO
+CuriosaMente,86ZNmoAdlNg,04:19,Acción y reacción,Dos personas sobre patines empujándose mutuamente,True,OBSERVADO
+CuriosaMente,JGI0nWTK1zE,01:31,Tener una idea repentina o inspiracion inventiva.,Prenderse un foco sobre la mesa / bombilla encendiendose.,True,OBSERVADO
+CuriosaMente,JGI0nWTK1zE,07:27,El problema de Tiffany (percepcion anacronica de hechos historicos genuinos).,Comparacion entre el nombre medieval 'Tiffany' que suena hipermoderno y las estatuas coloreadas que suenan falsas pero son reales.,True,OBSERVADO
+CuriosaMente,S6Zxmc1sQnA,00:03,Crecimiento económico infinito,Una pirámide escalonada que sube infinitamente hacia las nubes,True,OBSERVADO
+CuriosaMente,S6Zxmc1sQnA,03:13,Capacidad de regeneración de la Tierra,1.75 planetas representados con un segundo globo terráqueo al que le falta una mordida,True,OBSERVADO
+CuriosaMente,S6Zxmc1sQnA,03:46,Distribución desigual de recursos,Una pizza repartida desigualmente donde alguien se lleva casi todo,True,OBSERVADO
+CuriosaMente,S6Zxmc1sQnA,04:30,Consumismo inducido por publicidad,Una marioneta atada a hilos gritando por comprar caprichos,True,OBSERVADO
+CuriosaMente,S6Zxmc1sQnA,05:31,Diseño modular y circular,Bloques de construcción estilo Lego formando y reformando una casa,True,OBSERVADO
+CuriosaMente,TPZWgu7ueMY,02:20,Comercio internacional y especialización de economías,Pelotitlán que solo hace pelotas y Silla-Huen que solo hace sillas de madera,True,OBSERVADO
+CuriosaMente,TPZWgu7ueMY,06:22,Dumping comercial,Vender sillas de madera por debajo del costo real inundando el pueblo vecino,True,OBSERVADO
+CuriosaMente,TPZWgu7ueMY,10:31,Cadenas de suministro globales interdependientes,Un carrito de juguete cuyas piezas vienen de cuatro pueblos distintos,True,OBSERVADO
+CuriosaMente,XoF9s5ODsHI,04:00,Fuerza de empuje hacia arriba,Sensación de sentirse más ligero dentro de una alberca,True,OBSERVADO
+CuriosaMente,XoF9s5ODsHI,08:08,Cómo la forma y el aire reducen la densidad promedio para flotar,Bolita de plastilina que se hunde versus plastilina moldeada en forma de cuenco que flota,True,OBSERVADO
+CuriosaMente,YFryL8XWqZY,01:10,Falsa promesa de un Estado Árabe Unificado,Burbuja verde que engloba a los países árabes y luego se desvanece,True,OBSERVADO
+CuriosaMente,YFryL8XWqZY,02:16,Tensión y conflicto sectario,Nubes negras con rayos sobre las cabezas de los grupos religiosos,True,OBSERVADO
+CuriosaMente,hFk_UxU74ZE,02:02,Ritmo y tono del acento (prosodia),Pentagrama musical y notas cantadas,True,OBSERVADO
+CuriosaMente,hFk_UxU74ZE,03:56,Diferenciación dialectal por aislamiento,Células/seres redondeados que se separan por un río,True,OBSERVADO
+CuriosaMente,p3-HyM7n1g4,04:47,Puente de Beringia durante la glaciación,Puente de hielo transitable sobre el estrecho,True,OBSERVADO
+CuriosaMente,p3-HyM7n1g4,05:03,Ruta migratoria costera siguiendo recursos marinos,Ruta del kelp (autopista de algas y nutrias),True,OBSERVADO
+CuriosaMente,qwS8R42zFjE,00:57,Pruebas comerciales de ADN predictivas,Bola de cristal de adivino,True,OBSERVADO
+CuriosaMente,zd9SfJ5nUas,03:30,Elasticidad del hule,Luffy estirándose,True,OBSERVADO
+CuriosaMente,zd9SfJ5nUas,07:16,Dinámica del juego de pelota mesoamericano,Voleibol o tenis de mesa con red divisoria,True,OBSERVADO
+TED-Ed,0dYk99S98Jc,01:32,Dudas sobre el origen de los primeros sistemas de alcantarillado,Tuberías ensambladas con forma de signo de interrogación,True,OBSERVADO
+TED-Ed,0dYk99S98Jc,04:36,Población mundial sin acceso a saneamiento básico,Planeta Tierra dividido en gráfico de sectores / tarta,True,OBSERVADO
+TED-Ed,8_TYFfkc_1U,00:24,Aniquilación y desaparición de la población por el régimen,Sombras negras y densas que se expanden por el suelo engullendo a los ciudadanos,True,OBSERVADO
+TED-Ed,8_TYFfkc_1U,06:10,Dualidad indivisible entre perpetrador y víctima en miembros rasos,Un mismo individuo vestido mitad con uniforme de Jemer Rojo y mitad con ropa de civil,True,OBSERVADO
+TED-Ed,e9-l34TcV_U,02:36,Posible función real de artefactos catalogados erróneamente como de tortura (pera de la angustia),Horma o ensanchador mecánico de calzado,True,OBSERVADO

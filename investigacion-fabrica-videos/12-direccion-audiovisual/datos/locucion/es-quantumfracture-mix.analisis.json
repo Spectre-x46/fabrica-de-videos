@@ -1,0 +1,39 @@
+{
+"resumen": {
+"etiqueta": "es-quantumfracture-mix",
+"frases": 1,
+"min": 4.0,
+"salto_tono_st_p50": 0.0,
+"salto_tono_st_p90": 0.0,
+"salto_nivel_db_p50": 0.0,
+"salto_nivel_db_p90": 0.0,
+"salto_vel_p90": 0.0,
+"tono_frases_sd_st": 0.0,
+"nivel_frases_sd_db": 0.0,
+"rango_intra_st": 15.3,
+"vel_sil_s": 5.47,
+"susurros": 0,
+"pausa_p50": null,
+"pausas_con_respiracion": "0/0",
+"sib_s_db": -18.7,
+"cz_menos_s_db": -12.1,
+"s_final_menos_s_db": -6.6,
+"n_cz": 33,
+"n_s_final": 58
+},
+"frases": [
+{
+"ini": 0.0,
+"fin": 239.98,
+"texto": "empresarios geógrafos geofísicos agencias espaciales astrofísicos una conspiración que invierte miles de millones de dólares para cegarnos para ocultarnos la verdadera forma de la tierra porque ingenios de telecomunicaciones ingenios de caminos madre mía porque esta gente en realidad piensa que la tierra es plana o tal vez no sabéis es muy fácil dejarse llevar por los prejuicios es muy fácil reírse de alguien cuando tiene unas ideas muy distintas a las tuyas por ejemplo a la iglesia católica no le tembló la mano cuando encerró de por vida a galileo por mostrar que la manera que teníamos de entender el universo se estaba resquebrajando y por eso mismo se inventó la ciencia para que los prejuicios no nos dominarán para que fueran las pruebas las evidencias la naturaleza misma la que nos dijera esto está bien esto está mal así que como buenos científicos y escépticos que somos en este canal no nos reímos de nadie a primeras estamos abiertos a discutir nuevas ideas por locas que parezcan os recuerdo que el mundo moderno es como es porque los científicos han considerado ideas cada vez más y más anti intuitivas eso sí siempre con mucho rigor sospechando con el ojo encima y aceptando que no somos nosotros los que deciden que es correcto y que no lo hacen los experimentos y las observaciones es la naturaleza quien decide lo que está bien y lo que está mal dicho esto discutamos como científicos el modelo de la tierra plana empecemos por la ortodoxia como sabemos que la tierra es esférica que muchos reírse pero sabrías decirme alguna razón bueno aquí van unas cuantas primero sabemos de muchos exploradores que le han dado la vuelta al mundo lo que sugiere una forma ovalada segundo las zonas horarias mientras en una parte del mundo es de día en otra es de noche y las zonas iluminadas cuadran con que la tierra sea esférica tercero los movimientos del sol la luna y los planetas pueden ser perfectamente explicados suponiendo la estructura del sistema solar con tierra redonda incluida cuarto el horizonte puedes ver edificios y barcos cortados detrás del horizonte lo que sugiere la existencia de curvatura y 5 el señor era tóstenes se percató que mientras en una ciudad los edificios no proyectaban sombras en el mismo momento en otra si lo hacían lo que también sugiere que la tierra tiene una curvatura los movimientos celestes el horizonte las sombras todos estos son observaciones que tenemos del mundo para entender estas observaciones tengo un modelo que en nuestro caso es el modelo del sistema solar y la tierra esférica es decir que si supongo que la tierra es una esfera entonces puedo explicar a la vez todas estas observaciones es como si la naturaleza me estuviera diciendo más guay pero qué pasaría si os dijera que existe otro modelo que también puede explicar todas estas observaciones atentos esta es la famosa tierra plana y no no es como un mapa es un disco estático en cuyo centro está el polo norte y cuyo borde es la antártida no no sería un continente sino un anillo de hielo impenetrable estructurando la tierra de esta manera la circunnavegación es posible en este modelo el sol y la luna no estarían tan lejos sino que flotarían por encima del plano tan solo a unos kilómetros el sol funcionaría como una especie de foco que proyectaría sobre el plano la forma perfecta como para que las zonas horarias ocurrieran y por otro lado él y la luna describirían una serie de órbitas algo enrevesadas para que las observaciones encajen bien con el modelo además al estar el sol muy cerca las sombras de la tóstenes pueden ser explicadas en la necesidad de curvatura y el tema del horizonte es toda una batalla campal en internet que si unos dicen que han subido una cámara tropecientos metros de altura y que no se ve la curvatura que si los otros no se tienen ni un pedo de que estén tan árboles",
+"sil_s": 5.47,
+"tono_st": 2.24,
+"rango_st": 15.3,
+"final_st": 0.7,
+"nivel_db": 31.7,
+"voz_sonora": 0.82,
+"cz_vs_s_db": -11.2,
+"sfinal_vs_s_db": -7.6
+}
+]
+}

@@ -1,0 +1,309 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "repeticiones": [
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "mano de una persona con abrigo tocando una baranda de metal y un banco de madera",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "plantea una paradoja física muy cotidiana de forma visual e inmediata"
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:10",
+      "quien_esta_en_pantalla": "primer plano de una mano sobre madera y luego pantalla dividida con termómetros virtuales",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "los termómetros idénticos refuerzan visualmente la contradicción sensorial"
+     },
+     {
+      "desde": "00:10",
+      "hasta": "00:15",
+      "quien_esta_en_pantalla": "manos sobre las superficies mientras aparecen textos explicativos tachados y corregidos",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "la frase 'tu mano contesta otra pregunta' despierta curiosidad científica real"
+     },
+     {
+      "desde": "00:15",
+      "hasta": "00:20",
+      "quien_esta_en_pantalla": "pantalla dividida con preguntas superpuestas sobre las manos tocando metal y madera",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "explica con sencillez conceptual la diferencia entre temperatura y transferencia de calor"
+     },
+     {
+      "desde": "00:20",
+      "hasta": "00:25",
+      "quien_esta_en_pantalla": "mano con flechas de calor saliendo hacia el metal y luego mano tocando un polerón sobre una silla",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "las flechas ilustran bien el flujo térmico y conecta con un ejemplo casero"
+     },
+     {
+      "desde": "00:25",
+      "hasta": "00:32",
+      "quien_esta_en_pantalla": "mano acariciando el polerón y luego tarjeta final promocional con una lata abrigada",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 3,
+      "por_que": "deja una pregunta abierta interesante aunque corta abruptly para enviar al episodio largo"
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "ninguno",
+     "por_que": "el ritmo es ágil, la animación acompaña con precisión lo explicado y dura apenas medio minuto"
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 3,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 4,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un excelente microcontenido de divulgación que desarma una intuición física común con claridad y estética cuidada. Cumple su función de gancho rápido dejando una pregunta picando para el video completo."
+   },
+   "uso": {
+    "promptTokenCount": 3455,
+    "candidatesTokenCount": 1167,
+    "totalTokenCount": 5117,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2996
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "thoughtsTokenCount": 495,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:04",
+      "quien_esta_en_pantalla": "una persona de espaldas tocando una baranda de metal y un banco de madera",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La premisa contraria al sentido común engancha de inmediato con una comparación visual clara."
+     },
+     {
+      "desde": "00:04",
+      "hasta": "00:08",
+      "quien_esta_en_pantalla": "un primer plano de la mano apoyada primero en el metal y luego en la madera",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Apela a una sensación táctil cotidiana que cualquiera reconoce al instante."
+     },
+     {
+      "desde": "00:08",
+      "hasta": "00:12",
+      "quien_esta_en_pantalla": "la mano sobre las superficies con termómetros digitales animados marcando el mismo nivel",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "La animación de los termómetros refuerza visualmente la paradoja."
+     },
+     {
+      "desde": "00:12",
+      "hasta": "00:17",
+      "quien_esta_en_pantalla": "la mano sobre el banco mientras aparecen textos tachados y corregidos en pantalla",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Aclara el malentendido conceptual desarmando la idea errónea de forma directa."
+     },
+     {
+      "desde": "00:17",
+      "hasta": "00:24",
+      "quien_esta_en_pantalla": "la mano sobre la baranda con flechas animadas saliendo hacia el metal",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Las flechas muestran claramente la tasa de transferencia de calor."
+     },
+     {
+      "desde": "00:24",
+      "hasta": "00:30",
+      "quien_esta_en_pantalla": "una persona tocando un polerón colocado sobre el respaldo de una silla",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Abre una nueva pregunta cotidiana que invita a buscar la respuesta."
+     },
+     {
+      "desde": "00:30",
+      "hasta": "00:33",
+      "quien_esta_en_pantalla": "nadie",
+      "le_pasa_lo_que_dice_la_voz": "no",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 2,
+      "por_que": "Es solo la pantalla final con la miniatura invitando a ver el episodio completo."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "00:30",
+     "por_que": "Termina la explicación central y solo queda la tarjeta de cierre hacia el video largo."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 3,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es una excelente pieza de divulgación corta que explica la conductividad térmica con intuición y ritmo impecable. Cumple su función de gancho para el episodio completo sin dejar sensación de estafa."
+   },
+   "uso": {
+    "promptTokenCount": 3455,
+    "candidatesTokenCount": 1290,
+    "totalTokenCount": 5490,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2996
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "thoughtsTokenCount": 745,
+    "serviceTier": "standard"
+   }
+  },
+  {
+   "respuesta": {
+    "tramos": [
+     {
+      "desde": "00:00",
+      "hasta": "00:05",
+      "quien_esta_en_pantalla": "mano tocando una baranda metálica en un parque",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "El dilema entre lo que sentimos al tocar metal frente a madera despierta curiosidad al instante."
+     },
+     {
+      "desde": "00:05",
+      "hasta": "00:11",
+      "quien_esta_en_pantalla": "mano tocando una banca de madera y luego termómetros virtuales sobre ambos objetos",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Los termómetros gráficos muestran con claridad la paradoja física de marcar igual temperatura."
+     },
+     {
+      "desde": "00:11",
+      "hasta": "00:16",
+      "quien_esta_en_pantalla": "rótulos animados sobreimpresos tachando ideas erróneas",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Aclara de forma directa que el tacto percibe flujo térmico y no grados de temperatura."
+     },
+     {
+      "desde": "00:16",
+      "hasta": "00:22",
+      "quien_esta_en_pantalla": "mano sobre el metal de donde escapan agujas luminosas simulando pérdida de calor",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 5,
+      "por_que": "La animación visual de la transferencia de calor hace muy tangible un fenómeno invisible."
+     },
+     {
+      "desde": "00:22",
+      "hasta": "00:27",
+      "quien_esta_en_pantalla": "mano levantando un polerón grueso del respaldo de una silla",
+      "le_pasa_lo_que_dice_la_voz": "si",
+      "voz_le_habla_al_espectador": "si",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 4,
+      "por_que": "Aplica el principio a una prenda cotidiana formulando una pregunta intrigante."
+     },
+     {
+      "desde": "00:27",
+      "hasta": "00:33",
+      "quien_esta_en_pantalla": "tarjeta final promocional de un episodio completo",
+      "le_pasa_lo_que_dice_la_voz": "no",
+      "voz_le_habla_al_espectador": "no",
+      "se_entiende_sin_contexto": "si",
+      "me_quedaria": 2,
+      "por_que": "Corta la explicación para dejar un anzuelo que obliga a buscar el video largo."
+     }
+    ],
+    "momento_en_que_me_iria": {
+     "tiempo": "00:29",
+     "por_que": "Aparece la pantalla de promoción final dejando la pregunta sin responder en este corto."
+    },
+    "frases_que_no_se_entienden": [],
+    "puntajes": {
+     "hay_alguien_a_quien_seguir": 3,
+     "imagen_y_voz_cuentan_lo_mismo": 5,
+     "se_entiende": 5,
+     "relato_fluido": 5,
+     "engancha": 4,
+     "la_pregunta_me_toca": 4
+    },
+    "seguiria_viendo_tras_5_segundos": "si",
+    "veredicto": "Es un excelente ejercicio de divulgación que desmitifica una intuición cotidiana con recursos visuales muy pedagógicos. Su único defecto es rematar con un gancho comercial sin cerrar la pregunta planteada al final."
+   },
+   "uso": {
+    "promptTokenCount": 3455,
+    "candidatesTokenCount": 1150,
+    "totalTokenCount": 5967,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2996
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 459
+     }
+    ],
+    "thoughtsTokenCount": 1362,
+    "serviceTier": "standard"
+   }
+  }
+ ]
+}

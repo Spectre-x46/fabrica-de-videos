@@ -1,0 +1,21 @@
+[
+  {
+    "aperturas": [
+      {
+        "tipo": "escena",
+        "texto": "Ayer era la reina de la mesa. Hoy, la marraqueta golpea el plato como una piedra. Y lo raro es que por dentro sigue húmeda.",
+        "por_que_engancha": "Muestra un objeto que todos conocen con una contradicción que se ve y se oye."
+      },
+      {
+        "tipo": "contradiccion",
+        "texto": "El pan de ayer está duro, pero no está seco. Si no le falta agua, ¿qué le pasó durante la noche?",
+        "por_que_engancha": "Rompe la explicación que el espectador ya tiene en la cabeza."
+      },
+      {
+        "tipo": "prueba",
+        "texto": "Toma un pan de ayer y ábrelo: la miga todavía está húmeda. Entonces el aire no tiene toda la culpa.",
+        "por_que_engancha": "Ofrece una prueba que el espectador puede hacer en su cocina."
+      }
+    ]
+  }
+]

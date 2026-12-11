@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 blueprints/fabrica-audiovisual/workspace/fabrica/herramientas/entornos/preparar_productor.py:*)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_01_base.py -v)",
+      "Bash(.venv-productor/bin/python -I -m productor --help)",
+      "Bash(.venv-productor/bin/python -I -m productor preflight fabrica/productor/fixtures/base.json --salida .cache-productor/preflight-smoke.json)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_02_preflight.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_03_recursos.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_04_anclas.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_05_ensamblado.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_06_cache.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_07_creditos.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_08_manifiesto.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_09_entornos.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_10_mezcla.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_11_reanudacion.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_12_visual.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_13_direccion.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_14_comparacion.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_15_backup.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_16_operacion.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_17_documentacion.py -v)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -p test_18_integracion.py -v)",
+      "Bash(.venv-productor/bin/python -I fabrica/productor/aceptar.py --sin-checkpoints)",
+      "Bash(.venv-productor/bin/python -I -m unittest discover -s fabrica/productor/tests -v)",
+      "Bash(.venv-productor/bin/python -I fabrica/productor/aceptar.py --final)",
+      "Bash(.venv-guionista/bin/python -I -m pytest fabrica/guionista/tests -q)",
+      "Bash(.venv-guionista/bin/ruff check fabrica/guionista)",
+      "Bash(.venv-guionista/bin/ruff format --check fabrica/guionista)",
+      "Bash(.venv-guionista/bin/ruff check --config fabrica/productor/ruff.toml fabrica/productor/productor fabrica/productor/tests fabrica/productor/aceptar.py)",
+      "Bash(.venv-guionista/bin/ruff format --check --config fabrica/productor/ruff.toml fabrica/productor/productor fabrica/productor/tests fabrica/productor/aceptar.py)"
+    ]
+  }
+}

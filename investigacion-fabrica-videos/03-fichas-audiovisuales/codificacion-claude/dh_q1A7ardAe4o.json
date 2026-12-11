@@ -1,0 +1,382 @@
+{
+ "idioma_narracion": "español (España; trato de vosotros), cantado; despedida con guiño mexicano ('güey')",
+ "gancho": {
+  "tipo": "otro",
+  "t_pregunta_titulo_dicha": "00:04",
+  "primeros_15s_que_pasa": "Saludo ritual del canal ('Hola posturetas del Instagram, bienvenidos a Destripando la Historia con Pascu y Rodri') sobre una manzana dorada brillante (00:00); 'Hoy os vamos a hablar de Afrodita' (00:04) con Afrodita recostada sobre un pastel gigante de chocolate y caramelos y un rótulo de neón arriba (00:05). Arranca la canción con el nacimiento: 'Este es Cronos y le ha cortado las pelotas al dios Urano' (00:07); a las 00:15 una gota cae al agua y forma ondas mientras canta 'Caen al agua, hacen espuma y ya nace esta hermosura' (00:14).",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "relato lineal",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:07",
+    "titulo_o_tema": "Saludo del canal y tema",
+    "rotulo_en_pantalla": "rótulo de neón en 00:05 (cortado, no legible)"
+   },
+   {
+    "desde": "00:07",
+    "hasta": "00:20",
+    "titulo_o_tema": "Nacimiento de Afrodita de la espuma (Cronos castra a Urano)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:20",
+    "hasta": "00:34",
+    "titulo_o_tema": "Presentación: diosa del amor y la belleza, carro de palomas, cortejo de bebés",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "00:34",
+    "hasta": "01:01",
+    "titulo_o_tema": "Estribillo de las infidelidades: Ares, casada, pillada, divorciada; amantes en medallones y Hermafrodito",
+    "rotulo_en_pantalla": "HERMES + AFRODITA = HERMAFRODITO (01:00)"
+   },
+   {
+    "desde": "01:01",
+    "hasta": "01:29",
+    "titulo_o_tema": "Juicio de Paris: Eris y la manzana para la más guapa, Atenea y Afrodita, Helena",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:29",
+    "hasta": "01:41",
+    "titulo_o_tema": "Consecuencias: la guerra de Troya, Afrodita herida y castigo a quien la ve desnuda",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:41",
+    "hasta": "02:12",
+    "titulo_o_tema": "Adonis: nace de un árbol, Afrodita se enamora, un 'cerdo' (jabalí) lo embiste, ella salta de una piedra para quitarse la tristeza",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:12",
+    "hasta": "02:33",
+    "titulo_o_tema": "'Fiesta infinita': número musical final de nado sincronizado, interrumpido ('Poseidón, otra vez. No, por favor, corten.')",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:33",
+    "hasta": "03:12",
+    "titulo_o_tema": "Los creadores en cámara, envueltos en banderas de México, anuncian su primer concierto en Ciudad de México",
+    "rotulo_en_pantalla": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "personaje mitico",
+  "descripcion": "Afrodita: piel rosa-lila, pelo rubio platino largo, rubor en las mejillas; cambia de vestuario en cada escena (vestido rosa sobre el pastel, gafas de sol turquesa tomando el sol, vestido de lentejuelas en el coche, maillot rosa). La letra la presenta como diva infiel y caprichosa ('Ares la vuelve loquita', 'aunque esté casadita', 'divorciadita').",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Afrodita: piel rosa-lila, pelo rubio platino largo, rubor; vestuario cambiante (vestido rosa, gafas de sol turquesa, lentejuelas, maillot rosa)",
+   "rol": "protagonista",
+   "apariciones": [
+    "00:05",
+    "00:30",
+    "00:45",
+    "01:00",
+    "01:30",
+    "01:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "hombres en medallones circulares abrazando a Afrodita: uno de piel roja y pelo largo oscuro; uno de pelo azul con flores; uno moreno de pelo blanco",
+   "rol": "amantes de Afrodita (la letra nombra a Ares en 00:34; el resto no determinable, INFERIDO)",
+   "apariciones": [
+    "00:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "personaje de pelo morado, camiseta rosa corta con símbolo de género combinado, shorts amarillos",
+   "rol": "Hermafrodito, hijo de Hermes y Afrodita (por el rótulo)",
+   "apariciones": [
+    "01:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "hombre delgado de pelo blanco, sin camiseta, pantalón oscuro, corriendo",
+   "rol": "Hermes (INFERIDO por el rótulo de la escena)",
+   "apariciones": [
+    "01:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "diosa de piel azul con pelo verde azulado, flequillo y tocado oscuro tipo pavo real; diosa de piel rojiza con pelo rubio y diadema negra que guiña un ojo",
+   "rol": "rivales de Afrodita en el juicio de Paris (la letra nombra a Atenea; la otra sería Hera, INFERIDO)",
+   "apariciones": [
+    "01:15"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "paloma antropomorfa de cabeza verde-azulada con traje oscuro y corbata, al volante",
+   "rol": "chófer: versión moderna del 'carro de paloma'",
+   "apariciones": [
+    "01:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "hombre de pelo blanco despeinado sin camisa, en el asiento delantero del coche, piel azulada por la luz",
+   "rol": "acompañante en el coche (identidad no determinable)",
+   "apariciones": [
+    "01:45"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "joven musculoso de pelo rubio en punta, top gris, brazalete dorado, con arco, en un bosque",
+   "rol": "Adonis (INFERIDO: la letra de 01:41-01:58 cuenta su historia y el fotograma de 02:00 coincide)",
+   "apariciones": [
+    "02:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "nadadores/as con gorro y maillot rosa en piscina; fuentes en forma de concha con personajes encima",
+   "rol": "coro del número final ('fiesta infinita')",
+   "apariciones": [
+    "02:15",
+    "02:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "personas reales: dos hombres con barba, uno con camiseta negra 'Botticelli' y otro con sudadera beige, envueltos en banderas de México ante una bandera mexicana en la pared",
+   "rol": "los creadores (Pascu y Rodri según el saludo) anunciando su concierto",
+   "apariciones": [
+    "02:45",
+    "03:00"
+   ],
+   "habla": true
+  }
+ ],
+ "analogias": [
+  {
+   "t": "01:45",
+   "concepto": "el carro tirado por palomas, atributo de Afrodita ('Viaja con su carro de palomas siempre', 00:26)",
+   "metafora_u_objeto_cotidiano": "coche de lujo con chófer paloma trajeado",
+   "se_dibuja_literalmente": true,
+   "estado": "INFERIDO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "≈10-15 % (2 de 11 fotogramas animados con texto aparte de la marca de agua 'DESTRIPANDO HISTORIA', presente en todos los fotogramas animados)",
+  "tipos": [
+   "palabra clave",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "01:00",
+    "texto": "HERMES + AFRODITA = HERMAFRODITO"
+   },
+   {
+    "t": "00:05",
+    "texto": "rótulo de neón cortado en el borde superior (no legible)"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "02:45",
+    "que": "vídeo de los dos creadores en su estudio, envueltos en banderas de México",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "00:00",
+    "cita": "Hola posturetas del Instagram"
+   },
+   {
+    "t": "00:07",
+    "cita": "Este es Cronos y le ha cortado las pelotas al dios Urano."
+   },
+   {
+    "t": "00:26",
+    "cita": "Viaja con su carro de palomas siempre, con su corte de bebés en bolas"
+   },
+   {
+    "t": "00:34",
+    "cita": "Afrodita, Ares la vuelve loquita."
+   },
+   {
+    "t": "00:38",
+    "cita": "Afrodita, aunque esté casadita."
+   },
+   {
+    "t": "00:45",
+    "cita": "Afrodita, divorciadita."
+   },
+   {
+    "t": "01:11",
+    "cita": "Es muy majo y va a la moda."
+   },
+   {
+    "t": "01:29",
+    "cita": "Afrodita, ha empezado una guerrita."
+   },
+   {
+    "t": "01:32",
+    "cita": "Afrodita, le van a hacer pupita."
+   },
+   {
+    "t": "01:55",
+    "cita": "Crece y se vuelve un hombre bien dotado."
+   },
+   {
+    "t": "02:30",
+    "cita": "Poseidón, otra vez. / No, por favor, corten."
+   },
+   {
+    "t": "02:37",
+    "cita": "¡Ándale, a huevo!"
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:05",
+    "que": "Afrodita posando sentada en lo alto de un pastel gigante de chocolate y caramelos"
+   },
+   {
+    "t": "00:30",
+    "que": "Afrodita con gafas de sol de moda tomando el sol en una tumbona"
+   },
+   {
+    "t": "01:30",
+    "que": "Afrodita sudando y ruborizada con la manzana dorada en las manos"
+   },
+   {
+    "t": "01:45",
+    "que": "paloma con traje de chófer conduciendo un coche de lujo con Afrodita detrás"
+   },
+   {
+    "t": "02:15",
+    "que": "número de nado sincronizado con nadadores en maillot rosa y fuentes en forma de concha"
+   },
+   {
+    "t": "02:45",
+    "que": "los creadores envueltos en banderas de México"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "02:28",
+  "tipo": [
+   "chiste",
+   "llamado a la accion"
+  ],
+  "cita": "Poseidón, otra vez. / No, por favor, corten. / ¡Concierto en México! [...] Las entradas ya están a la venta, tenéis el enlace en la descripción. [...] Bueno, esperamos que os haya gustado mucho / El DLHD Afrodita / Y nos vemos en México",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 2,
+  "genero_voz": "masculino",
+  "ppm_estimado": 108,
+  "tono": "canción cómica e irreverente con estribillo de diminutivos rimados ('loquita', 'casadita', 'divorciadita', 'pupita', 'desnudita'), dobles sentidos y lenguaje coloquial de España; cierre hablado, festivo y promocional con guiños mexicanos",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "00:07",
+    "que": "pasa del saludo a la canción (INFERIDO; no se escuchó el audio)"
+   },
+   {
+    "t": "02:30",
+    "que": "la canción se corta con un diálogo hablado ('Poseidón, otra vez. No, por favor, corten.')"
+   },
+   {
+    "t": "02:33",
+    "que": "gritos y voz hablada de los dos creadores en cámara ('¡Concierto en México!', '¡Ándale, a huevo!')"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 110,
+  "cortes_por_minuto": 34.0,
+  "transiciones_tipicas": [
+   "corte seco",
+   "otro: ráfagas de cortes en menos de 1 s (00:11-00:12, 01:34, 02:00, 02:26-02:28), probablemente destellos o cambios rápidos al ritmo"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D plano",
+  "paleta": "saturada: rosas, magentas, lilas, turquesa y amarillo; fondos con estampados (rosas, leopardo rosa)",
+  "fondo_tipico": "fondos planos con patrones decorativos o escenarios pintados (templo, bosque, piscina con palmeras)",
+  "personajes_dibujados": true,
+  "camara": "no determinable",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [],
+  "musica": [],
+  "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "manzana dorada brillante sobre blanco",
+   "voz": "saludo del canal y tema: Afrodita"
+  },
+  {
+   "t": "00:30",
+   "imagen": "Afrodita con gafas de sol turquesa en una tumbona",
+   "voz": "estribillo 'Afrodita'; carro de palomas, bebés"
+  },
+  {
+   "t": "01:00",
+   "imagen": "Hermes, Hermafrodito y Afrodita en maillot; rótulo 'HERMES + AFRODITA = HERMAFRODITO'",
+   "voz": "Eris y la manzana de la más guapa"
+  },
+  {
+   "t": "01:30",
+   "imagen": "Afrodita ruborizada y sudando con la manzana entre columnas",
+   "voz": "ha empezado una guerrita; le van a hacer pupita"
+  },
+  {
+   "t": "02:00",
+   "imagen": "joven rubio musculoso con arco en el bosque",
+   "voz": "un cerdo embiste a Adonis; Afrodita triste"
+  },
+  {
+   "t": "02:30",
+   "imagen": "número musical: nadadores en maillot rosa ante fuentes en forma de concha",
+   "voz": "'Poseidón, otra vez. No, por favor, corten.'"
+  },
+  {
+   "t": "03:00",
+   "imagen": "los dos creadores con banderas de México",
+   "voz": "más conciertos si se llena; 'nos vemos en México'"
+  }
+ ],
+ "no_procesado": "Transcripción nueva (Whisper sobre voz separada con Demucs, sin VAD): la letra está casi completa; quedan huecos sin letra en 00:47-01:01 y 02:13-02:22 (probablemente instrumentales, no verificado). Errores o frases dudosas de Whisper: 'Que de tida, París de Troya' (¿'Que decida'?), 'Ateneo' (= Atenea), 'la deusa', 'va a poder viajarse con Elena', 'te pilla haciendo maritas', 'Pero un cerdo, la embistilece' (= lo embiste), 'Afrodita, ciega a tu vista', 'El DLHD Afrodita' (= DLH de Afrodita); las cité tal cual. La línea 'Afrodita, aguantad' es dudosa. Identidades de amantes, Hera, Adonis y el hombre del coche: INFERIDO por imagen y letra. Número de voces cantadas y género de la voz no verificados (sin audio). Sonido no codificado por instrucción.",
+ "_meta": {
+  "video_id": "q1A7ardAe4o",
+  "canal": "dh",
+  "url": "https://www.youtube.com/watch?v=q1A7ardAe4o",
+  "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos",
+  "model": "claude (codificación manual asistida)",
+  "fps": 0.067,
+  "usage": "",
+  "segundos": 0,
+  "fecha": "2026-10-13"
+ }
+}

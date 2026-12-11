@@ -1,0 +1,27 @@
+[
+  {
+    "hitos": [
+      {
+        "id": "H01",
+        "descripcion": "Se instala el error: el pan duro parece un pan seco",
+        "afirmaciones": [],
+        "precondiciones": [],
+        "postcondiciones": ["el espectador apuesta a que el pan se secó"]
+      },
+      {
+        "id": "H02",
+        "descripcion": "El almidón se reordena al enfriarse y eso endurece el pan",
+        "afirmaciones": ["A01"],
+        "precondiciones": ["el espectador apuesta a que el pan se secó"],
+        "postcondiciones": ["el espectador conoce el mecanismo"]
+      },
+      {
+        "id": "H03",
+        "descripcion": "El frío acelera el endurecimiento y el calor lo revierte por un rato",
+        "afirmaciones": ["A02", "A03"],
+        "precondiciones": ["el espectador conoce el mecanismo"],
+        "postcondiciones": ["el espectador puede decidir dónde guardar el pan"]
+      }
+    ]
+  }
+]

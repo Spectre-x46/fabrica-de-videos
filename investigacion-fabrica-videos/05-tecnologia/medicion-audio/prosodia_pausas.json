@@ -1,0 +1,164 @@
+{
+ "pausas_sin_voz_sonora_>=0.5s": [
+  {
+   "desde": "0:10.53",
+   "hasta": "0:11.40",
+   "dur": 0.87,
+   "contexto": "ninguno es un cubo o un tetraedro. || Esto sucede porque la gravedad tien"
+  },
+  {
+   "desde": "0:11.70",
+   "hasta": "0:12.49",
+   "dur": 0.79,
+   "contexto": "material hacia el centro y el único || modo de que toda la masa esté lo má"
+  },
+  {
+   "desde": "0:22.93",
+   "hasta": "0:23.56",
+   "dur": 0.63,
+   "contexto": "o de gravedad es formar una esfera. || Un efecto similar se puede ver en l"
+  },
+  {
+   "desde": "0:27.14",
+   "hasta": "0:27.75",
+   "dur": 0.6,
+   "contexto": "que el agua forma esferas cuando se || encuentra en el espacio exterior, o"
+  },
+  {
+   "desde": "0:30.99",
+   "hasta": "0:31.52",
+   "dur": 0.53,
+   "contexto": "bujas de jabón, aunque en este caso || lo que las atrae hacia el centro no"
+  },
+  {
+   "desde": "0:32.75",
+   "hasta": "0:33.43",
+   "dur": 0.67,
+   "contexto": "fuerza llamada tensión superficial. || En el caso de los planetas, como la"
+  },
+  {
+   "desde": "0:41.01",
+   "hasta": "0:41.66",
+   "dur": 0.65,
+   "contexto": "oceso se llama “ajuste isostático”, || y es el que hace que las montañas t"
+  },
+  {
+   "desde": "0:44.11",
+   "hasta": "0:45.27",
+   "dur": 1.16,
+   "contexto": "oceso se llama “ajuste isostático”, || y es el que hace que las montañas t"
+  },
+  {
+   "desde": "0:55.87",
+   "hasta": "0:56.52",
+   "dur": 0.65,
+   "contexto": "rza de gravedad es tan débil que no || hay ajuste y pueden tener la forma "
+  },
+  {
+   "desde": "1:16.73",
+   "hasta": "1:17.61",
+   "dur": 0.88,
+   "contexto": "lgunas partes más densas que otras. || Por efecto de la gravedad, los frag"
+  },
+  {
+   "desde": "1:23.29",
+   "hasta": "1:24.52",
+   "dur": 1.23,
+   "contexto": "siguiendo trayectorias geodésicas. || Así, la nube empezó a girar cada ve"
+  },
+  {
+   "desde": "1:40.81",
+   "hasta": "1:41.38",
+   "dur": 0.57,
+   "contexto": "e, formando planetas, que siguieron || rotando debido a un fenómeno llamad"
+  },
+  {
+   "desde": "1:42.37",
+   "hasta": "1:42.92",
+   "dur": 0.56,
+   "contexto": "e, formando planetas, que siguieron || rotando debido a un fenómeno llamad"
+  },
+  {
+   "desde": "1:53.50",
+   "hasta": "1:54.71",
+   "dur": 1.21,
+   "contexto": " del reloj si se ve desde el norte. || Excepto Venus, que gira en sentido "
+  },
+  {
+   "desde": "1:56.02",
+   "hasta": "1:56.88",
+   "dur": 0.86,
+   "contexto": " del reloj si se ve desde el norte. || Excepto Venus, que gira en sentido "
+  },
+  {
+   "desde": "1:57.04",
+   "hasta": "1:57.66",
+   "dur": 0.62,
+   "contexto": ", que se puso loco y gira de manera || perpendicular a la eclíptica, proba"
+  },
+  {
+   "desde": "1:58.06",
+   "hasta": "1:58.74",
+   "dur": 0.67,
+   "contexto": ", que se puso loco y gira de manera || perpendicular a la eclíptica, proba"
+  },
+  {
+   "desde": "2:06.68",
+   "hasta": "2:07.35",
+   "dur": 0.67,
+   "contexto": " recibieron sendos guamazos que los || voltearon de cabeza y de lado, resp"
+  },
+  {
+   "desde": "2:08.93",
+   "hasta": "2:10.32",
+   "dur": 1.39,
+   "contexto": " cabeza y de lado, respectivamente. || En el caso de Venus podría ser un p"
+  },
+  {
+   "desde": "2:14.97",
+   "hasta": "2:16.42",
+   "dur": 1.45,
+   "contexto": "ol, decidió quedarse ¡Curiosamente! || Te invitamos a ver nuestros videos "
+  },
+  {
+   "desde": "2:20.05",
+   "hasta": "2:21.50",
+   "dur": 1.45,
+   "contexto": " y sobre la formación de huracanes. || ¡Y a suscribirte a nuestro canal!"
+  },
+  {
+   "desde": "2:21.89",
+   "hasta": "2:23.84",
+   "dur": 1.95,
+   "contexto": " y sobre la formación de huracanes. || ¡Y a suscribirte a nuestro canal!"
+  }
+ ],
+ "f0_mediana_primera_mitad": 168.7,
+ "f0_mediana_segunda_mitad": 166.8,
+ "histograma_f0_semitonos_vs_mediana": {
+  "-12": 19,
+  "-11": 1,
+  "-10": 10,
+  "-9": 24,
+  "-8": 140,
+  "-7": 214,
+  "-6": 273,
+  "-5": 465,
+  "-4": 570,
+  "-3": 677,
+  "-2": 672,
+  "-1": 774,
+  "+0": 645,
+  "+1": 487,
+  "+2": 342,
+  "+3": 394,
+  "+4": 381,
+  "+5": 369,
+  "+6": 322,
+  "+7": 233,
+  "+8": 189,
+  "+9": 130,
+  "+10": 137,
+  "+11": 105
+ }
+}

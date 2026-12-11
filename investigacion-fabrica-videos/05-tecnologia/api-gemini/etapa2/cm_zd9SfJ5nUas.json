@@ -1,0 +1,506 @@
+{
+ "idioma_narracion": "español",
+ "gancho": {
+  "tipo": "error ajeno o mito",
+  "t_pregunta_titulo_dicha": "00:11",
+  "primeros_15s_que_pasa": "Se contrasta la fundación oficial del fútbol en Inglaterra (1863) con el antiguo juego de pelota en Mesoamérica, planteando la pregunta del título: '¿El fútbol se inventó en México?'.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "preguntas encadenadas",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:22",
+    "titulo_o_tema": "Introducción y créditos de inicio",
+    "rotulo_en_pantalla": "¿El fútbol se inventó en México? El juego de pelota"
+   },
+   {
+    "desde": "00:22",
+    "hasta": "01:11",
+    "titulo_o_tema": "Antigüedad del juego en Mesoamérica y el mundo",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:12",
+    "hasta": "01:40",
+    "titulo_o_tema": "¿Quién lo inventó? Los olmecas",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:41",
+    "hasta": "04:38",
+    "titulo_o_tema": "¿Cómo se jugaba? Reglas, canchas y variantes (Ullamaliztli, Pitz)",
+    "rotulo_en_pantalla": "Ullamaliztli / Pitz / Pok-ta-pok"
+   },
+   {
+    "desde": "04:39",
+    "hasta": "06:35",
+    "titulo_o_tema": "Significado ceremonial, ritual y sacrificios",
+    "rotulo_en_pantalla": "Tzompantli"
+   },
+   {
+    "desde": "06:36",
+    "hasta": "07:20",
+    "titulo_o_tema": "¿Es el fútbol descendiente del juego de pelota? Evolución convergente",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "07:21",
+    "hasta": "09:24",
+    "titulo_o_tema": "La verdadera aportación: la pelota de hule y su impacto",
+    "rotulo_en_pantalla": "1839 Charles Goodyear"
+   },
+   {
+    "desde": "09:25",
+    "hasta": "09:51",
+    "titulo_o_tema": "Cierre, conclusiones y llamado a la acción",
+    "rotulo_en_pantalla": "Curiosamente"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "objeto o concepto",
+  "descripcion": "El juego de pelota mesoamericano y la pelota de hule como invención cultural e histórica.",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Inglés caricaturesco con bigote pelirrojo, monóculo, playera blanca con franja azul y shorts oscuros",
+   "rol": "Representante de la invención del fútbol moderno / reglas",
+   "apariciones": [
+    "00:00",
+    "01:44"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Jugador mesoamericano olmeca/maya con taparrabos, bandas protectoras, piel morena y pintura corporal",
+   "rol": "Jugador arquetípico prehispánico",
+   "apariciones": [
+    "00:06",
+    "01:19",
+    "01:32",
+    "02:30",
+    "03:04",
+    "03:40",
+    "04:22",
+    "09:11"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Personaje tipo Luffy / hombre de goma con sombrero de paja y chaleco rojo",
+   "rol": "Ilustración humorística del hule y la elasticidad",
+   "apariciones": [
+    "03:30"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Fraile franciscano con hábito marrón, expresión aterrorizada sosteniendo un crucifijo",
+   "rol": "Representación de la reacción europea ante la pelota rebotante",
+   "apariciones": [
+    "06:21",
+    "07:48"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Hernán Cortés con traje renacentista azul y sombrero con pluma",
+   "rol": "Conquistador llevando pelotas y jugadores ante el rey Carlos V",
+   "apariciones": [
+    "08:00"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Charles Goodyear caricaturizado con máscara antigás y traje decimonónico batiendo un caldero",
+   "rol": "Inventor de la vulcanización del caucho",
+   "apariciones": [
+    "08:41"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "03:30",
+   "concepto": "Elasticidad del hule",
+   "metafora_u_objeto_cotidiano": "Luffy estirándose",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  },
+  {
+   "t": "07:16",
+   "concepto": "Dinámica del juego de pelota mesoamericano",
+   "metafora_u_objeto_cotidiano": "Voleibol o tenis de mesa con red divisoria",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "40 %",
+  "tipos": [
+   "rotulo de seccion",
+   "palabra clave",
+   "cifra grande",
+   "mapa",
+   "credito de foto"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:02",
+    "texto": "1863 Inglaterra (England)"
+   },
+   {
+    "t": "00:06",
+    "texto": "Mesoamérica"
+   },
+   {
+    "t": "00:12",
+    "texto": "¿El fútbol se inventó en México? El juego de pelota"
+   },
+   {
+    "t": "00:37",
+    "texto": "ts'uh Kúh"
+   },
+   {
+    "t": "00:43",
+    "texto": "Episkyros"
+   },
+   {
+    "t": "01:03",
+    "texto": "Popol Vuh"
+   },
+   {
+    "t": "01:56",
+    "texto": "Ullamaliztli"
+   },
+   {
+    "t": "02:02",
+    "texto": "Pitz"
+   },
+   {
+    "t": "02:05",
+    "texto": "Pok-ta-pok"
+   },
+   {
+    "t": "02:13",
+    "texto": "2000"
+   },
+   {
+    "t": "03:02",
+    "texto": "3-4 Kg"
+   },
+   {
+    "t": "03:22",
+    "texto": "OLLI"
+   },
+   {
+    "t": "03:26",
+    "texto": "\"Ollin\""
+   },
+   {
+    "t": "03:31",
+    "texto": "\"Hule\""
+   },
+   {
+    "t": "03:36",
+    "texto": "Olmeca"
+   },
+   {
+    "t": "05:50",
+    "texto": "Tzompantli"
+   },
+   {
+    "t": "08:36",
+    "texto": "1839 Charles Goodyear"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "00:43",
+    "que": "Relieve griego antiguo de Episkyros",
+    "credito_visible": "no"
+   },
+   {
+    "t": "01:03",
+    "que": "Vaso / códice maya ilustrando pasaje del Popol Vuh",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:02",
+    "que": "Relieve maya de juego de pelota (Pitz)",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:15",
+    "que": "Fotografía de ruinas de cancha de juego de pelota en Copán",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:18",
+    "que": "Fotografía de cancha prehispánica en Iximché / Guatemala",
+    "credito_visible": "no"
+   },
+   {
+    "t": "02:22",
+    "que": "Fotografía aérea de Teotihuacán",
+    "credito_visible": "no"
+   },
+   {
+    "t": "05:50",
+    "que": "Lámina del Códice Florentino mostrando un tzompantli",
+    "credito_visible": "no"
+   },
+   {
+    "t": "06:02",
+    "que": "Dibujo arqueológico de mural de Chichén Itzá",
+    "credito_visible": "Mural de Chichén Itzá - Dibujo de Miguel Ángel Fernández"
+   },
+   {
+    "t": "06:26",
+    "que": "Fotografías de figurillas de barro representando jugadoras de pelota",
+    "credito_visible": "no"
+   },
+   {
+    "t": "06:40",
+    "que": "Fotografía de escultura en relieve de Chávez Morado en Guadalajara",
+    "credito_visible": "Escultura de Chávez Morado (1962). Foto: Tonatiuh Moreno."
+   },
+   {
+    "t": "06:55",
+    "que": "Grabado histórico europeo de mob football medieval",
+    "credito_visible": "no"
+   },
+   {
+    "t": "08:11",
+    "que": "Ilustración en color del Trachtenbuch de Christoph Weiditz (1529)",
+    "credito_visible": "no"
+   },
+   {
+    "t": "08:36",
+    "que": "Retrato grabado de Charles Goodyear",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "01:14",
+    "cita": "Lo siento, amigos peruanos, esta vez no fueron ustedes, pero gracias por la papa."
+   },
+   {
+    "t": "05:56",
+    "cita": "¡Qué privilegio! Gracias..."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "03:07",
+    "que": "Jugador recibe impacto brutal de la pelota pesada con ojos desorbitados y sale volando el alma en forma de fantasma."
+   },
+   {
+    "t": "03:30",
+    "que": "Luffy estirándose al hablar del término náhuatl 'hule'."
+   },
+   {
+    "t": "07:49",
+    "que": "Sacerdote temblando y mostrándole un crucifijo a la pelota rebotante creyendo que está embrujada."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "09:02",
+  "tipo": [
+   "frase memorable",
+   "llamado a la accion",
+   "tarjeta de videos",
+   "patrocinador",
+   "pregunta abierta"
+  ],
+  "cita": "Sin el ingenio de los olmecas para vulcanizar el hule, hoy estaríamos pateando piedras o vejigas de animal rellenas de trapos. ¿Te animarías a practicarlos?",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculino",
+  "ppm_estimado": 135,
+  "tono": "educativo, dinámico, ameno y humorístico",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "01:13",
+    "que": "Tono cómplice y desenfadado al hablar de Perú y la papa"
+   },
+   {
+    "t": "05:55",
+    "que": "Voz sarcástica de alivio fingido ante el sacrificio al Tzompantli"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 105,
+  "cortes_por_minuto": 10.6,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom",
+   "animación dentro de encuadre"
+  ],
+  "estado": "INFERIDO"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "tonos tierra, beige de pergamino, rojo ocre, turquesa mesoamericano",
+  "fondo_tipico": "fondo texturizado de papel pergamino con marco rojo",
+  "personajes_dibujados": true,
+  "camara": "paneos y zooms dinámicos en composiciones 2D",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:06",
+    "que": "sonido de rebote y golpe de pelota",
+    "con_que_imagen": "jugador mesoamericano dominando la pelota"
+   },
+   {
+    "t": "02:08",
+    "que": "efecto rítmico 'pok ta pok'",
+    "con_que_imagen": "texto Pok-ta-pok rebotando"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:00",
+    "hasta": "09:51",
+    "caracter": "rítmica, lúdica, ligera con percusiones y vientos",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Inglés victoriano con balón vs mesoamericano dominando pelota con la cadera",
+   "voz": "Fundación del fútbol en 1863 y antecedentes en Mesoamérica."
+  },
+  {
+   "t": "00:30",
+   "imagen": "Gráficas de juegos con pelota en China (ts'uh kúh) y Grecia (episkyros)",
+   "voz": "Juegos con pelota antiguos en diversas civilizaciones del mundo."
+  },
+  {
+   "t": "01:00",
+   "imagen": "Códice Popol Vuh y personajes gemelos jugando",
+   "voz": "Mito de los gemelos en el Popol Vuh jugando en el inframundo."
+  },
+  {
+   "t": "01:30",
+   "imagen": "Mapa mesoamericano y guerreros mayas y zapotecas",
+   "voz": "Origen atribuido a los olmecas y difusión a mayas y mexicas."
+  },
+  {
+   "t": "02:00",
+   "imagen": "Términos Ullamaliztli, Pitz y Pok-ta-pok",
+   "voz": "Nombres y variantes del juego según región y pueblo."
+  },
+  {
+   "t": "02:30",
+   "imagen": "Diagrama táctico de la cancha y modelo 3D de la estructura en forma de I",
+   "voz": "Arquitectura y dimensiones de las canchas encontradas."
+  },
+  {
+   "t": "03:00",
+   "imagen": "Muestra del peso de la pelota (3-4 kg) y peligro de los impactos",
+   "voz": "Características de la pelota de hule macizo y riesgos físicos."
+  },
+  {
+   "t": "03:30",
+   "imagen": "Glifo de Ollin, Luffy estirándose y cabeza colosal olmeca",
+   "voz": "Etimología náhuatl de olli, ollin, hule y olmeca."
+  },
+  {
+   "t": "04:00",
+   "imagen": "Esquema superior con equipos enfrentados divididos por línea central",
+   "voz": "Reglamento: cómo se anotaban puntos al pasar la pelota o por faltas."
+  },
+  {
+   "t": "04:30",
+   "imagen": "Pelota pasando por el aro de piedra en la pared",
+   "voz": "Anotación extraordinaria por el aro como triunfo inmediato."
+  },
+  {
+   "t": "05:00",
+   "imagen": "Gobernantes resolviendo conflictos y rituales previos con pintura corporal",
+   "voz": "Uso político para evitar guerras y preparación espiritual de los jugadores."
+  },
+  {
+   "t": "05:30",
+   "imagen": "Ilustración de sacerdote, sacrificios y tzompantli",
+   "voz": "Mito y realidad del sacrificio humano vinculado al juego."
+  },
+  {
+   "t": "06:00",
+   "imagen": "Mural de Chichén Itzá y juego recreativo practicado por la población",
+   "voz": "Sentido de fertilidad y carácter recreativo popular del deporte."
+  },
+  {
+   "t": "06:30",
+   "imagen": "Figurillas femeninas de jugadoras y comparación visual prehispánico vs moderno",
+   "voz": "Participación de mujeres y pregunta sobre la conexión directa con el fútbol."
+  },
+  {
+   "t": "07:00",
+   "imagen": "Grabado de mob football caótico en Europa medieval",
+   "voz": "Evolución independiente del fútbol europeo desde juegos medievales."
+  },
+  {
+   "t": "07:30",
+   "imagen": "Pelotas antiguas europeas (vejiga, cuero) vs asombro con la pelota de hule",
+   "voz": "Limitaciones de las pelotas europeas y la sorpresa ante el rebote del hule."
+  },
+  {
+   "t": "08:00",
+   "imagen": "Hernán Cortés llevando jugadores mesoamericanos ante Carlos V",
+   "voz": "Demostración de jugadores indígenas en las cortes europeas."
+  },
+  {
+   "t": "08:30",
+   "imagen": "Retrato de Charles Goodyear y animación de vulcanización química con azufre",
+   "voz": "Invención de la vulcanización moderna y cámaras de aire inflables."
+  },
+  {
+   "t": "09:00",
+   "imagen": "Balones de varios deportes modernos y jugador olmeca dominando la pelota",
+   "voz": "Conclusión: la pelota de hule mesoamericana como base del deporte con balón actual."
+  },
+  {
+   "t": "09:30",
+   "imagen": "Pantalla final con créditos, opciones de suscripción y llamado a comentar",
+   "voz": "Supervivencia del ulama y la pelota maya en la actualidad y despedida."
+  }
+ ],
+ "no_procesado": "ninguna limitación detectada",
+ "_meta": {
+  "video_id": "zd9SfJ5nUas",
+  "canal": "cm",
+  "url": "https://www.youtube.com/watch?v=zd9SfJ5nUas",
+  "model": "gemini-3.7-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=53774), ModalityTokens(modality='text', tokens=1022)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=54796 total_output_tokens=4226 total_thought_tokens=0 total_tokens=59022 total_tool_use_tokens=0",
+  "segundos": 117.6,
+  "fecha": "2026-10-13 11:07"
+ }
+}

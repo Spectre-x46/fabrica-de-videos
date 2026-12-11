@@ -1,0 +1,303 @@
+{
+ "idioma_narracion": "en",
+ "gancho": {
+  "tipo": "epigrafe o cita",
+  "t_pregunta_titulo_dicha": "00:21",
+  "primeros_15s_que_pasa": "Aparece una cita de Winston Black sobre la inexistencia de la Edad Media, seguida de una animación humorística de un caballero medieval enfrentando mitos populares: carne podrida, tierra plana y cinturones de castidad.",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "mitos vs ciencia",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:25",
+    "titulo_o_tema": "Introducción: mitos populares sobre la Edad Media",
+    "rotulo_en_pantalla": "C.500 CE-1500 CE / Everywhere in Europe..."
+   },
+   {
+    "desde": "00:26",
+    "hasta": "00:38",
+    "titulo_o_tema": "Definición temporal y geográfica de la Edad Media",
+    "rotulo_en_pantalla": "THE MIDDLE AGES"
+   },
+   {
+    "desde": "00:39",
+    "hasta": "01:14",
+    "titulo_o_tema": "Mito 1: La ignorancia generalizada y el mito de la Tierra plana",
+    "rotulo_en_pantalla": "DE SPHAERA MUNDI"
+   },
+   {
+    "desde": "01:15",
+    "hasta": "01:46",
+    "titulo_o_tema": "Mito 2: El consumo de carne podrida disimulada con especias",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "01:47",
+    "hasta": "02:09",
+    "titulo_o_tema": "Mito 3: La supuesta falta absoluta de higiene personal",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:10",
+    "hasta": "03:03",
+    "titulo_o_tema": "Mito 4: Dispositivos atroces de tortura medieval (Dama de hierro, etc.)",
+    "rotulo_en_pantalla": "The TORTURE SHOW"
+   },
+   {
+    "desde": "03:04",
+    "hasta": "03:20",
+    "titulo_o_tema": "Mito 5: La realidad de los cinturones de castidad como sátira",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:21",
+    "hasta": "04:12",
+    "titulo_o_tema": "Origen historiográfico de los mitos (Renacimiento, Ilustración y Romanticismo)",
+    "rotulo_en_pantalla": "15th, 16th Centuries / DARK AGES"
+   },
+   {
+    "desde": "04:13",
+    "hasta": "04:30",
+    "titulo_o_tema": "Conclusión: la Edad Media como construcción ficticia frente a la realidad histórica",
+    "rotulo_en_pantalla": "Classical / Medieval / Modern"
+   },
+   {
+    "desde": "04:31",
+    "hasta": "04:48",
+    "titulo_o_tema": "Cierre institucional, recomendaciones y créditos finales",
+    "rotulo_en_pantalla": "literal (créditos de producción)"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "protagonista": {
+  "existe": false,
+  "tipo": "ninguno",
+  "descripcion": "No hay un protagonista con nombre propio; un caballero medieval caricaturizado aparece recurrentemente como arquetipo visual.",
+  "estado": "OBSERVADO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Caballero dibujado a pluma negra, casco cónico con pluma, túnica corta y espada al cinto",
+   "rol": "Representación del estereotipo del guerrero medieval",
+   "apariciones": [
+    "00:09",
+    "00:18",
+    "00:26",
+    "03:04",
+    "04:21"
+   ],
+   "habla": false
+  },
+  {
+   "descripcion_visual": "Figura encapuchada con túnica larga tipo verdugo medieval",
+   "rol": "Representación de la tortura e inquisición mitificada",
+   "apariciones": [
+    "00:16",
+    "02:10",
+    "02:26",
+    "02:30",
+    "02:40"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "02:36",
+   "concepto": "Posible función real de artefactos catalogados erróneamente como de tortura (pera de la angustia)",
+   "metafora_u_objeto_cotidiano": "Horma o ensanchador mecánico de calzado",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "25 %",
+  "tipos": [
+   "cita",
+   "rotulo de seccion",
+   "palabra clave",
+   "credito de foto",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:01",
+    "texto": "“The first thing to understand about the Middle Ages […] is that they do not actually exist.” - Winston Black"
+   },
+   {
+    "t": "00:07",
+    "texto": "C.500 CE-1500 CE Everywhere in Europe..."
+   },
+   {
+    "t": "00:26",
+    "texto": "THE MIDDLE AGES"
+   },
+   {
+    "t": "00:59",
+    "texto": "DE SPHAERA MUNDI"
+   },
+   {
+    "t": "03:25",
+    "texto": "DARK AGES"
+   },
+   {
+    "t": "03:32",
+    "texto": "CLASSICAL / MEDIEVAL / MODERN"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": false,
+  "ejemplos": [],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "01:51",
+    "cita": "...referred to the Middle Ages as 'a thousand years without a bath'"
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:13",
+    "que": "Una mujer con un candado de tamaño desproporcionado en su vestido como cinturón de castidad y el suelo lleno de llaves."
+   },
+   {
+    "t": "02:35",
+    "que": "El verdugo usando la supuesta 'pera de la angustia' para ensanchar un zapato de bota."
+   },
+   {
+    "t": "03:12",
+    "que": "Un grabado que muestra inventos disparatados como un cojín de pedos y una manta de invisibilidad."
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "cierre": {
+  "desde": "04:31",
+  "tipo": [
+   "llamado a la accion",
+   "tarjeta de videos",
+   "creditos"
+  ],
+  "cita": "History is full of legends. Learn about the imaginary king who influenced real-world politics...",
+  "estado": "OBSERVADO"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "femenino",
+  "ppm_estimado": 145,
+  "tono": "didáctico, dinámico y ameno",
+  "acotaciones_o_cambios_de_voz": [],
+  "estado": "OBSERVADO"
+ },
+ "montaje": {
+  "n_cortes_estimado": 55,
+  "cortes_por_minuto": 11,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom",
+   "camara que se mueve sobre escenario continuo"
+  ],
+  "estado": "OBSERVADO"
+ },
+ "estilo_visual": {
+  "tecnica": "2D con texturas",
+  "paleta": "fondo blanco marfil texturizado con tintas negras y toques selectivos de amarillo, rojo y verde suave",
+  "fondo_tipico": "fondo claro con textura de papel o pergamino antiguo",
+  "personajes_dibujados": true,
+  "camara": "paneos y zooms dinámicos sobre ilustraciones en viñetas continuas",
+  "estado": "OBSERVADO"
+ },
+ "sonido_no_verificado": {
+  "sfx": [
+   {
+    "t": "00:16",
+    "que": "Efectos cómicos de chasquidos y cadenas al mostrar la tortura",
+    "con_que_imagen": "Verdugo agitando mayal y cadenas"
+   },
+   {
+    "t": "02:08",
+    "que": "Sonido festivo de matasuegras",
+    "con_que_imagen": "Perro/figura expulsando aliento fresco"
+   }
+  ],
+  "musica": [
+   {
+    "desde": "00:06",
+    "hasta": "04:30",
+    "caracter": "Melodía acústica instrumental ligera con toques medievales y de cuerdas",
+    "nivel": "bajo narracion"
+   }
+  ],
+  "estado": "INFERIDO"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "Logo de TED-Ed y cita textual de Winston Black sobre la Edad Media.",
+   "voz": "Silencio inicial previo al inicio del relato."
+  },
+  {
+   "t": "00:30",
+   "imagen": "Columnas romanas destruidas y escultor renacentista delimitando el periodo.",
+   "voz": "Explicación del marco temporal de 1000 años entre la caída de Roma y el Renacimiento."
+  },
+  {
+   "t": "01:00",
+   "imagen": "Mujer leyendo 'De Sphaera Mundi' bajo un árbol y monjes copiando manuscritos.",
+   "voz": "Desmentido del mito de la Tierra plana y el aumento de la alfabetización y universidades."
+  },
+  {
+   "t": "01:30",
+   "imagen": "Campesinos salando carne para preservarla y puestos de mercado con especias.",
+   "voz": "Explicación de que no comían carne podrida y las especias eran bienes caros de lujo."
+  },
+  {
+   "t": "02:00",
+   "imagen": "Personas lavándose en baños públicos con jabón, hierbas y limpiándose los dientes.",
+   "voz": "Refutación de la falta de higiene mostrando el uso de baños comunales y cuidado dental."
+  },
+  {
+   "t": "02:30",
+   "imagen": "La Dama de Hierro exhibida en una carpa circense decimonónica.",
+   "voz": "Demostración de que la doncella de hierro fue una falsificación publicitaria del siglo XIX."
+  },
+  {
+   "t": "03:00",
+   "imagen": "Caballeros a caballo tirando en cuatro direcciones (descuartizamiento).",
+   "voz": "Las penas capitales extremas se reservaban únicamente para crímenes graves como alta traición."
+  },
+  {
+   "t": "03:30",
+   "imagen": "Eruditos debatiendo con un libro titulado 'Dark Ages' y caricaturas de periodos.",
+   "voz": "Invención del término 'Dark Ages' por eruditos renacentistas e ilustrados despectivos."
+  },
+  {
+   "t": "04:00",
+   "imagen": "Comerciantes bizantinos, musulmanes y mongoles interactuando en mapas y mesas.",
+   "voz": "La Edad Media fue un periodo de gran intercambio cultural y comercial global."
+  },
+  {
+   "t": "04:30",
+   "imagen": "Caldero con hechicera y posterior taberna medieval con créditos finales de producción.",
+   "voz": "Conclusión sobre la fantasía histórica y recomendación de otros videos sobre mitos medievales."
+  }
+ ],
+ "no_procesado": "ninguno",
+ "_meta": {
+  "video_id": "e9-l34TcV_U",
+  "canal": "ted",
+  "url": "https://www.youtube.com/watch?v=e9-l34TcV_U",
+  "model": "gemini-3.7-flash",
+  "fps": 1.0,
+  "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='text', tokens=1022), ModalityTokens(modality='video', tokens=26217)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=27239 total_output_tokens=2941 total_thought_tokens=1320 total_tokens=31500 total_tool_use_tokens=0",
+  "segundos": 195.4,
+  "fecha": "2026-10-13 11:10"
+ }
+}

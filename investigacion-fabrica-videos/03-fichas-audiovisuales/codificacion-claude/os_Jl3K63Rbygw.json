@@ -1,0 +1,604 @@
+{
+ "idioma_narracion": "inglés",
+ "gancho": {
+  "tipo": "escena narrativa",
+  "t_pregunta_titulo_dicha": "10:13 (paráfrasis: 'one of the most interesting changes occurred within the English language'); el título no se formula como pregunta",
+  "primeros_15s_que_pasa": "00:00-00:12: tarjeta de patrocinio 'This video was made possible by SKILLSHARE' con la voz leyendo el anuncio. A las 00:12 arranca la escena: aldea medieval de chozas con techo de paja, sol con cara y un muñeco blanco (00:15): 'England in the Middle Ages. The sun is shining, the birds are singing... What a wonderful time to be alive!', que se rompe con el chiste 'Hey, you're dying of dysentery. And also we're being raided by Vikings.'",
+  "estado": "OBSERVADO"
+ },
+ "esqueleto": {
+  "tipo": "relato lineal",
+  "secciones": [
+   {
+    "desde": "00:00",
+    "hasta": "00:12",
+    "titulo_o_tema": "Patrocinio Skillshare (apertura)",
+    "rotulo_en_pantalla": "This video was made possible by SKILLSHARE"
+   },
+   {
+    "desde": "00:12",
+    "hasta": "00:50",
+    "titulo_o_tema": "Inglaterra medieval y vikingos; fundación de Normandía",
+    "rotulo_en_pantalla": "no ('Normandy' / 'West Francia' como etiquetas de mapa)"
+   },
+   {
+    "desde": "00:50",
+    "hasta": "02:02",
+    "titulo_o_tema": "Linaje real inglés, conquistas vikingas y exilio de Edward en Normandía ('And that's where our story begins')",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "02:03",
+    "hasta": "03:08",
+    "titulo_o_tema": "Edward rey, Godwin y Harold Godwinson; Edward muere sin heredero",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "03:08",
+    "hasta": "04:25",
+    "titulo_o_tema": "Guillermo el Bastardo: origen y promesa del trono",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "04:25",
+    "hasta": "05:16",
+    "titulo_o_tema": "Harald Hardrada, tercer pretendiente",
+    "rotulo_en_pantalla": "no ('Norway' como etiqueta de mapa)"
+   },
+   {
+    "desde": "05:16",
+    "hasta": "06:20",
+    "titulo_o_tema": "Harold se proclama rey; reacción de Guillermo",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "06:20",
+    "hasta": "07:20",
+    "titulo_o_tema": "Bendición del Papa y la espera por el viento",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "07:20",
+    "hasta": "08:10",
+    "titulo_o_tema": "Batalla de Stamford Bridge: fin de la era vikinga en Inglaterra",
+    "rotulo_en_pantalla": "Battle of Stamford Bridge"
+   },
+   {
+    "desde": "08:16",
+    "hasta": "09:46",
+    "titulo_o_tema": "Batalla de Hastings (14 de octubre de 1066)",
+    "rotulo_en_pantalla": "Battle of Hastings"
+   },
+   {
+    "desde": "09:46",
+    "hasta": "10:13",
+    "titulo_o_tema": "Coronación de Guillermo y dominio normando",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "10:13",
+    "hasta": "11:27",
+    "titulo_o_tema": "Cómo cambió el idioma inglés (registro culto normando, oficios, carnes, ortografía)",
+    "rotulo_en_pantalla": "no"
+   },
+   {
+    "desde": "11:27",
+    "hasta": "12:26",
+    "titulo_o_tema": "Dato extra y patrocinio Skillshare",
+    "rotulo_en_pantalla": "UNLIMITED ACCESS JUST $10 A MONTH"
+   }
+  ],
+  "estado": "INFERIDO (temas OBSERVADOS en la transcripción; límites inferidos)"
+ },
+ "protagonista": {
+  "existe": true,
+  "tipo": "persona real",
+  "descripcion": "Guillermo el Bastardo / el Conquistador, el que gana la disputa; Harold Godwinson funciona como coprotagonista-antagonista y Edward como detonante. El relato se arma como carrera de tres pretendientes ('three extremely powerful men who all think they're about to become the next king').",
+  "estado": "INFERIDO"
+ },
+ "personajes": [
+  {
+   "descripcion_visual": "Guillermo: muñeco de pelo negro, corona dorada, túnica azul-gris con banda amarilla (de niño bajo la mesa del curtidor a las 03:45)",
+   "rol": "protagonista, duque de Normandía y conquistador",
+   "apariciones": [
+    "03:45",
+    "04:15",
+    "05:15",
+    "06:00",
+    "06:15",
+    "06:45",
+    "07:00",
+    "07:15",
+    "08:15",
+    "09:45",
+    "11:45"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Harold Godwinson: pelo y bigote pelirrojos, túnica roja/verde",
+   "rol": "conde de Wessex que se corona rey; muere en Hastings",
+   "apariciones": [
+    "02:45",
+    "03:00",
+    "04:15",
+    "05:15",
+    "05:30",
+    "05:45",
+    "06:30"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Edward: rey de barba castaño-grisácea (blanca en el lecho de muerte), corona dorada y túnica azul; en trono o en cama",
+   "rol": "rey sin herederos cuya muerte abre la sucesión",
+   "apariciones": [
+    "02:30",
+    "03:00",
+    "03:15"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Harald Hardrada: guerrero vikingo de pelo y barba grises",
+   "rol": "rey de Noruega, tercer pretendiente",
+   "apariciones": [
+    "05:00",
+    "05:15"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Padre de Guillermo: rey de barba gris con corona, saliendo por la puerta del castillo",
+   "rol": "protagonista del chiste del curtidor (origen de 'el Bastardo')",
+   "apariciones": [
+    "03:30"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Muñecos de cabeza blanca redonda con ojos de punto (nobles, aldeanos, consejeros; soldados con casco gris)",
+   "rol": "multitud, consejeros y ejércitos",
+   "apariciones": [
+    "00:15",
+    "01:00",
+    "02:15",
+    "03:15",
+    "05:30",
+    "05:45",
+    "06:00",
+    "08:00",
+    "09:15"
+   ],
+   "habla": true
+  },
+  {
+   "descripcion_visual": "Otros nobles anotados con nombre bajo la figura (Aethelred the Unready, Emma of Normandy, Edith of Wessex)",
+   "rol": "genealogía de la sucesión",
+   "apariciones": [
+    "01:00",
+    "01:15",
+    "02:45"
+   ],
+   "habla": false
+  }
+ ],
+ "analogias": [
+  {
+   "t": "10:35",
+   "concepto": "vocabulario de origen normando como registro de clase alta",
+   "metafora_u_objeto_cotidiano": "pares de palabras cotidianas: 'come into a room' vs 'enter into a chamber', 'shirt' vs 'blouse', 'fair' vs 'beautiful'",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO (10:30 normando y anglosajón frente a frente; 10:45 anglosajón con rótulo 'FAIR (ANGLO-SAXON ORIGIN)')"
+  },
+  {
+   "t": "11:01",
+   "concepto": "animales en el campo (anglosajón) vs carne en la mesa (normando)",
+   "metafora_u_objeto_cotidiano": "'cows, pigs, and sheep' que se vuelven 'beef, pork, and mutton' en un banquete",
+   "se_dibuja_literalmente": "no determinable",
+   "estado": "OBSERVADO (verbal); no cae en fotograma"
+  },
+  {
+   "t": "11:27",
+   "concepto": "cambio vocálico normando",
+   "metafora_u_objeto_cotidiano": "'you live in a home, not a ham'",
+   "se_dibuja_literalmente": true,
+   "estado": "OBSERVADO (11:30: palabra 'HAM' junto al dibujo de un jamón)"
+  }
+ ],
+ "texto_en_pantalla": {
+  "proporcion_estimada_de_tiempo_con_texto": "45 %",
+  "tipos": [
+   "mapa",
+   "rotulo de seccion",
+   "palabra clave",
+   "cita",
+   "otro"
+  ],
+  "ejemplos": [
+   {
+    "t": "00:00",
+    "texto": "This video was made possible by SKILLSHARE"
+   },
+   {
+    "t": "00:45",
+    "texto": "Normandy / West Francia"
+   },
+   {
+    "t": "01:15",
+    "texto": "Aethelred the Unready / Emma of Normandy"
+   },
+   {
+    "t": "02:15",
+    "texto": "Why cant we all just get along?"
+   },
+   {
+    "t": "02:45",
+    "texto": "Harold Godwinson (Earl of Wessex) / Edith of Wessex (Godwin's daughter)"
+   },
+   {
+    "t": "03:00",
+    "texto": "Unboinked"
+   },
+   {
+    "t": "03:15",
+    "texto": "FRIENDS"
+   },
+   {
+    "t": "04:15",
+    "texto": "You can be the next King of England"
+   },
+   {
+    "t": "05:45",
+    "texto": "And also he said that no one should ask any further questions"
+   },
+   {
+    "t": "06:15",
+    "texto": "That bastard!"
+   },
+   {
+    "t": "06:45",
+    "texto": "PLAN: / kill / SEAL OF POPE APPROVAL"
+   },
+   {
+    "t": "07:45",
+    "texto": "Battle of Stamford Bridge"
+   },
+   {
+    "t": "08:45",
+    "texto": "Battle of Hastings / HILL"
+   },
+   {
+    "t": "10:15",
+    "texto": "Tower of London / Winchester Cathedral"
+   },
+   {
+    "t": "10:45",
+    "texto": "FAIR (ANGLO-SAXON ORIGIN)"
+   },
+   {
+    "t": "11:15",
+    "texto": "þ ƿ ð → th w d"
+   },
+   {
+    "t": "11:30",
+    "texto": "HAM"
+   },
+   {
+    "t": "12:15",
+    "texto": "UNLIMITED ACCESS JUST $10 A MONTH"
+   },
+   {
+    "t": "12:30",
+    "texto": "Thanks for watching!"
+   }
+  ],
+  "estado": "OBSERVADO (≈23 de 52 fotogramas con texto: etiquetas de mapa, nombres bajo personajes, subtítulos de diálogo en letra pequeña y rótulos de batalla)"
+ },
+ "material_real": {
+  "usa_fotos_o_video_real": true,
+  "ejemplos": [
+   {
+    "t": "10:15",
+    "que": "recortes fotográficos de Winchester Cathedral y la Tower of London sobre el mapa",
+    "credito_visible": "no"
+   },
+   {
+    "t": "12:00",
+    "que": "captura de pantalla de la web de Skillshare (patrocinio)",
+    "credito_visible": "no"
+   },
+   {
+    "t": "00:30",
+    "que": "mapas sobre imagen satelital de Europa como base",
+    "credito_visible": "no"
+   }
+  ],
+  "estado": "OBSERVADO"
+ },
+ "humor": {
+  "chistes_verbales": [
+   {
+    "t": "00:16",
+    "cita": "What a wonderful time to be alive! Hey, you're dying of dysentery. And also we're being raided by Vikings. What an awful time to be alive."
+   },
+   {
+    "t": "00:27",
+    "cita": "Europe is a Vikings wet dream."
+   },
+   {
+    "t": "01:48",
+    "cita": "Oh no, look out, red hot poker in the eyes. I can't see. And thus you can't be king."
+   },
+   {
+    "t": "02:23",
+    "cita": "Oh, piss. It's the guy who gave my brother the red hot poker in the eyes."
+   },
+   {
+    "t": "02:53",
+    "cita": "he didn't boink his wife. And as a result, has no kids."
+   },
+   {
+    "t": "03:20",
+    "cita": "Uh, to the Tanner's shop? Why? To get a tan. But that was a lie. Firstly, because Tanners give you leather, not tans."
+   },
+   {
+    "t": "05:25",
+    "cita": "Okay, so I've got bad news. The king is dead. Um, I know, very sad. Uh, but good news. He said that I should be the next king, so hooray for me."
+   },
+   {
+    "t": "06:09",
+    "cita": "He said no. That bastard. Wait, I thought you were the bastard. Dude. Uncool."
+   },
+   {
+    "t": "06:38",
+    "cita": "Can I kill him? Eh, sure. Why not?"
+   },
+   {
+    "t": "07:52",
+    "cita": "and gave him the old spear in the jewels."
+   },
+   {
+    "t": "09:53",
+    "cita": "But William thought it was a riot, so he burned down the village."
+   },
+   {
+    "t": "11:27",
+    "cita": "so you can thank them that you live in a home, not a ham."
+   }
+  ],
+  "chistes_visuales": [
+   {
+    "t": "00:15",
+    "que": "sol con cara humana sobre la aldea idílica"
+   },
+   {
+    "t": "02:15",
+    "que": "rey atado a una hoguera rodeado de aldeanos con antorchas y horcas: 'Why cant we all just get along?'"
+   },
+   {
+    "t": "03:00",
+    "que": "flecha con 'Unboinked' señalando a la esposa de Edward"
+   },
+   {
+    "t": "03:15",
+    "que": "Edward abrazado con soldados normandos sonrientes bajo un arco 'FRIENDS!' con corazón ('he had a lot of Norman friends')"
+   },
+   {
+    "t": "06:45",
+    "que": "Guillermo ante un caballete 'PLAN:' con Harold y 'kill', sellado 'SEAL OF POPE APPROVAL'"
+   },
+   {
+    "t": "11:30",
+    "que": "'HAM' con un jamón gigante junto a un muñeco diminuto"
+   },
+   {
+    "t": "11:45",
+    "que": "Guillermo fotografiando con una cámara a un ornitorrinco en un árbol (durante el anuncio)"
+   }
+  ],
+  "estado": "OBSERVADO (humor constante; diálogos absurdos de personajes y anacronismos)"
+ },
+ "cierre": {
+  "desde": "11:27",
+  "tipo": [
+   "chiste",
+   "dato extra",
+   "patrocinador",
+   "llamado a la accion",
+   "creditos"
+  ],
+  "cita": "so you can thank them that you live in a home, not a ham. Hey, fun fact about William, the man couldn't read or write, not in French, not in English, not in anything.",
+  "estado": "OBSERVADO (el contenido cierra con el chiste home/ham; el 'fun fact' sirve de puente al anuncio de Skillshare (11:33-12:26), que termina con 'So check it out, improve your skills, and learn something new today with Skillshare.'; 12:30 tarjeta 'Thanks for watching!')"
+ },
+ "narracion": {
+  "n_voces": 1,
+  "genero_voz": "masculina (INFERIDO; no se verificó el audio)",
+  "ppm_estimado": 232,
+  "tono": "humorístico, irreverente y muy rápido; narrador que interpreta los diálogos de los personajes",
+  "acotaciones_o_cambios_de_voz": [
+   {
+    "t": "01:09",
+    "que": "diálogo de facciones sobre qué hijo coronar ('Not if I have anything to do with it.')"
+   },
+   {
+    "t": "03:20",
+    "que": "diálogo padre de Guillermo-consejero (chiste del curtidor)"
+   },
+   {
+    "t": "05:20",
+    "que": "discurso de Harold a la multitud con titubeos ('Hey, uh, everyone, gather in...')"
+   },
+   {
+    "t": "06:05",
+    "que": "diálogo del enviado y Harold ('Hmm, let me think about that. No.')"
+   },
+   {
+    "t": "06:38",
+    "que": "el Papa responde 'Eh, sure. Why not?'"
+   }
+  ],
+  "estado": "INFERIDO (si los diálogos llevan voces distintas no es verificable sin audio; ppm = 2869 palabras / 12,39 min entre 00:00 y 12:23, incluye el patrocinio)"
+ },
+ "montaje": {
+  "n_cortes_estimado": 124,
+  "cortes_por_minuto": 9.7,
+  "transiciones_tipicas": [
+   "corte seco",
+   "zoom"
+  ],
+  "estado": "OBSERVADO (124 cortes medidos en 12,7 min); transiciones INFERIDAS: alterna escenas de muñecos, mapas y pantallas blancas con cortes secos; zooms probables en mapas (York 07:30, Hastings 08:30)"
+ },
+ "estilo_visual": {
+  "tecnica": "mixto",
+  "paleta": "colores planos saturados: verde pasto, azul cielo, interiores rojo oscuro; mapas con regiones naranja, amarilla, azul y morada sobre satélite",
+  "fondo_tipico": "paisaje de colinas verdes con cielo azul, salón del trono rojo, fondo blanco liso o mapa satelital",
+  "personajes_dibujados": true,
+  "camara": "zooms",
+  "estado": "OBSERVADO (técnica, paleta, fondos); cámara INFERIDA"
+ },
+ "sonido_no_verificado": {
+  "sfx": [],
+  "musica": [],
+  "estado": "no codificado: ver 06-sonido/datos/comparacion_sonido_canales.json"
+ },
+ "linea_de_tiempo_30s": [
+  {
+   "t": "00:00",
+   "imagen": "tarjeta 'made possible by SKILLSHARE'",
+   "voz": "anuncio del patrocinador"
+  },
+  {
+   "t": "00:30",
+   "imagen": "mapa satelital de Europa",
+   "voz": "año 900, Europa paraíso de saqueos vikingos"
+  },
+  {
+   "t": "01:00",
+   "imagen": "rey con nombre bajo la figura; flecha 'NOBLES'",
+   "voz": "este rey no sirve; reemplazarlo; hijos y sucesión"
+  },
+  {
+   "t": "01:30",
+   "imagen": "mapa de Inglaterra naranja y Dinamarca amarilla con escudo",
+   "voz": "vikingos conquistan, pierden y reconquistan Inglaterra"
+  },
+  {
+   "t": "02:00",
+   "imagen": "mapa de Inglaterra amarilla con dos figuritas",
+   "voz": "Edward vuelve y es coronado; 'our story begins'"
+  },
+  {
+   "t": "02:30",
+   "imagen": "salón del trono rojo con Edward y un noble con carretilla",
+   "voz": "Godwin, el del atizador al rojo, conserva su condado"
+  },
+  {
+   "t": "03:00",
+   "imagen": "Edward en cama, Harold, Edith 'Unboinked'",
+   "voz": "Edward agoniza sin hijos: ¿quién será rey?"
+  },
+  {
+   "t": "03:30",
+   "imagen": "padre de Guillermo (rey de barba gris) junto a la puerta del castillo; dos consejeros",
+   "voz": "origen de Guillermo el Bastardo (curtidor)"
+  },
+  {
+   "t": "04:00",
+   "imagen": "casas con horca y muñecos",
+   "voz": "venganza de Guillermo en Alençon; promesa de Edward"
+  },
+  {
+   "t": "04:30",
+   "imagen": "mapa de Noruega morada con flecha",
+   "voz": "Harald Hardrada, mercenario rico"
+  },
+  {
+   "t": "05:00",
+   "imagen": "Hardrada junto a una fogata ante montañas",
+   "voz": "Hardrada se cree con derecho al trono: tres pretendientes"
+  },
+  {
+   "t": "05:30",
+   "imagen": "Harold en un cajón hablando a la multitud",
+   "voz": "Harold anuncia que Edward lo eligió a él"
+  },
+  {
+   "t": "06:00",
+   "imagen": "salón del trono con Guillermo: 'Bad news.'",
+   "voz": "Guillermo furioso; envía un emisario; 'That bastard'"
+  },
+  {
+   "t": "06:30",
+   "imagen": "Harold coronado bajo un foco de luz",
+   "voz": "matar a un rey: hace falta la bendición del Papa"
+  },
+  {
+   "t": "07:00",
+   "imagen": "Guillermo en la costa con bandera y carteles",
+   "voz": "el viento sopla mal; esperan dos meses"
+  },
+  {
+   "t": "07:30",
+   "imagen": "mapa: York con escudo vikingo",
+   "voz": "Hardrada desembarca y toma York; Harold marcha al norte"
+  },
+  {
+   "t": "08:00",
+   "imagen": "ejércitos de soldados con casco junto a un puente",
+   "voz": "Stamford Bridge: muere Hardrada"
+  },
+  {
+   "t": "08:30",
+   "imagen": "mapa de Inglaterra con escudos en Hastings",
+   "voz": "Guillermo desembarca; Harold baja desde York"
+  },
+  {
+   "t": "09:00",
+   "imagen": "mapa 'Battle of Hastings': puntos rojos en la colina, azules abajo",
+   "voz": "arqueros, infantería y caballería contra el muro de escudos"
+  },
+  {
+   "t": "09:30",
+   "imagen": "soldados en la colina persiguiendo",
+   "voz": "falsa retirada normanda; Harold muere"
+  },
+  {
+   "t": "10:00",
+   "imagen": "mapa de Inglaterra con sur azul",
+   "voz": "coronación y quema de aldeas"
+  },
+  {
+   "t": "10:30",
+   "imagen": "normando y anglosajón frente a frente",
+   "voz": "palabras de poder normandas; room/chamber"
+  },
+  {
+   "t": "11:00",
+   "imagen": "normando solo sobre fondo blanco",
+   "voz": "oficios y carnes: cows/beef"
+  },
+  {
+   "t": "11:30",
+   "imagen": "'HAM' y un jamón gigante",
+   "voz": "home/ham; fun fact: Guillermo no sabía leer"
+  },
+  {
+   "t": "12:00",
+   "imagen": "captura de la web de Skillshare",
+   "voz": "anuncio de Skillshare"
+  }
+ ],
+ "no_procesado": "Sonido (música/SFX) no codificado por instrucción. Entre fotogramas hay 15 s sin ver. No se oyó el audio: género y posibles cambios de voz en los diálogos son inferidos. Los subtítulos de diálogo en pantalla son pequeños y algunos se leyeron con dificultad a 480 px. Whisper transcribe 'Alisson' (03:51) por Alençon y 'romanticized' (11:13) donde probablemente se dijo 'Romanised'; citas tomadas tal cual de la transcripción.",
+ "_meta": {
+  "video_id": "Jl3K63Rbygw",
+  "canal": "os",
+  "url": "https://www.youtube.com/watch?v=Jl3K63Rbygw",
+  "fuente": "archivo local: transcripción Whisper + fotogramas cada 15 s + cortes medidos",
+  "model": "claude (codificación manual asistida)",
+  "fps": 0.067,
+  "usage": "",
+  "segundos": 0,
+  "fecha": "2026-10-13"
+ }
+}

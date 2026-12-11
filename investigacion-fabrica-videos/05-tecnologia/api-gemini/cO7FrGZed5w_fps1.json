@@ -1,0 +1,342 @@
+{
+  "cortes": [
+    {
+      "t": "00:03",
+      "descripcion": "Paso del fondo negro con título a la animación 3D de la Tierra en el espacio",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:11",
+      "descripcion": "Corte de la Tierra transformándose en poliedros a fragmentos rocosos aglomerándose",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:23",
+      "descripcion": "Corte de animación de esfera rocosa a video real de gotas de agua en gravedad cero en la estación espacial (NASA)",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:39",
+      "descripcion": "Corte del video de la gota de agua a animación 2D que ilustra el ajuste isostático",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:44",
+      "descripcion": "Corte a plano de corte transversal con núcleo incandescente y perfil de montaña",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:53",
+      "descripcion": "Corte de fondo negro con asteroides Eros e Itokawa",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:59",
+      "descripcion": "Corte a representación artística de Oumuamua",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:03",
+      "descripcion": "Corte a imagen de asteroide con forma alargada/pepino",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:05",
+      "descripcion": "Corte a la ilustración de la Tierra girando",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:07",
+      "descripcion": "Corte y desenfoque que muestra la nube nebular primordial girando",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:48",
+      "descripcion": "Corte a vista cenital de los planetas alineados girando en el sistema solar",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "02:17",
+      "descripcion": "Corte al logo final de Curiosamente",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "transiciones": [
+    {
+      "t": "00:03",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:11",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:23",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:39",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:44",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:53",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:59",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:03",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:05",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:07",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:48",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "02:17",
+      "tipo": "corte seco",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "sfx": [
+    {
+      "t": "00:08",
+      "sonido": "sonido de transformación / 'pop' cómico",
+      "imagen": "La Tierra cambia a forma cúbica",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:10",
+      "sonido": "sonido de golpe seco / rebote",
+      "imagen": "La Tierra cambia a forma de pirámide/tetraedro",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:14",
+      "sonido": "impactos y crujidos rocosos continuos",
+      "imagen": "Fragmentos de roca chocando y juntándose",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:22",
+      "sonido": "destello / brillo mágico",
+      "imagen": "La masa rocosa compacta se ilumina y se vuelve esférica",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:30",
+      "sonido": "goteo / inserción líquida",
+      "imagen": "Inyección de líquido de color en la gota de agua",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:03",
+      "sonido": "deslizamiento / chirrido cómico",
+      "imagen": "Aparición del asteroide en forma de pepino",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:27",
+      "sonido": "silbido de giro rápido / rotación acelerada",
+      "imagen": "Aparición del icono de patinadora girando",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "02:06",
+      "sonido": "golpe de impacto seco cómico",
+      "imagen": "Asteroides impactan y voltean a Venus y Urano",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "02:17",
+      "sonido": "sonido de campana / arpa característico de la marca",
+      "imagen": "Animación del logotipo de Curiosamente",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "musica": [
+    {
+      "desde": "00:00",
+      "hasta": "02:17",
+      "caracter": "Música orquestal ligera/académica y juguetona, con cuerdas en pizzicato, tempo moderado, tono didáctico",
+      "volumen": "bajo narración",
+      "estado": "OBSERVADO"
+    },
+    {
+      "desde": "02:17",
+      "hasta": "02:35",
+      "caracter": "Jingle de cierre alegre y rítmico, instrumentos electrónicos y bajo activo",
+      "volumen": "protagonista",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "narracion": {
+    "voz": "Masculina adulta, español latinoamericano neutro, tono ameno y didáctico",
+    "wpm_estimado": 145,
+    "pausas_mayores_1s": [
+      {
+        "desde": "01:04",
+        "hasta": "01:06"
+      },
+      {
+        "desde": "02:16",
+        "hasta": "02:18"
+      }
+    ],
+    "cambios_entonacion": [
+      {
+        "t": "00:00",
+        "tipo": "pregunta",
+        "cita": "¿Por qué los planetas son redondos y giran?"
+      },
+      {
+        "t": "01:01",
+        "tipo": "chiste",
+        "cita": "¡Mira qué a gusto!"
+      },
+      {
+        "t": "01:05",
+        "tipo": "pregunta",
+        "cita": "¿Y por qué todos los planetas giran?"
+      },
+      {
+        "t": "02:01",
+        "tipo": "chiste",
+        "cita": "que se puso loco y gira de manera perpendicular a la elíptica"
+      }
+    ]
+  },
+  "sincronizacion": [
+    {
+      "t": "00:09",
+      "palabra": "cubo",
+      "evento_visual_o_sonoro": "La Tierra adopta instantáneamente forma de cubo",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:10",
+      "palabra": "tetraedro",
+      "evento_visual_o_sonoro": "La Tierra adopta forma triangular tetraédrica",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:22",
+      "palabra": "esfera",
+      "evento_visual_o_sonoro": "La masa rocosa se aplana en un círculo/esfera regular",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:27",
+      "palabra": "patinador",
+      "evento_visual_o_sonoro": "Aparece el icono de la patinadora sobre hielo girando",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:36",
+      "palabra": "pizza",
+      "evento_visual_o_sonoro": "El disco nebular gira achatándose en plano como masa de pizza",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "02:06",
+      "palabra": "guamazos",
+      "evento_visual_o_sonoro": "Impactan dos asteroides volteando los planetas",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "texto_en_pantalla": [
+    {
+      "t": "00:01",
+      "texto": "¿Por qué los planetas son redondos y giran?",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:24",
+      "texto": "Video: Nasa / https://archive.org/details/NASA-Ultra-High-Definition",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:37",
+      "texto": "Tensión superficial",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:43",
+      "texto": "Ajuste isostático",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:59",
+      "texto": "Asteroide interestelar Oumuamua / Representación artística / NASA",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:44",
+      "texto": "Conservación del momento angular",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "02:17",
+      "texto": "Curiosamente por el placer de aprender",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "movimiento": [
+    {
+      "t": "00:04",
+      "tipo": "rotación 3D sobre su eje",
+      "ejemplo": "El globo terráqueo rota de oeste a este en el centro de la pantalla",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "00:13",
+      "tipo": "atracción centrípeta",
+      "ejemplo": "Fragmentos rocosos convergen hacia el punto gravitatorio central",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "01:25",
+      "tipo": "movimiento de vórtice / remolino",
+      "ejemplo": "La nube nebular rota y se concentra hacia el centro",
+      "estado": "OBSERVADO"
+    },
+    {
+      "t": "02:06",
+      "tipo": "inversión / rotación de eje",
+      "ejemplo": "Venus se invierte verticalmente tras recibir el impacto",
+      "estado": "OBSERVADO"
+    }
+  ],
+  "no_procesado": "ninguno",
+  "_meta": {
+    "model": "gemini-3.8-flash",
+    "fps": 1.0,
+    "url": "https://www.youtube.com/watch?v=cO7FrGZed5w",
+    "usage": "cached_tokens_by_modality=None grounding_tool_count=None input_tokens_by_modality=[ModalityTokens(modality='video', tokens=14188), ModalityTokens(modality='text', tokens=383)] output_tokens_by_modality=None tool_use_tokens_by_modality=None total_cached_tokens=0 total_input_tokens=14571 total_output_tokens=2186 total_thought_tokens=0 total_tokens=16757 total_tool_use_tokens=0"
+  }
+}

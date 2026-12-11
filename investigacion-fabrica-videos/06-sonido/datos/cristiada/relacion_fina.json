@@ -1,0 +1,35 @@
+{
+ "nombre": "cristiada",
+ "A_50ms": {
+  "ventanas": 105,
+  "r_mediana": -0.036,
+  "r_p25": -0.086,
+  "r_p75": 0.002,
+  "pct_ventanas_r<-0.3": 0.0,
+  "pct_ventanas_r>0.3": 0.0
+ },
+ "B_1s": {
+  "ventanas": 48,
+  "r_mediana": 0.021,
+  "r_p25": -0.131,
+  "r_p75": 0.149,
+  "pct_ventanas_r<-0.3": 6.0,
+  "pct_ventanas_r>0.3": 10.0
+ },
+ "C_tras_ultima_palabra": {
+  "t_ultima_palabra_s": 800.9,
+  "musica_antes_dBFS": -32.1,
+  "musica_cola_dBFS": -33.8,
+  "subida_dB": -1.7,
+  "tiempo_hasta_nivel_cola_menos_3dB_s": null
+ },
+ "D_voz_fuerte_vs_suave_2s": {
+  "n_ventanas_con_voz": 397,
+  "voz_suave_dBFS": -23.1,
+  "musica_bajo_voz_suave_dBFS": -36.3,
+  "voz_fuerte_dBFS": -18.4,
+  "musica_bajo_voz_fuerte_dBFS": -35.9,
+  "r_voz_musica_2s": -0.09
+ },
+ "lectura": "A/B: r mediana < -0,3 en la mayoría de ventanas = ducking; |r| < 0,2 = la música no reacciona a la voz. C: rampa de varios segundos = fade/automatización; salto rápido = cambio de cue. D: si la música es más alta bajo la voz fuerte, la mezcla sube ambas por bloques (dramaturgia), no hay evitación."
+}
